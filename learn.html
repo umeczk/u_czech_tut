@@ -194,6 +194,64 @@ header .subtitle { font-size: 0.75rem; opacity: 0.7; }
 .tp-toggle { background:rgba(255,255,255,0.15); border:1px solid rgba(255,255,255,0.3); color:#fff; border-radius:5px; padding:4px 10px; font-size:0.7rem; font-weight:700; cursor:pointer; white-space:nowrap; flex-shrink:0; }
 .tp-toggle:hover { background:rgba(255,255,255,0.28); }
 .tp-toggle.on { background:#5ba3d9; border-color:#5ba3d9; }
+
+/* ── Tab navigation ─────────────────────────────────────────── */
+.tab-nav { display:flex; gap:0; border-bottom: 2px solid var(--border); background: var(--surface); flex-shrink:0; }
+.tab-btn { padding: 10px 22px; font-size:0.82rem; font-weight:700; border:none; background:none; cursor:pointer; color:var(--muted); border-bottom: 3px solid transparent; margin-bottom:-2px; transition: color 0.15s, border-color 0.15s; }
+.tab-btn:hover { color: var(--accent); }
+.tab-btn.active { color: var(--accent); border-bottom-color: var(--accent); }
+.tab-pane { display:none; }
+.tab-pane.active { display:flex; flex:1; min-height:0; }
+
+/* ── Study Plan page ─────────────────────────────────────────── */
+.plan-scroll { flex:1; overflow-y:auto; padding: 24px 28px 60px; max-width: 860px; margin: 0 auto; }
+.plan-scroll h2 { font-size:1.18rem; font-weight:800; color: var(--accent2); margin: 28px 0 8px; border-left: 4px solid var(--accent); padding-left: 10px; }
+.plan-scroll h2:first-child { margin-top: 0; }
+.plan-scroll h3 { font-size:0.95rem; font-weight:700; color: #2a5f3a; margin: 20px 0 6px; }
+.plan-scroll p { font-size:0.85rem; line-height:1.75; color:#333; margin-bottom:10px; }
+.plan-scroll ul, .plan-scroll ol { font-size:0.85rem; line-height:1.75; color:#333; padding-left:20px; margin-bottom:12px; }
+.plan-scroll li { margin-bottom:4px; }
+.plan-scroll strong { color: #111; }
+.mentor-box { background: linear-gradient(135deg, #1d4166 0%, #2a5f8a 100%); color:#fff; border-radius:10px; padding:20px 24px; margin-bottom:20px; }
+.mentor-box p { color:rgba(255,255,255,0.92); margin:0; font-size:0.88rem; line-height:1.8; }
+.mentor-box .mentor-sig { margin-top:12px; font-size:0.78rem; opacity:0.7; font-style:italic; }
+.phase-card { border:1px solid var(--border); border-radius:9px; overflow:hidden; margin-bottom:16px; box-shadow: var(--shadow); }
+.phase-hdr { padding:12px 16px; font-weight:800; font-size:0.88rem; color:#fff; display:flex; align-items:center; gap:10px; }
+.phase-body { padding:14px 16px; background: var(--surface); }
+.phase-body p { font-size:0.83rem; margin-bottom:8px; }
+.phase-body ul { font-size:0.83rem; padding-left:18px; }
+.phase-body li { margin-bottom:5px; }
+.daily-plan { border:1px solid #c5d8ec; border-radius:8px; background:#eaf2f9; padding:14px 18px; margin:12px 0; }
+.daily-plan .dp-title { font-weight:800; font-size:0.85rem; color:var(--accent2); margin-bottom:8px; }
+.daily-plan table { width:100%; border-collapse:collapse; font-size:0.82rem; }
+.daily-plan td { padding:5px 8px; border-bottom:1px solid #c5d8ec; vertical-align:top; }
+.daily-plan td:first-child { width:80px; font-weight:700; color:var(--accent2); white-space:nowrap; }
+.daily-plan td:last-child { font-size:0.76rem; color:#2a5f3a; font-style:italic; }
+.daily-plan tr:last-child td { border-bottom:none; }
+.tip-box { background:#fffbea; border:1px solid #f0d060; border-radius:8px; padding:13px 16px; margin:12px 0; font-size:0.83rem; line-height:1.7; }
+.tip-box .tip-hdr { font-weight:800; color:#7a5500; margin-bottom:5px; }
+.tip-box p { margin:0; color:#5a4000; }
+.warning-box { background:#fff0f0; border:1px solid #f0b0b0; border-radius:8px; padding:13px 16px; margin:12px 0; font-size:0.83rem; line-height:1.7; }
+.warning-box .warn-hdr { font-weight:800; color:#8b0000; margin-bottom:5px; }
+.convo-box { background:#f0fff4; border:1px solid #90d090; border-radius:8px; padding:13px 16px; margin:12px 0; }
+.convo-box .convo-hdr { font-weight:800; color:#1a5a2a; font-size:0.85rem; margin-bottom:8px; }
+.convo-table { width:100%; border-collapse:collapse; font-size:0.82rem; }
+.convo-table tr { border-bottom:1px solid #c0e8c0; }
+.convo-table tr:last-child { border-bottom:none; }
+.convo-table td { padding:5px 8px; vertical-align:top; line-height:1.5; }
+.convo-table .cz { font-weight:600; color:#1a3a1a; width:48%; background:#eafff0; }
+.convo-table .en { color:#333; }
+.convo-table .ctx { font-size:0.74rem; color:#2a5f3a; font-style:italic; }
+.milestone { display:flex; align-items:flex-start; gap:12px; padding:12px 0; border-bottom:1px solid var(--border); }
+.milestone:last-child { border-bottom:none; }
+.milestone .ms-date { min-width:90px; font-size:0.78rem; font-weight:800; color:var(--accent); }
+.milestone .ms-body .ms-title { font-weight:700; font-size:0.85rem; }
+.milestone .ms-body .ms-desc { font-size:0.78rem; color:var(--muted); margin-top:2px; line-height:1.5; }
+.exam-section { border:2px solid #2a5f8a; border-radius:9px; padding:16px 18px; margin:12px 0; }
+.exam-section .es-title { font-weight:800; font-size:0.9rem; color:var(--accent2); margin-bottom:8px; }
+.exam-section table { width:100%; font-size:0.82rem; border-collapse:collapse; }
+.exam-section td, .exam-section th { padding:5px 8px; border:1px solid #c5d8ec; }
+.exam-section th { background:#eaf2f9; font-weight:700; text-align:left; }
 </style>
 </head>
 <body>
@@ -209,30 +267,43 @@ header .subtitle { font-size: 0.75rem; opacity: 0.7; }
   </div>
 </header>
 
-<div class="layout">
-  <nav class="sidebar" id="sidebar">
-    <div class="loading">Building course index…</div>
-  </nav>
-  <div class="main">
-    <div class="lesson-bar" id="lessonBar">
-      <h2 id="lessonTitle" style="color:var(--muted);font-weight:400;font-size:0.85rem">Select a lesson from the left</h2>
-    </div>
-    <div class="audio-strip" id="audioStrip" style="display:none">
-      <span class="audio-label" id="audioLabel"></span>
-      <audio id="audioPlayer" controls></audio>
-      <button class="tp-toggle" id="tpToggle" onclick="toggleTP()">📜 Script</button>
-    </div>
-    <div id="contentArea">
-      <div class="welcome">
-        <div class="welcome-inner">
-          <h3>DLI Czech — Complete Course Library</h3>
-          <p>All audio tapes and text content from your Defense Language Institute Czech materials, organized by course. Select any lesson from the sidebar to begin.</p>
-          <div class="course-grid" id="courseGrid"></div>
+<div class="tab-nav">
+  <button class="tab-btn active" id="tab-courses-btn" onclick="switchTab('courses')">📚 Courses</button>
+  <button class="tab-btn" id="tab-plan-btn" onclick="switchTab('plan')">🗺️ Study Plan</button>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;min-height:0;overflow:hidden">
+  <div class="tab-pane active" id="tab-courses">
+    <div class="layout">
+      <nav class="sidebar" id="sidebar">
+        <div class="loading">Building course index…</div>
+      </nav>
+      <div class="main">
+        <div class="lesson-bar" id="lessonBar">
+          <h2 id="lessonTitle" style="color:var(--muted);font-weight:400;font-size:0.85rem">Select a lesson from the left</h2>
+        </div>
+        <div class="audio-strip" id="audioStrip" style="display:none">
+          <span class="audio-label" id="audioLabel"></span>
+          <audio id="audioPlayer" controls></audio>
+          <button class="tp-toggle" id="tpToggle" onclick="toggleTP()">📜 Script</button>
+        </div>
+        <div id="contentArea">
+          <div class="welcome">
+            <div class="welcome-inner">
+              <h3>DLI Czech — Complete Course Library</h3>
+              <p>All audio tapes and text content from your Defense Language Institute Czech materials, organized by course. Select any lesson from the sidebar to begin.</p>
+              <div class="course-grid" id="courseGrid"></div>
+            </div>
+          </div>
         </div>
       </div>
+      <div id="teleprompter"><div id="tp-inner"><div id="tp-header"><div id="tp-title">📜 Audio Script</div><div id="tp-status">Select a lesson</div></div><div id="tp-body"></div></div></div>
     </div>
   </div>
-  <div id="teleprompter"><div id="tp-inner"><div id="tp-header"><div id="tp-title">📜 Audio Script</div><div id="tp-status">Select a lesson</div></div><div id="tp-body"></div></div></div>
+  <div class="tab-pane" id="tab-plan">
+    <div class="plan-scroll" id="planContent">
+      <!-- Study Plan content injected by JS -->
+    </div>
+  </div>
 </div>
 
 <script>
@@ -4111,6 +4182,336 @@ document.addEventListener('keydown', e => {
   if (e.key === 'ArrowDown' || e.key === 'ArrowRight') { e.preventDefault(); setTPActive(Math.min(_tpActive + 1, _tpLines.length - 1)); }
   if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') { e.preventDefault(); setTPActive(Math.max(_tpActive - 1, 0)); }
 });
+<script>
+// ── Tab switching ─────────────────────────────────────────────
+function switchTab(name) {
+  document.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById('tab-' + name).classList.add('active');
+  document.getElementById('tab-' + name + '-btn').classList.add('active');
+  if (name === 'plan' && !document.getElementById('planContent').dataset.built) {
+    buildStudyPlan();
+    document.getElementById('planContent').dataset.built = '1';
+  }
+}
+
+// ── Study Plan builder ────────────────────────────────────────
+function buildStudyPlan() {
+  const el = document.getElementById('planContent');
+  el.innerHTML = `
+<div class="mentor-box">
+  <p>Dear Student,<br><br>
+  I want to begin with something important: <strong>seven years is not failure. Seven years is evidence that you care deeply.</strong> It tells me you haven't given up — and that matters more than you know. Czech is genuinely one of the hardest languages for an English/Hindi speaker. The case system, the verb aspects, the consonant clusters — these challenge even motivated adults. The fact that you're still here, still trying, still seeking a path forward — that is the foundation we build on.<br><br>
+  I have taught Czech to students from India, Japan, the USA and the Middle East. I know exactly where you are stuck, and more importantly, I know the precise path that works. What you need is not more vocabulary lists. What you need is <strong>a clear plan, a daily rhythm, and to hear Czech used in real life every single day.</strong><br><br>
+  Today is <strong>November 30, 2026</strong>. If you start today and follow this plan, you will be ready to take — and pass — the Czech B1 exam by <strong>June 2027</strong>. That is 6 months. It is enough. Let's begin.</p>
+  <div class="mentor-sig">— Your Czech Mentor</div>
+</div>
+
+<h2>🔍 Why It Has Been Hard — And Why That Changes Now</h2>
+<p>After working with hundreds of learners from non-Slavic backgrounds, I know the exact reasons Czech feels impossible:</p>
+<ul>
+  <li><strong>You were learning vocabulary without grammar anchors.</strong> Words without structure don't stay. They need a home.</li>
+  <li><strong>You had no daily Czech in your ears.</strong> Language lives in sound. Without daily audio, the brain treats it as an academic exercise, not a real language.</li>
+  <li><strong>Nobody explained the case system in a way that connected to what you already know.</strong> Hindi has postpositions (को, का, में, से) — Czech has case endings. Same logic, different packaging. Once you see this, it clicks.</li>
+  <li><strong>Verb aspects (dokonavý/nedokonavý) were never explained properly.</strong> This is the single biggest blocker. We will fix this in Week 3.</li>
+  <li><strong>You tried to be perfect before speaking.</strong> Czech people are kind. An elderly Czech woman at a tram stop will light up if you try — even imperfectly. Perfection is the enemy of progress.</li>
+</ul>
+
+<div class="tip-box">
+  <div class="tip-hdr">💡 The One Thing That Changes Everything</div>
+  <p>Start listening to Czech <strong>every single day</strong>, even as background sound. 10 minutes of focused listening + 10 minutes of background Czech radio while cooking = your brain starts building the phonological map of the language. This alone will make the next 6 months feel dramatically different from the last 7 years.</p>
+</div>
+
+<h2>📅 Your 6-Month Roadmap to B1 — Starting Today</h2>
+<p><strong>Start date: November 30, 2026 &nbsp;|&nbsp; Target exam: June 2027</strong></p>
+<p>This plan assumes 1 hour/day on weekdays and 1.5–2 hours on weekends. Every phase has a clear goal — when you hit the goal, you move on. Don't rush, but don't linger either.</p>
+
+<div class="phase-card">
+  <div class="phase-hdr" style="background:#1a5a2a">🌱 Phase 1 — Foundations (Dec 1 – Dec 31, 2026) · 4 weeks</div>
+  <div class="phase-body">
+    <p><strong>Goal:</strong> Build the phonological map of Czech in your brain. Learn the alphabet, master greetings and introductions, understand Czech gender (masculine/feminine/neuter), and produce 50 confident sentences.</p>
+    <p><strong>How you'll know you're ready to move on:</strong> You can introduce yourself, say where you're from, ask someone their name, and count to 100 — without hesitation.</p>
+    <ul>
+      <li>Week 1–2: Alphabet, pronunciation, greetings, numbers 1–100</li>
+      <li>Week 3–4: Nominative case (subject), basic verb patterns (jsem, mám, jdu), gender of nouns</li>
+      <li>Daily audio: B1 F-01, F-02, F-03, F-04 (use the Courses tab)</li>
+    </ul>
+    <div class="daily-plan">
+      <div class="dp-title">⏰ Daily 1-hour routine — Phase 1</div>
+      <table>
+        <tr><td>0–15 min</td><td>Listen to one DLI Basic dialog tape (Courses tab). Don't worry about understanding everything.</td><td>Ear training</td></tr>
+        <tr><td>15–30 min</td><td>Study one B1 unit (Foundations group). Read all teacher notes slowly.</td><td>Input</td></tr>
+        <tr><td>30–45 min</td><td>Write 5 sentences using today's vocabulary. Say them aloud 3× each.</td><td>Output</td></tr>
+        <tr><td>45–60 min</td><td>Flashcard review (Anki or paper): 10 new words + review yesterday's words.</td><td>Retention</td></tr>
+      </table>
+    </div>
+  </div>
+</div>
+
+<div class="phase-card">
+  <div class="phase-hdr" style="background:#1a4a7a">🏗️ Phase 2 — Grammar Architecture (Jan 1 – Jan 31, 2027) · 4 weeks</div>
+  <div class="phase-body">
+    <p><strong>Goal:</strong> Understand all 7 cases at a functional level. Not perfect mastery — functional use. You should be able to say where you live, what you have, who you give things to, and what you see.</p>
+    <p><strong>How you'll know you're ready:</strong> You can produce sentences using at least 5 of the 7 cases correctly in context, even if slowly.</p>
+    <ul>
+      <li>Week 1: Accusative (direct objects) + Genitive (possession, negation, numbers)</li>
+      <li>Week 2: Dative (giving, telling) + Locative (location — v Praze, na stole)</li>
+      <li>Week 3: Instrumental (with/by means of) + Vocative (calling someone)</li>
+      <li>Week 4: Review all cases. The case table must feel like your friend, not your enemy.</li>
+      <li>Daily audio: DLI Basic Tapes 1–8 (play one per day, loop back)</li>
+    </ul>
+    <div class="tip-box">
+      <div class="tip-hdr">🧠 The Hindi Bridge — Use Every Day</div>
+      <p>When you feel lost, translate the Czech case into the Hindi postposition:<br>
+      <strong>Genitive</strong> (domu = of the house) → का घर (kā ghar)<br>
+      <strong>Dative</strong> (dávám Karlovi = I give to Karel) → करल को देता हूँ<br>
+      <strong>Locative</strong> (v Praze = in Prague) → प्राग में<br>
+      <strong>Instrumental</strong> (s přítelem = with a friend) → दोस्त के साथ<br>
+      Your Hindi brain already knows these relationships — Czech just marks them on the word ending instead of adding a separate word after.</p>
+    </div>
+  </div>
+</div>
+
+<div class="phase-card">
+  <div class="phase-hdr" style="background:#5a1a1a">⚡ Phase 3 — Verb Aspects + Past/Future Tense (Feb 1 – Feb 28, 2027) · 4 weeks</div>
+  <div class="phase-body">
+    <p><strong>Goal:</strong> Master verb aspects (the hardest concept), past tense, and future tense. This is the month that separates people who plateau from people who break through.</p>
+    <p><strong>How you'll know you're ready:</strong> You can tell a story about yesterday and make a plan for tomorrow, using correct aspects throughout.</p>
+    <ul>
+      <li>Week 1: Imperfective vs perfective — learn 20 core aspect pairs cold. Daily: 2 pairs + example sentences.</li>
+      <li>Week 2: Past tense — the formula (past participle + auxiliary). Practice with real events from your own life.</li>
+      <li>Week 3: Future tense — perfective future (zavolám = I will call) vs budu + infinitive.</li>
+      <li>Week 4: Mixed practice — narrate a story, describe a photo, explain what happened yesterday.</li>
+    </ul>
+    <div class="warning-box">
+      <div class="warn-hdr">⚠️ The Most Common Mistake — Don't Make It</div>
+      <p>Using imperfective where perfective is needed in future tense. <strong>Wrong:</strong> "Volám ti zítra" (sounds like you're calling right now). <strong>Right:</strong> "Zavolám ti zítra" (I will call you tomorrow — one completed future action). Every Czech speaker notices this error. Fix it in Phase 3 and you will sound dramatically more natural.</p>
+    </div>
+  </div>
+</div>
+
+<div class="phase-card">
+  <div class="phase-hdr" style="background:#2a5f3a">🌍 Phase 4 — Topic Vocabulary (Mar 1 – Apr 15, 2027) · 6 weeks</div>
+  <div class="phase-body">
+    <p><strong>Goal:</strong> Cover all 15 B1 exam topics with enough vocabulary to hold a 3-minute conversation on each. This is also when you start speaking to real Czech people.</p>
+    <ul>
+      <li>Week 1: Family, home, daily routine (B1 T-01)</li>
+      <li>Week 2: Food, restaurants, shopping (B1 T-02)</li>
+      <li>Week 3: Transport, travel, directions (B1 T-03)</li>
+      <li>Week 4: Health, body, at the doctor (B1 T-04)</li>
+      <li>Week 5: Work, education, hobbies</li>
+      <li>Week 6: Weather, Czech culture, media, society</li>
+    </ul>
+    <div class="daily-plan">
+      <div class="dp-title">⏰ Daily 1-hour routine — Phase 4</div>
+      <table>
+        <tr><td>0–15 min</td><td>Listen to Czech radio (ČRo — Radiožurnál or ČRo Plus online). Just listen.</td><td>Immersion</td></tr>
+        <tr><td>15–35 min</td><td>Study one B1 topic unit. Do all exercises. Write 3 original sentences per vocabulary item.</td><td>Vocabulary</td></tr>
+        <tr><td>35–50 min</td><td>Role-play a conversation for today's topic. Say it aloud. Record yourself on phone.</td><td>Speaking</td></tr>
+        <tr><td>50–60 min</td><td>Anki review. Add 10 new cards. Review 20 old.</td><td>Retention</td></tr>
+      </table>
+    </div>
+  </div>
+</div>
+
+<div class="phase-card">
+  <div class="phase-hdr" style="background:#5a3a7a">🎯 Phase 5 — Exam Skills (Apr 16 – May 31, 2027) · 6 weeks</div>
+  <div class="phase-body">
+    <p><strong>Goal:</strong> Practice all 4 exam components (listening, reading, writing, speaking) under timed conditions. By end of May you should be scoring B1 on mock tests.</p>
+    <ul>
+      <li>Week 1–2: Reading strategies. Practice with Czech news articles (irozhlas.cz easy Czech). Time yourself.</li>
+      <li>Week 3–4: Writing practice. Write one email and one description per day. 100–150 words.</li>
+      <li>Week 5: Listening under exam conditions. DLI tapes + ČRo. Answer comprehension questions.</li>
+      <li>Week 6: Speaking prep. Practice 2-minute monologues on all 15 B1 topics.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="phase-card">
+  <div class="phase-hdr" style="background:#7a4a1a">🏆 Phase 6 — Final Push (Jun 1 – Jun 20, 2027) · 3 weeks</div>
+  <div class="phase-body">
+    <p><strong>Goal:</strong> Polish, confidence, and exam logistics. You should be ready. This phase is about trust and calm.</p>
+    <ul>
+      <li>Week 1: Full mock exam under timed conditions. Identify your weakest part. Drill it.</li>
+      <li>Week 2: Review all grammar patterns. No new content — only consolidation.</li>
+      <li>Week 3: Rest, confidence exercises, light review. Visualize success. You have done the work.</li>
+    </ul>
+    <div class="tip-box">
+      <div class="tip-hdr">💚 Before the Exam</div>
+      <p>The night before: eat well, sleep early, review your 20 most useful phrases. The day of: arrive early, breathe slowly, remember: examiners want you to pass. They are on your side.</p>
+    </div>
+  </div>
+</div>
+
+<h2>📆 Key Milestones</h2>
+<div>
+  <div class="milestone">
+    <div class="ms-date">Dec 31, 2026</div>
+    <div class="ms-body"><div class="ms-title">✅ Phase 1 Complete</div><div class="ms-desc">Can introduce yourself, count to 100, name Czech genders, produce 50 sentences. First real conversation attempted.</div></div>
+  </div>
+  <div class="milestone">
+    <div class="ms-date">Jan 31, 2027</div>
+    <div class="ms-body"><div class="ms-title">✅ Phase 2 Complete</div><div class="ms-desc">All 7 cases understood functionally. Can say where you live, what you have, who you give things to.</div></div>
+  </div>
+  <div class="milestone">
+    <div class="ms-date">Feb 28, 2027</div>
+    <div class="ms-body"><div class="ms-title">✅ Phase 3 Complete</div><div class="ms-desc">Can narrate past events and make future plans. Verb aspects feel natural. THIS is the breakthrough month.</div></div>
+  </div>
+  <div class="milestone">
+    <div class="ms-date">Apr 15, 2027</div>
+    <div class="ms-body"><div class="ms-title">✅ Phase 4 Complete</div><div class="ms-desc">15 B1 topics covered. Can hold a 3-minute conversation on any exam topic.</div></div>
+  </div>
+  <div class="milestone">
+    <div class="ms-date">May 31, 2027</div>
+    <div class="ms-body"><div class="ms-title">✅ Phase 5 Complete</div><div class="ms-desc">Scoring B1 on mock tests. Reading, writing, listening, speaking all at exam level.</div></div>
+  </div>
+  <div class="milestone">
+    <div class="ms-date">Jun 2027</div>
+    <div class="ms-body"><div class="ms-title">🏆 B1 EXAM — YOU PASS</div><div class="ms-desc">After 7 years of trying, you will walk out of that exam room knowing it is done. This day is coming.</div></div>
+  </div>
+</div>
+
+<h2>🗣️ Speaking to Real Czech People — Your Pocket Scripts</h2>
+<p>This is what you came here for. You will meet elderly Czechs at tram stops, in grocery stores, at offices. Here are scripts for every real-world situation, phonetically guided.</p>
+
+<div class="convo-box">
+  <div class="convo-hdr">🛒 At the Grocery Store (v obchodě)</div>
+  <table class="convo-table">
+    <tr><td class="cz">Dobrý den.</td><td class="en">Good day. / Hello.</td><td class="ctx">Always greet first — Czech people expect it</td></tr>
+    <tr><td class="cz">Kde najdu chleba?</td><td class="en">Where will I find bread?</td><td class="ctx">najdu = I will find (perfective)</td></tr>
+    <tr><td class="cz">Kolik to stojí?</td><td class="en">How much does it cost?</td><td class="ctx">Points at item if unsure of the name</td></tr>
+    <tr><td class="cz">Máte to v jiné velikosti?</td><td class="en">Do you have it in another size?</td><td class="ctx">velikost = size; jiný = other/different</td></tr>
+    <tr><td class="cz">Dáte mi účtenku, prosím?</td><td class="en">Will you give me a receipt, please?</td><td class="ctx">Very polite form; dáte = will you give</td></tr>
+    <tr><td class="cz">Děkuji. Na shledanou.</td><td class="en">Thank you. Goodbye.</td><td class="ctx">Always say goodbye — it is culturally important</td></tr>
+  </table>
+</div>
+
+<div class="convo-box">
+  <div class="convo-hdr">🚌 At the Tram Stop / On Public Transport</div>
+  <table class="convo-table">
+    <tr><td class="cz">Promiňte, jede tato tramvaj na Václavské náměstí?</td><td class="en">Excuse me, does this tram go to Wenceslas Square?</td><td class="ctx">promiňte = excuse me (formal). jede = goes/drives</td></tr>
+    <tr><td class="cz">Kde mám vystoupit pro...?</td><td class="en">Where should I get off for...?</td><td class="ctx">vystoupit = to get off. mám = I should (obligation)</td></tr>
+    <tr><td class="cz">Je toto místo volné?</td><td class="en">Is this seat free?</td><td class="ctx">místo = seat/place. volné = free/available</td></tr>
+    <tr><td class="cz">Jednu jízdenku, prosím.</td><td class="en">One ticket, please.</td><td class="ctx">jízdenka = ticket. jednu = one (feminine accusative)</td></tr>
+    <tr><td class="cz">Jak dlouho jede metro do centra?</td><td class="en">How long does the metro take to the centre?</td><td class="ctx">jak dlouho = how long. centrum → do centra (genitive)</td></tr>
+  </table>
+</div>
+
+<div class="convo-box">
+  <div class="convo-hdr">👴 Talking to an Elderly Czech Neighbour or Stranger</div>
+  <table class="convo-table">
+    <tr><td class="cz">Dobrý den, jak se máte?</td><td class="en">Hello, how are you?</td><td class="ctx">The standard formal greeting + question. Always use Vy form with elders.</td></tr>
+    <tr><td class="cz">Já se mám docela dobře, děkuji.</td><td class="en">I am doing quite well, thank you.</td><td class="ctx">docela = quite/rather. Standard polite response.</td></tr>
+    <tr><td class="cz">Já jsem z Indie. Učím se česky.</td><td class="en">I am from India. I am learning Czech.</td><td class="ctx">This immediately creates warmth — Czechs love when foreigners try!</td></tr>
+    <tr><td class="cz">Mluvíte pomalu, prosím? Nerozumím dobře.</td><td class="en">Please speak slowly? I don't understand well.</td><td class="ctx">Never be embarrassed to ask this. It is polite and they will help.</td></tr>
+    <tr><td class="cz">Jak se to řekne česky?</td><td class="en">How do you say that in Czech?</td><td class="ctx">The golden phrase — turns any Czech person into your teacher!</td></tr>
+    <tr><td class="cz">To je zajímavé. Mockrát děkuji.</td><td class="en">That is interesting. Many thanks.</td><td class="ctx">mockrát = many times. Shows you are engaged and grateful.</td></tr>
+  </table>
+</div>
+
+<div class="convo-box">
+  <div class="convo-hdr">🏢 At the Office / Official Places (úřad, banka, pošta)</div>
+  <table class="convo-table">
+    <tr><td class="cz">Dobrý den, potřebuji pomoc, prosím.</td><td class="en">Good day, I need help, please.</td><td class="ctx">The universal opener for any official place.</td></tr>
+    <tr><td class="cz">Mohli byste mi to vysvětlit, prosím?</td><td class="en">Could you explain that to me, please?</td><td class="ctx">mohli byste = could you (formal conditional). Very polite.</td></tr>
+    <tr><td class="cz">Nerozumím. Můžete to napsat?</td><td class="en">I don't understand. Can you write it down?</td><td class="ctx">Absolutely acceptable to ask. Officials are trained for this.</td></tr>
+    <tr><td class="cz">Jaké dokumenty potřebuji?</td><td class="en">What documents do I need?</td><td class="ctx">dokumenty = documents (plural). potřebuji = I need.</td></tr>
+    <tr><td class="cz">Kdy to bude hotové?</td><td class="en">When will it be ready/done?</td><td class="ctx">hotové = ready/done (neuter). Very useful at any service counter.</td></tr>
+    <tr><td class="cz">Podepsal jsem všechno. Děkuji mockrát.</td><td class="en">I signed everything. Thank you very much.</td><td class="ctx">podepsat = to sign (pf). Shows you have completed the interaction.</td></tr>
+  </table>
+</div>
+
+<div class="convo-box">
+  <div class="convo-hdr">🏥 At the Doctor / Pharmacy (u lékaře / v lékárně)</div>
+  <table class="convo-table">
+    <tr><td class="cz">Bolí mě hlava / záda / zub.</td><td class="en">My head/back/tooth hurts.</td><td class="ctx">bolí mě + nominative. The core health phrase.</td></tr>
+    <tr><td class="cz">Necítím se dobře. Mám horečku.</td><td class="en">I don't feel well. I have a fever.</td><td class="ctx">mít horečku = to have a fever (accusative: horečku)</td></tr>
+    <tr><td class="cz">Jsem alergický/alergická na...</td><td class="en">I am allergic to... (m/f)</td><td class="ctx">Critical phrase for safety. na + accusative.</td></tr>
+    <tr><td class="cz">Máte něco na bolest hlavy?</td><td class="en">Do you have something for a headache?</td><td class="ctx">In a pharmacy. na + acc = for (purpose). bolest hlavy = headache</td></tr>
+    <tr><td class="cz">Kdy mám brát tyto léky?</td><td class="en">When should I take these medicines?</td><td class="ctx">mám = I should. brát = to take (medication). tyto = these.</td></tr>
+  </table>
+</div>
+
+<h2>📖 Grammar Cheat Sheet — The Most Important Rules</h2>
+
+<div class="exam-section">
+  <div class="es-title">The 7 Cases — One Sentence Each</div>
+  <table>
+    <tr><th>#</th><th>Case</th><th>Key question</th><th>Anchor sentence</th><th>Hindi bridge</th></tr>
+    <tr><td>1</td><td>Nominative</td><td>Kdo? Co?</td><td>To je <strong>dům</strong>. (This is a house.)</td><td>subject — plain noun</td></tr>
+    <tr><td>2</td><td>Genitive</td><td>Koho? Čeho?</td><td>vedle <strong>domu</strong> (next to the house)</td><td>का/के/की</td></tr>
+    <tr><td>3</td><td>Dative</td><td>Komu? Čemu?</td><td>Dávám to <strong>Karlovi</strong>. (I give it to Karel.)</td><td>को (indirect object)</td></tr>
+    <tr><td>4</td><td>Accusative</td><td>Koho? Co?</td><td>Vidím <strong>dům</strong>. (I see a house.)</td><td>को (direct object)</td></tr>
+    <tr><td>5</td><td>Vocative</td><td>calling someone</td><td><strong>Karle!</strong> Pojď sem. (Karel! Come here.)</td><td>ए राम!</td></tr>
+    <tr><td>6</td><td>Locative</td><td>O kom? Kde?</td><td>Bydlím v <strong>Praze</strong>. (I live in Prague.)</td><td>में / पर</td></tr>
+    <tr><td>7</td><td>Instrumental</td><td>Kým? Čím?</td><td>Píšu <strong>perem</strong>. (I write with a pen.)</td><td>से / के साथ</td></tr>
+  </table>
+</div>
+
+<div class="exam-section" style="margin-top:14px">
+  <div class="es-title">10 Essential Aspect Pairs — Learn These Cold</div>
+  <table>
+    <tr><th>Imperfective (ongoing)</th><th>Perfective (completed)</th><th>Example</th></tr>
+    <tr><td>číst (to read)</td><td>přečíst (to read through)</td><td>Čtu každý den. / Přečetl jsem knihu.</td></tr>
+    <tr><td>psát (to write)</td><td>napsat (to write up)</td><td>Píšu zprávu. / Napsal jsem zprávu.</td></tr>
+    <tr><td>jíst (to eat)</td><td>sníst (to eat up)</td><td>Jím polévku. / Snědl jsem celou polévku.</td></tr>
+    <tr><td>kupovat (to buy)</td><td>koupit (to buy — done)</td><td>Kupuji zeleninu. / Koupil jsem zeleninu.</td></tr>
+    <tr><td>dělat (to do)</td><td>udělat (to finish)</td><td>Dělám úkol. / Udělal jsem úkol.</td></tr>
+    <tr><td>říkat (to say)</td><td>říct (to say — once)</td><td>Vždy říká pravdu. / Řekl mi pravdu.</td></tr>
+    <tr><td>volat (to call)</td><td>zavolat (to make a call)</td><td>Volám mu každý den. / Zavolám ti zítra.</td></tr>
+    <tr><td>učit se (to study)</td><td>naučit se (to have learned)</td><td>Učím se česky. / Naučil jsem se 50 slov.</td></tr>
+    <tr><td>přicházet (to come)</td><td>přijít (to arrive)</td><td>Přichází pozdě. / Přišel v šest.</td></tr>
+    <tr><td>otvírat (to open)</td><td>otevřít (to open — done)</td><td>Otvírám okno. / Otevřel jsem okno.</td></tr>
+  </table>
+</div>
+
+<h2>🎓 The B1 Exam — Exactly What Happens</h2>
+
+<div class="exam-section">
+  <div class="es-title">CCE Czech B1 Exam Structure</div>
+  <table>
+    <tr><th>Component</th><th>Time</th><th>Format</th><th>What to practise</th></tr>
+    <tr><td><strong>Listening</strong></td><td>35 min</td><td>3–4 recordings. Multiple choice + true/false.</td><td>DLI tapes daily. ČRo radio. Focus on key words, not every word.</td></tr>
+    <tr><td><strong>Reading</strong></td><td>45 min</td><td>3–4 texts (100–350 words). Questions + matching.</td><td>Read questions first. Skim, then scan. Czech news (lehce.rozhlas.cz).</td></tr>
+    <tr><td><strong>Writing</strong></td><td>60 min</td><td>2 tasks: email (80–100 words) + description (60–80 words).</td><td>Use the email template daily from B1 S-02. Write every day.</td></tr>
+    <tr><td><strong>Speaking</strong></td><td>15 min</td><td>Interview + topic presentation (2 min) + discussion.</td><td>Practise 15 monologues on B1 topics. Record yourself. Listen back.</td></tr>
+  </table>
+</div>
+
+<div class="tip-box" style="margin-top:16px">
+  <div class="tip-hdr">💡 Speaking Exam Strategy — The 2-Minute Monologue Formula</div>
+  <p>For the speaking topic presentation, use this structure every time:<br>
+  <strong>Sentence 1:</strong> State the topic. "Dnes budu mluvit o..."<br>
+  <strong>Sentences 2–3:</strong> Give two facts. "Za prvé... Za druhé..."<br>
+  <strong>Sentences 4–5:</strong> Give your opinion. "Myslím si, že... Protože..."<br>
+  <strong>Sentence 6:</strong> Conclude. "Celkově si myslím, že..."<br>
+  Practice this with ALL 15 B1 topics. It works every time.</p>
+</div>
+
+<h2>🔧 Tools &amp; Resources — Free, All Work in Czech Republic</h2>
+<ul>
+  <li><strong>Anki</strong> (free flashcard app) — download Czech B1 deck. 15 min/day = 1500 words in 6 months.</li>
+  <li><strong>ČRo Plus online</strong> (rozhlas.cz) — Czech public radio. Listen as background while cooking/commuting.</li>
+  <li><strong>lehce.rozhlas.cz</strong> — "Easy Czech" news in simplified Czech. Perfect B1 reading practice.</li>
+  <li><strong>Duolingo Czech</strong> — not enough alone, but good for 10-min daily habit reinforcement.</li>
+  <li><strong>italki.com</strong> — book 1 Czech tutor session/week from Month 3 onward. Speaking practice is essential.</li>
+  <li><strong>Czech Step by Step (Česky krok za krokem)</strong> — the standard civilian Czech textbook. Pairs well with this site.</li>
+  <li><strong>Google Translate voice mode</strong> — use it in real conversations when stuck. No shame. It helps.</li>
+</ul>
+
+<h2>❤️ A Final Word From Your Mentor</h2>
+<div class="mentor-box">
+  <p>Seven years. I want you to sit with that for a moment — not with shame, but with respect for yourself. You have been living in a country whose language feels like a wall. You have tried. You have struggled. And you are still here, still seeking.<br><br>
+  That is not weakness. That is extraordinary persistence.<br><br>
+  Here is what I know from decades of teaching: <strong>the students who pass are not the most naturally talented. They are the ones who kept going a little longer than everyone else.</strong> You have already proven you can keep going. Now you have a plan.<br><br>
+  Czech is hard. But it is not impossible. Millions of people speak it. Children learn it. And every single one of them started exactly where you are now — not understanding anything. The difference between where you are and where you want to be is not talent. It is <strong>structure, consistency, and the courage to speak imperfectly</strong>.<br><br>
+  When an elderly Czech woman at the tram stop hears you say "Dobrý den, jak se jmenujete?" and her face lights up — that moment will be worth every frustrating evening you spent with a grammar book.<br><br>
+  That moment is coming. I will see you on the other side.<br><br>
+  <strong>Hodně štěstí. (Good luck.)</strong></p>
+  <div class="mentor-sig">— Your Czech Mentor &nbsp;|&nbsp; November 30, 2026</div>
+</div>
+`;
+}
 </script>
 </body>
 </html>
