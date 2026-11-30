@@ -2287,15 +2287,265 @@ const COURSES = [
     { id: "prof-tape", label: "Audio Tapes (Workbooks 1–10)", defaultOpen: true },
   ],
   units: [
-    { id: "p-01", group: "prof-tape", title: "Workbook 1: Units 1–5", tapeLabel: "Tape 01", tag: "Units 1–5", audio: `${PRF}/Tape 01 Workbook 01.mp3`, audioLabel: "Tape 01 — Workbook 1 (Units 1–5)", sections: [{ type: "intro", text: "Proficiency Improvement Course begins. Units 1–5 focus on news-register Czech: reading comprehension of radio broadcasts, military communiqués, and news articles. Topics: current events, military operations, geographic descriptions." }, { type: "pdfs", files: [{ label: "Listening Workbook 1 (Units 1–5)", path: `${B}/t 3/Czech Proficiency Improvement Course/Vol 01 Listening Workbook 01 Units 01-05.pdf` }, { label: "Reading Workbook 1 (Units 1–5)", path: `${B}/t 3/Czech Proficiency Improvement Course/Vol 01 Reading Workbook 01  Units 01-05.pdf` }]}]},
-    { id: "p-02", group: "prof-tape", title: "Workbooks 2–3: Units 6–15", tapeLabel: "Tape 02", tag: "Units 6–15", audio: `${PRF}/Tape 02 Workbook 02-03.mp3`, audioLabel: "Tape 02 — Workbooks 2–3 (Units 6–15)", sections: [{ type: "intro", text: "Units 6–15: Advanced listening — military reports, logistics language, unit strength reporting. Focus on specialized military vocabulary and numbers in context." }, { type: "pdfs", files: [{ label: "Listening Workbook 2–5 (Units 6–25)", path: `${B}/t 3/Czech Proficiency Improvement Course/Vol 02 Listening Workbook 02-05 Units 06-25.pdf` }, { label: "Reading Workbook 2–5 (Units 6–25)", path: `${B}/t 3/Czech Proficiency Improvement Course/Vol 02 Reading Workbook 02-05 Units 06-25.pdf` }]}]},
-    { id: "p-03", group: "prof-tape", title: "Workbook 4: Units 16–20", tapeLabel: "Tape 03", tag: "Units 16–20", audio: `${PRF}/Tape 03 Workbook 04.mp3`, audioLabel: "Tape 03 — Workbook 4 (Units 16–20)", sections: [{ type: "intro", text: "Units 16–20: Tactical communication, orders and commands, position reporting." }, { type: "pdfs", files: [{ label: "Listening Workbook 2–5 (Units 6–25)", path: `${B}/t 3/Czech Proficiency Improvement Course/Vol 02 Listening Workbook 02-05 Units 06-25.pdf` }, { label: "Reading Workbook 2–5 (Units 6–25)", path: `${B}/t 3/Czech Proficiency Improvement Course/Vol 02 Reading Workbook 02-05 Units 06-25.pdf` }]}]},
-    { id: "p-04", group: "prof-tape", title: "Workbook 5: Units 21–25", tapeLabel: "Tape 04", tag: "Units 21–25", audio: `${PRF}/Tape 04 Workbook 05.mp3`, audioLabel: "Tape 04 — Workbook 5 (Units 21–25)", sections: [{ type: "intro", text: "Units 21–25: Advanced discourse — interrogation scenarios, field reports, order-of-battle language." }, { type: "pdfs", files: [{ label: "Listening Workbook 2–5 (Units 6–25)", path: `${B}/t 3/Czech Proficiency Improvement Course/Vol 02 Listening Workbook 02-05 Units 06-25.pdf` }, { label: "Reading Workbook 2–5", path: `${B}/t 3/Czech Proficiency Improvement Course/Vol 02 Reading Workbook 02-05 Units 06-25.pdf` }]}]},
-    { id: "p-05", group: "prof-tape", title: "Workbook 6: Units 26–30", tapeLabel: "Tape 05", tag: "Units 26–30", audio: `${PRF}/Tape 05 Workbook 06.mp3`, audioLabel: "Tape 05 — Workbook 6 (Units 26–30)", sections: [{ type: "intro", text: "Units 26–30: Complex military scenarios, multi-speaker conversations, authentic intercept material." }, { type: "pdfs", files: [{ label: "Listening Workbook 6–9 (Units 26–45)", path: `${B}/t 3/Czech Proficiency Improvement Course/Vol 03 Listening Workbook 06-09 Units 26-45.pdf` }, { label: "Reading Workbook 6–9", path: `${B}/t 3/Czech Proficiency Improvement Course/Vol 03 Reading Workbook 06-09 Units 26-45.pdf` }]}]},
-    { id: "p-06", group: "prof-tape", title: "Workbook 7: Units 31–35", tapeLabel: "Tape 06", tag: "Units 31–35", audio: `${PRF}/Tape 06 Workbook 07.mp3`, audioLabel: "Tape 06 — Workbook 7 (Units 31–35)", sections: [{ type: "intro", text: "Units 31–35: High-speed listening drills, ambiguous language exercises, inferencing from context." }, { type: "pdfs", files: [{ label: "Listening Workbook 6–9 (Units 26–45)", path: `${B}/t 3/Czech Proficiency Improvement Course/Vol 03 Listening Workbook 06-09 Units 26-45.pdf` }, { label: "Reading Workbook 6–9", path: `${B}/t 3/Czech Proficiency Improvement Course/Vol 03 Reading Workbook 06-09 Units 26-45.pdf` }]}]},
-    { id: "p-07", group: "prof-tape", title: "Workbook 8: Units 36–40", tapeLabel: "Tape 07", tag: "Units 36–40", audio: `${PRF}/Tape 07 Workbook 08.mp3`, audioLabel: "Tape 07 — Workbook 8 (Units 36–40)", sections: [{ type: "intro", text: "Units 36–40: Advanced military vocabulary in realistic operational context." }, { type: "pdfs", files: [{ label: "Listening Workbook 6–9 (Units 26–45)", path: `${B}/t 3/Czech Proficiency Improvement Course/Vol 03 Listening Workbook 06-09 Units 26-45.pdf` }, { label: "Reading Workbook 6–9", path: `${B}/t 3/Czech Proficiency Improvement Course/Vol 03 Reading Workbook 06-09 Units 26-45.pdf` }]}]},
-    { id: "p-08", group: "prof-tape", title: "Workbook 9: Units 41–45", tapeLabel: "Tape 08", tag: "Units 41–45", audio: `${PRF}/Tape 08 Workbook 09.mp3`, audioLabel: "Tape 08 — Workbook 9 (Units 41–45)", sections: [{ type: "intro", text: "Units 41–45: Near-mastery drills, translation-quality comprehension." }, { type: "pdfs", files: [{ label: "Listening Workbook 6–9 (Units 26–45)", path: `${B}/t 3/Czech Proficiency Improvement Course/Vol 03 Listening Workbook 06-09 Units 26-45.pdf` }]}]},
-    { id: "p-09", group: "prof-tape", title: "Workbook 10: Units 46–50", tapeLabel: "Tape 09", tag: "Units 46–50", audio: `${PRF}/Tape 09 Workbook 10.mp3`, audioLabel: "Tape 09 — Workbook 10 (Units 46–50)", sections: [{ type: "intro", text: "Final proficiency units 46–50. Mastery-level listening comprehension across all military domains." }, { type: "pdfs", files: [{ label: "Listening Workbook 10 (Units 46–50)", path: `${B}/t 3/Czech Proficiency Improvement Course/Vol 04 Listening Workbook 10 Units 46-50.pdf` }, { label: "Reading Workbook 10", path: `${B}/t 3/Czech Proficiency Improvement Course/Vol 04 Reading Workbook 10 Units 46-50.pdf` }]}]},
+    { id: "p-01", group: "prof-tape", title: "Workbook 1: Units 1–5", tapeLabel: "Tape 01", tag: "Units 1–5", audio: `${PRF}/Tape 01 Workbook 01.mp3`, audioLabel: "Tape 01 — Workbook 1 (Units 1–5)", sections: [
+      { type: "teacher", title: "Welcome to Intermediate Czech — You Made It!", html: `
+        <div class="teacher-note">
+          <strong>Congratulations!</strong> You have completed the DLI Basic Course. You now move to the <strong>Czech Proficiency Improvement Course</strong> — designed to take you from conversational to professional level.<br><br>
+          This course uses <strong>authentic materials</strong>: real radio broadcasts, military communiqués, newspaper excerpts. No more simplified dialogues — this is the real thing.<br><br>
+          Your focus now: <em>speed</em>, <em>register</em>, and <em>vocabulary range</em>. You understand Czech — now you need to understand it fast.
+        </div>
+        <div class="fun-scene">   📻 CZECH PROFICIENCY IMPROVEMENT COURSE 📻
+
+   Basic Course  ══════════►  Proficiency Course
+   (Lessons 1–150)              (Units 1–50)
+
+   Simple dialogues    →   Real radio broadcasts
+   Textbook vocab      →   Authentic military Czech
+   Slow pace           →   Natural speaking speed
+   Controlled topics   →   Current events &amp; ops
+
+   ILR Level 1+  ════════════►  ILR Level 2–2+
+
+<span class="caption">You are crossing from student Czech to real-world Czech!</span></div>` },
+      { type: "teacher", title: "Units 1–5 — News Register Czech", html: `
+        <div class="teacher-note">
+          Units 1–5 focus on <strong>news-register Czech</strong> — the formal, dense language used in radio broadcasts, military reports, and official communiqués.<br><br>
+          Key features of news register:<br>
+          • Long nominal chains (noun + genitive + genitive)<br>
+          • Passive voice used heavily<br>
+          • Formal conjunctions: <em>přičemž</em> (whereby), <em>nicméně</em> (nevertheless), <em>avšak</em> (however)<br>
+          • Military abbreviations and codes<br><br>
+          Hindi parallel: like the difference between <em>बोलचाल की हिंदी</em> (spoken Hindi) and <em>समाचार की हिंदी</em> (news Hindi on Doordarshan).
+        </div>` },
+      { type: "berlitz", title: "News Register — Key Phrases", items: [
+        { pic: "📻", cz: "Podle zpráv z fronty...", en: "According to reports from the front...", note: "podle + genitive = according to. Very common in news Czech." },
+        { pic: "🪖", cz: "Jednotky postupují směrem na sever.", en: "Units are advancing northward.", note: "jednotka = unit. postupovat = to advance. směrem na = in the direction of." },
+        { pic: "📋", cz: "Situace je pod kontrolou.", en: "The situation is under control.", note: "pod kontrolou = under control. Instrumental case after pod." },
+        { pic: "⚡", cz: "Operace byla úspěšně dokončena.", en: "The operation was successfully completed.", note: "Passive: byla dokončena = was completed. úspěšně = successfully." },
+        { pic: "📡", cz: "Velitelství vydalo rozkaz.", en: "Command headquarters issued an order.", note: "velitelství = HQ/command. vydat rozkaz = to issue an order." },
+      ]},
+      { type: "vocab", title: "News & Military Register Vocabulary", rows: [
+        ["podle + gen.","","according to"],["nicméně","","nevertheless"],["avšak","","however"],
+        ["přičemž","","whereby/while"],["jednotka","f.","unit"],["postupovat","","to advance"],
+        ["směrem na + acc.","","in the direction of"],["pod kontrolou","","under control"],
+        ["velitelství","n.","command HQ"],["vydat rozkaz","","to issue an order"],
+        ["úspěšně","","successfully"],["dokončit pf.","","to complete/finish"],
+      ]},
+      { type: "quiz", title: "Quick Check", items: [
+        { q: "What is 'podle' and what case does it take?", a: "podle = according to, takes genitive: podle zprávy (according to the report)" },
+        { q: "How do you say 'The situation is under control'?", a: "Situace je pod kontrolou." },
+        { q: "What is the Hindi parallel for news-register Czech?", a: "Like Doordarshan समाचार की हिंदी — formal, dense, different from spoken language" },
+        { q: "What does 'velitelství' mean?", a: "command headquarters / HQ" },
+      ]},
+      { type: "pdfs", files: [{ label: "Listening Workbook 1 (Units 1–5)", path: `${B}/t 3/Czech Proficiency Improvement Course/Vol 01 Listening Workbook 01 Units 01-05.pdf` }, { label: "Reading Workbook 1 (Units 1–5)", path: `${B}/t 3/Czech Proficiency Improvement Course/Vol 01 Reading Workbook 01  Units 01-05.pdf` }]},
+    ]},
+    { id: "p-02", group: "prof-tape", title: "Workbooks 2–3: Units 6–15", tapeLabel: "Tape 02", tag: "Units 6–15", audio: `${PRF}/Tape 02 Workbook 02-03.mp3`, audioLabel: "Tape 02 — Workbooks 2–3 (Units 6–15)", sections: [
+      { type: "teacher", title: "Units 6–15 — Military Reports and Logistics", html: `
+        <div class="teacher-note">
+          These units focus on military reporting language: strength reports (<em>hlášení o síle</em>), logistics, and unit identification. You will hear authentic-style intercepts and radio traffic.<br><br>
+          Key new structure: <strong>reported numbers</strong> in Czech. Military reports use very precise number language — ordinals, fractions, and unit counts all with proper case agreement.
+        </div>
+        <div class="fun-scene">   🪖 MILITARY REPORT STRUCTURE 🪖
+
+   HLÁŠENÍ (Report) format:
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   Od:   [jednotka] — FROM: [unit]
+   Komu: [velitelství] — TO: [HQ]
+   Věc:  [téma] — RE: [subject]
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   Stav k [datum]: Status as of [date]:
+   Počet mužů: [číslo] — Personnel count
+   Zbraně:     [seznam] — Weapons: [list]
+   Poloha:     [místo] — Position: [place]
+
+<span class="caption">Every military report follows this structure — learn it and you can decode any intercept</span></div>` },
+      { type: "berlitz", title: "Report Language", items: [
+        { pic: "📊", cz: "Stav mužstva: sto padesát mužů.", en: "Personnel strength: 150 men.", note: "stav = status/strength. mužstvo = personnel/troops. genitive after numbers 5+." },
+        { pic: "🎯", cz: "Jednotka zaujala postavení.", en: "The unit took up position.", note: "zaujmout postavení = to take up position. pf. zaujala = took up." },
+        { pic: "📍", cz: "Poloha: severně od Brna.", en: "Position: north of Brno.", note: "poloha = position/location. severně od = north of + genitive." },
+        { pic: "⚠️", cz: "Ztráty: tři ranění, jeden padlý.", en: "Casualties: three wounded, one fallen.", note: "ztráty = losses/casualties. raněný = wounded. padlý = fallen/KIA." },
+      ]},
+      { type: "vocab", title: "Military Report Vocabulary", rows: [
+        ["hlášení","n.","report"],["stav mužstva","","personnel strength"],["poloha","f.","position/location"],
+        ["zaujmout postavení","","to take up position"],["ztráty","f.pl.","casualties/losses"],
+        ["raněný","m.","wounded (person)"],["padlý","m.","fallen (KIA)"],
+        ["zásobování","n.","supply/logistics"],["munice","f.","ammunition"],
+      ]},
+      { type: "quiz", title: "Quick Check", items: [
+        { q: "What does 'stav mužstva' mean?", a: "personnel strength — the count of soldiers present" },
+        { q: "How do you say 'three wounded, one fallen'?", a: "tři ranění, jeden padlý" },
+        { q: "What does 'zaujmout postavení' mean?", a: "to take up position (military)" },
+      ]},
+      { type: "pdfs", files: [{ label: "Listening Workbook 2–5 (Units 6–25)", path: `${B}/t 3/Czech Proficiency Improvement Course/Vol 02 Listening Workbook 02-05 Units 06-25.pdf` }, { label: "Reading Workbook 2–5 (Units 6–25)", path: `${B}/t 3/Czech Proficiency Improvement Course/Vol 02 Reading Workbook 02-05 Units 06-25.pdf` }]},
+    ]},
+    { id: "p-03", group: "prof-tape", title: "Workbook 4: Units 16–20", tapeLabel: "Tape 03", tag: "Units 16–20", audio: `${PRF}/Tape 03 Workbook 04.mp3`, audioLabel: "Tape 03 — Workbook 4 (Units 16–20)", sections: [
+      { type: "teacher", title: "Units 16–20 — Tactical Communication", html: `
+        <div class="teacher-note">
+          Tactical comms vocabulary: orders, positions, fire missions. Key verbs: <em>zahájit</em> (to initiate), <em>přerušit</em> (to interrupt/break off), <em>stáhnout se</em> (to withdraw), <em>krýt</em> (to cover).<br><br>
+          These are all <strong>imperative</strong> forms in military context — commands barked over radio. The imperative for <em>-ovat</em> verbs: zahajte! (formal), zaháj! (singular). For reflexive: stáhněte se!
+        </div>
+        <div class="fun-scene">   📡 TACTICAL COMMUNICATION 📡
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   ZAHÁJIT   = INITIATE 🟢
+   PŘERUŠIT  = BREAK OFF 🔴
+   STÁHNOUT SE = WITHDRAW ↩️
+   KRÝT      = COVER/PROTECT 🛡️
+   POSTUPOVAT = ADVANCE →
+   ZASTAVIT  = HALT ✋
+
+<span class="caption">Six verbs = six tactical commands — master these and you decode any Czech ops order</span></div>` },
+      { type: "berlitz", title: "Tactical Commands", items: [
+        { pic: "📡", cz: "Zahajte palbu!", en: "Open fire! (imperative)", note: "zahájit → zahajte (formal imperative plural). palba = fire (gunfire)." },
+        { pic: "🛡️", cz: "Kryjte záda!", en: "Cover the rear!", note: "krýt → kryjte. záda = back/rear. Keep the team safe!" },
+        { pic: "↩️", cz: "Stáhněte se na výchozí postavení.", en: "Withdraw to start position.", note: "stáhnout se → stáhněte se. výchozí = initial/starting. postavení = position." },
+        { pic: "✋", cz: "Zastavit! Držte pozici.", en: "Halt! Hold position.", note: "zastavit = to stop. držet = to hold. pozice = position." },
+      ]},
+      { type: "quiz", title: "Quick Check", items: [
+        { q: "What does 'zahájit' mean?", a: "to initiate/begin — zahajte palbu! = open fire!" },
+        { q: "How do you say 'Withdraw!' (imperative plural)?", a: "Stáhněte se!" },
+        { q: "What is 'palebné postavení'?", a: "firing position (palebný = fire/shooting, postavení = position)" },
+      ]},
+      { type: "pdfs", files: [{ label: "Listening Workbook 2–5 (Units 6–25)", path: `${B}/t 3/Czech Proficiency Improvement Course/Vol 02 Listening Workbook 02-05 Units 06-25.pdf` }, { label: "Reading Workbook 2–5 (Units 6–25)", path: `${B}/t 3/Czech Proficiency Improvement Course/Vol 02 Reading Workbook 02-05 Units 06-25.pdf` }]},
+    ]},
+    { id: "p-04", group: "prof-tape", title: "Workbook 5: Units 21–25", tapeLabel: "Tape 04", tag: "Units 21–25", audio: `${PRF}/Tape 04 Workbook 05.mp3`, audioLabel: "Tape 04 — Workbook 5 (Units 21–25)", sections: [
+      { type: "teacher", title: "Units 21–25 — Field Reports and Order of Battle", html: `
+        <div class="teacher-note">
+          Order of battle (<em>pořad bitvy / bojové sestavení</em>) describes how forces are organized for combat. You will hear: <em>první sled</em> (first echelon), <em>druhý sled</em> (second echelon), <em>záloha</em> (reserve), <em>předvoj</em> (vanguard).<br><br>
+          Hindi parallel: think of <em>sled</em> (echelon) like <em>पंक्ति</em> (pankti = row/rank) — the order in which units fight.
+        </div>` },
+      { type: "berlitz", title: "Order of Battle", items: [
+        { pic: "⚔️", cz: "První sled útočí, druhý sled následuje.", en: "First echelon attacks, second follows.", note: "sled = echelon (literally 'sequence'). následovat = to follow." },
+        { pic: "🔄", cz: "Záloha čeká na rozkaz.", en: "The reserve waits for the order.", note: "záloha = reserve (also: backup, savings). čekat na = to wait for." },
+        { pic: "🗺️", cz: "Předvoj hlásí kontakt s nepřítelem.", en: "Vanguard reports contact with enemy.", note: "předvoj = vanguard (před = before + voj = troops). nepřítel = enemy." },
+        { pic: "📋", cz: "Bojové sestavení je připraveno.", en: "Combat formation is ready.", note: "bojový = combat/battle (adj). sestavení = formation/arrangement. připraveno = ready." },
+      ]},
+      { type: "quiz", title: "Quick Check", items: [
+        { q: "What is 'záloha'?", a: "reserve (military) — the unit held back for decisive moments" },
+        { q: "What does 'první sled' mean?", a: "first echelon — the leading attack formation" },
+        { q: "How do you say 'The vanguard reports...'?", a: "Předvoj hlásí..." },
+      ]},
+      { type: "pdfs", files: [{ label: "Listening Workbook 2–5 (Units 6–25)", path: `${B}/t 3/Czech Proficiency Improvement Course/Vol 02 Listening Workbook 02-05 Units 06-25.pdf` }, { label: "Reading Workbook 2–5", path: `${B}/t 3/Czech Proficiency Improvement Course/Vol 02 Reading Workbook 02-05 Units 06-25.pdf` }]},
+    ]},
+    { id: "p-05", group: "prof-tape", title: "Workbook 6: Units 26–30", tapeLabel: "Tape 05", tag: "Units 26–30", audio: `${PRF}/Tape 05 Workbook 06.mp3`, audioLabel: "Tape 05 — Workbook 6 (Units 26–30)", sections: [
+      { type: "teacher", title: "Units 26–30 — Multi-Speaker Intercepts", html: `
+        <div class="teacher-note">
+          At this level you work with <strong>multi-speaker intercepts</strong> — conversations between units on radio. Key challenge: identifying speakers, understanding through static, decoding abbreviated military language.<br><br>
+          Listen for unit designators: <em>Delta tři</em> (Delta three), <em>Alfa dvě</em> (Alpha two). Radio procedure in Czech follows the same NATO format but in Czech — a great pattern to learn.
+        </div>` },
+      { type: "berlitz", title: "Radio Intercept Language", items: [
+        { pic: "📻", cz: "Delta tři volá Alfa dvě, přijímáte?", en: "Delta 3 calling Alpha 2, do you receive?", note: "volat = to call. přijímat = to receive. Standard radio check." },
+        { pic: "🎙️", cz: "Přijímám, přijímám — hlásím kontakt.", en: "Receiving, receiving — reporting contact.", note: "Repeating 'přijímám' = strong receive. hlásit = to report." },
+        { pic: "📡", cz: "Spojení není jasné, opakujte.", en: "Connection unclear, repeat.", note: "spojení = connection/link. jasný = clear. opakovat → opakujte (imperative)." },
+        { pic: "✅", cz: "Přijato, konec.", en: "Received, out.", note: "přijato = received (past passive). konec = end. Standard radio out." },
+      ]},
+      { type: "quiz", title: "Quick Check", items: [
+        { q: "What does 'přijímáte?' mean?", a: "Do you receive? (radio check — are you getting this transmission?)" },
+        { q: "How do you say 'Repeat' on radio?", a: "Opakujte! (imperative plural/formal)" },
+        { q: "What is 'konec' at the end of a radio message?", a: "'Out' — end of transmission" },
+      ]},
+      { type: "pdfs", files: [{ label: "Listening Workbook 6–9 (Units 26–45)", path: `${B}/t 3/Czech Proficiency Improvement Course/Vol 03 Listening Workbook 06-09 Units 26-45.pdf` }, { label: "Reading Workbook 6–9", path: `${B}/t 3/Czech Proficiency Improvement Course/Vol 03 Reading Workbook 06-09 Units 26-45.pdf` }]},
+    ]},
+    { id: "p-06", group: "prof-tape", title: "Workbook 7: Units 31–35", tapeLabel: "Tape 06", tag: "Units 31–35", audio: `${PRF}/Tape 06 Workbook 07.mp3`, audioLabel: "Tape 06 — Workbook 7 (Units 31–35)", sections: [
+      { type: "teacher", title: "Units 31–35 — High-Speed Listening", html: `
+        <div class="teacher-note">
+          Czech spoken at full speed sounds very different from textbook Czech. Key reductions in natural speech:<br>
+          • <em>jsem</em> → <em>sem</em> (I am)<br>
+          • <em>jsou</em> → <em>sou</em> (they are)<br>
+          • <em>nevím</em> → <em>nevim</em> (I don't know)<br>
+          • <em>to je</em> → <em>toje</em> (that is)<br><br>
+          Your ear must adjust. Strategy: listen once without reading, then check the script. This builds real comprehension — not just reading along!
+        </div>` },
+      { type: "berlitz", title: "Fast Speech Patterns", items: [
+        { pic: "🏃", cz: "Jdeme rychle — musíme stihnout vlak.", en: "We're going fast — we must catch the train.", note: "stihnout = to catch (in time). musíme = we must. This is real spoken Czech speed." },
+        { pic: "🗣️", cz: "Sem tady, kde si?", en: "I'm here, where are you? (colloquial)", note: "Sem = jsem (am). si = jsi (are). Very common in spoken Czech, non-standard writing." },
+        { pic: "💨", cz: "To prostě nejde jinak.", en: "It simply can't be done differently.", note: "prostě = simply/just. nejde = doesn't work/can't. jinak = differently." },
+        { pic: "🎧", cz: "Poslouchejte pozorně!", en: "Listen carefully! (imperative plural)", note: "poslouchat → poslouchejte. pozorně = carefully/attentively." },
+      ]},
+      { type: "quiz", title: "Quick Check", items: [
+        { q: "What does 'jsem' sound like in fast speech?", a: "'sem' — the j is dropped: Sem tady = I'm here" },
+        { q: "What does 'stihnout' mean?", a: "to catch / to manage to do in time — musím stihnout vlak (I must catch the train)" },
+        { q: "How do you say 'Listen carefully!'?", a: "Poslouchejte pozorně!" },
+      ]},
+      { type: "pdfs", files: [{ label: "Listening Workbook 6–9 (Units 26–45)", path: `${B}/t 3/Czech Proficiency Improvement Course/Vol 03 Listening Workbook 06-09 Units 26-45.pdf` }, { label: "Reading Workbook 6–9", path: `${B}/t 3/Czech Proficiency Improvement Course/Vol 03 Reading Workbook 06-09 Units 26-45.pdf` }]},
+    ]},
+    { id: "p-07", group: "prof-tape", title: "Workbook 8: Units 36–40", tapeLabel: "Tape 07", tag: "Units 36–40", audio: `${PRF}/Tape 07 Workbook 08.mp3`, audioLabel: "Tape 07 — Workbook 8 (Units 36–40)", sections: [
+      { type: "teacher", title: "Units 36–40 — Advanced Military Vocabulary: NBC", html: `
+        <div class="teacher-note">
+          Advanced military ops vocabulary includes NBC topics — nuclear, biological, chemical.<br>
+          In Czech: <strong>JBC = Jaderné, Biologické, Chemické</strong>.<br><br>
+          Key terms: <em>dekontaminace</em> (decontamination), <em>ochrana</em> (protection), <em>výstraha</em> (warning/alert), <em>úrovně pohotovosti</em> (readiness levels).<br><br>
+          Fascinating Cold War vocabulary — these materials were written when Czechoslovakia was planning actual NBC defense scenarios!
+        </div>` },
+      { type: "berlitz", title: "NBC and Alert Language", items: [
+        { pic: "☢️", cz: "Chemický poplach! Nasaďte masky!", en: "Chemical alarm! Put on masks!", note: "poplach = alarm/alert. nasadit masku → nasaďte masky (imperative plural)." },
+        { pic: "🛡️", cz: "Dekontaminace je nutná.", en: "Decontamination is necessary.", note: "dekontaminace = decontamination. nutný = necessary." },
+        { pic: "⚠️", cz: "Výstraha úrovně dvě.", en: "Level two alert.", note: "výstraha = warning/alert. úroveň = level (f. noun, genitive: úrovně)." },
+        { pic: "🔔", cz: "Pohotovost! Všechna mužstva nastoupit!", en: "Alert! All personnel fall in!", note: "pohotovost = readiness/alert. nastoupit = to fall in (military). mužstvo = personnel." },
+      ]},
+      { type: "quiz", title: "Quick Check", items: [
+        { q: "What is JBC in Czech military abbreviation?", a: "Jaderné, Biologické, Chemické — Nuclear, Biological, Chemical" },
+        { q: "What does 'dekontaminace' mean?", a: "decontamination — cleaning after NBC exposure" },
+        { q: "How do you say 'Put on masks!'?", a: "Nasaďte masky!" },
+      ]},
+      { type: "pdfs", files: [{ label: "Listening Workbook 6–9 (Units 26–45)", path: `${B}/t 3/Czech Proficiency Improvement Course/Vol 03 Listening Workbook 06-09 Units 26-45.pdf` }, { label: "Reading Workbook 6–9", path: `${B}/t 3/Czech Proficiency Improvement Course/Vol 03 Reading Workbook 06-09 Units 26-45.pdf` }]},
+    ]},
+    { id: "p-08", group: "prof-tape", title: "Workbook 9: Units 41–45", tapeLabel: "Tape 08", tag: "Units 41–45", audio: `${PRF}/Tape 08 Workbook 09.mp3`, audioLabel: "Tape 08 — Workbook 9 (Units 41–45)", sections: [
+      { type: "teacher", title: "Units 41–45 — Near-Mastery Level", html: `
+        <div class="teacher-note">
+          Units 41–45 are near-mastery level. You should now be able to:<br>
+          • Understand 80%+ of authentic Czech radio<br>
+          • Read military documents at speed<br>
+          • Write operational summaries in Czech<br><br>
+          The remaining 20% is <strong>vocabulary breadth</strong> — which only comes from continued exposure. Keep listening every day. Your brain is building its Czech network!
+        </div>` },
+      { type: "berlitz", title: "Near-Mastery Sentences", items: [
+        { pic: "🎯", cz: "Cíl byl zneškodněn.", en: "The target was neutralized.", note: "zneškodnit = to neutralize/render harmless. byl zneškodněn = was neutralized (passive)." },
+        { pic: "📊", cz: "Situační zpráva hovoří jasně.", en: "The situation report speaks clearly.", note: "situační = situational. zpráva = report. hovořit = to speak." },
+        { pic: "🏆", cz: "Mise byla splněna.", en: "The mission was accomplished.", note: "mise = mission. splnit = to accomplish/fulfill. byla splněna = was accomplished (passive)." },
+        { pic: "🌐", cz: "Koordinace s NATO probíhá standardně.", en: "NATO coordination is proceeding normally.", note: "koordinace = coordination. probíhat = to proceed/be in progress. standardně = normally." },
+      ]},
+      { type: "quiz", title: "Quick Check", items: [
+        { q: "What does 'zneškodnit' mean?", a: "to neutralize / render harmless — cíl byl zneškodněn (the target was neutralized)" },
+        { q: "How do you say 'The mission was accomplished'?", a: "Mise byla splněna." },
+        { q: "What percentage comprehension is the DLI goal at this level?", a: "80%+ of authentic Czech — the remaining 20% comes from vocabulary exposure" },
+      ]},
+      { type: "pdfs", files: [{ label: "Listening Workbook 6–9 (Units 26–45)", path: `${B}/t 3/Czech Proficiency Improvement Course/Vol 03 Listening Workbook 06-09 Units 26-45.pdf` }]},
+    ]},
+    { id: "p-09", group: "prof-tape", title: "Workbook 10: Units 46–50", tapeLabel: "Tape 09", tag: "Units 46–50", audio: `${PRF}/Tape 09 Workbook 10.mp3`, audioLabel: "Tape 09 — Workbook 10 (Units 46–50)", sections: [
+      { type: "teacher", title: "Units 46–50 — Final Mastery", html: `
+        <div class="teacher-note">
+          Final 5 units of the Proficiency course. You are at <strong>ILR 2–2+</strong> level. That means you can discuss your field confidently in Czech, read complex documents, and understand native speakers in professional contexts.<br><br>
+          Výborně! Now maintain it — use Czech every week. Language is like fitness: use it or lose it!
+        </div>
+        <div class="fun-scene">   🏆 PROFICIENCY COURSE COMPLETE 🏆
+
+   ILR Level 1   ✅  Survival Czech
+   ILR Level 1+  ✅  Limited working proficiency
+   ILR Level 2   ✅  Professional working proficiency
+   ILR Level 2+  ✅  Advanced professional ← YOU ARE HERE
+
+   What you can do now:
+   ✅ Understand Czech radio broadcasts
+   ✅ Read military/technical documents
+   ✅ Conduct professional meetings in Czech
+   ✅ Write formal reports and correspondence
+
+   Výborně! Jste skvělí!
+
+<span class="caption">From zero Czech to ILR 2+ — that is a remarkable achievement!</span></div>` },
+      { type: "berlitz", title: "Mastery-Level Czech", items: [
+        { pic: "🎓", cz: "Ovládám češtinu na profesionální úrovni.", en: "I command Czech at professional level.", note: "ovládat = to command/master. profesionální = professional. úroveň = level." },
+        { pic: "📰", cz: "Čtu české noviny bez problémů.", en: "I read Czech newspapers without difficulty.", note: "číst = to read. noviny = newspapers. bez problémů = without difficulty." },
+        { pic: "🤝", cz: "Mohu jednat v češtině.", en: "I can conduct business in Czech.", note: "jednat = to act/conduct (business). v češtině = in Czech language." },
+        { pic: "🇨🇿", cz: "Vítám vás v České republice!", en: "Welcome to the Czech Republic! (formal)", note: "vítat = to welcome. vás = you (formal/plural). v + locative." },
+      ]},
+      { type: "quiz", title: "Quick Check", items: [
+        { q: "What ILR level does the Proficiency Course aim for?", a: "Level 2–2+ (Professional working proficiency to Advanced professional)" },
+        { q: "How do you say 'I command Czech at professional level'?", a: "Ovládám češtinu na profesionální úrovni." },
+        { q: "What does 'Jste skvělí!' mean?", a: "You are great/excellent! (plural — praising a group)" },
+      ]},
+      { type: "pdfs", files: [{ label: "Listening Workbook 10 (Units 46–50)", path: `${B}/t 3/Czech Proficiency Improvement Course/Vol 04 Listening Workbook 10 Units 46-50.pdf` }, { label: "Reading Workbook 10", path: `${B}/t 3/Czech Proficiency Improvement Course/Vol 04 Reading Workbook 10 Units 46-50.pdf` }]},
+    ]},
   ]
 },
 
@@ -2311,16 +2561,179 @@ const COURSES = [
     { id: "art-tape", label: "Artillery Tapes (10 tapes × 2 sides)", defaultOpen: true },
   ],
   units: [
-    { id: "art-01a", group: "art-tape", title: "Tape 1 Side 1", tapeLabel: "Tape 01A", tag: "Artillery", audio: `${ART}/Tape 01 Side 1.mp3`, audioLabel: "Artillery Tape 01 Side 1", sections: [{ type: "intro", text: "Introduction to Czechoslovak Artillery. Course covers: unit composition, organization, weapons, fire missions, logistics. Begin with organizational structure and identification of artillery units." }, { type: "pdfs", files: [{ label: "Course Manual", path: `${B}/t 2/Czechoslovak Artillery/Course Manual.pdf` }, { label: "Composition, Organization & ID", path: `${B}/t 2/Czechoslovak Artillery/Composition Organization & Identification.pdf` }]}]},
-    { id: "art-01b", group: "art-tape", title: "Tape 1 Side 2", tapeLabel: "Tape 01B", tag: "Artillery", audio: `${ART}/Tape 01 Side 2.mp3`, audioLabel: "Artillery Tape 01 Side 2", sections: [{ type: "intro", text: "Continuation of unit composition and identification." }, { type: "pdfs", files: [{ label: "Czechoslovak Artillery (main text)", path: `${B}/t 2/Czechoslovak Artillery/Czechoslovak Artillery.pdf` }, { label: "Job Aid", path: `${B}/t 2/Czechoslovak Artillery/Job Aid.pdf` }]}]},
-    { id: "art-02a", group: "art-tape", title: "Tape 2 Side 1", tapeLabel: "Tape 02A", tag: "Strength", audio: `${ART}/Tape 02 Side 1.mp3`, audioLabel: "Artillery Tape 02 Side 1", sections: [{ type: "intro", text: "Personnel strength reporting. Topics: unit strength, losses, replacements." }, { type: "pdfs", files: [{ label: "Strength — Personnel", path: `${B}/t 2/Czechoslovak Artillery/Strength-Personnel.pdf` }, { label: "Strength — Weapons & Ammo", path: `${B}/t 2/Czechoslovak Artillery/Strength Weapons & Ammunition.pdf` }]}]},
-    { id: "art-02b", group: "art-tape", title: "Tape 2 Side 2", tapeLabel: "Tape 02B", tag: "Strength", audio: `${ART}/Tape 02 Side 2.mp3`, audioLabel: "Artillery Tape 02 Side 2", sections: [{ type: "intro", text: "Weapons and ammunition inventories." }, { type: "pdfs", files: [{ label: "Strength — Weapons & Ammo", path: `${B}/t 2/Czechoslovak Artillery/Strength Weapons & Ammunition.pdf` }]}]},
-    { id: "art-03a", group: "art-tape", title: "Tape 3 Side 1", tapeLabel: "Tape 03A", tag: "Mission", audio: `${ART}/Tape 03 Side 1.mp3`, audioLabel: "Artillery Tape 03 Side 1", sections: [{ type: "intro", text: "Mission reporting: fire missions, target descriptions, coordinates." }, { type: "pdfs", files: [{ label: "Mission", path: `${B}/t 2/Czechoslovak Artillery/Mission.pdf` }]}]},
-    { id: "art-03b", group: "art-tape", title: "Tape 3 Side 2", tapeLabel: "Tape 03B", tag: "Mission", audio: `${ART}/Tape 03 Side 2.mp3`, audioLabel: "Artillery Tape 03 Side 2", sections: [{ type: "intro", text: "Advanced mission language." }, { type: "pdfs", files: [{ label: "Mission", path: `${B}/t 2/Czechoslovak Artillery/Mission.pdf` }, { label: "Air Defense", path: `${B}/t 2/Czechoslovak Artillery/Air Defense.pdf` }]}]},
-    { id: "art-04a", group: "art-tape", title: "Tape 4 Side 1 — Logistics", tapeLabel: "Tape 04A", tag: "Logistics", audio: `${ART}/Tape 04 Side 1.mp3`, audioLabel: "Artillery Tape 04 Side 1", sections: [{ type: "intro", text: "Artillery logistics: food, water, vehicle maintenance, petroleum." }, { type: "pdfs", files: [{ label: "Logistics — Food, Water, Vehicles, POL", path: `${B}/t 2/Czechoslovak Artillery/Logistics Food & Water,Vehicles,Petroleum,Oil & Lubricants.pdf` }]}]},
-    { id: "art-04b", group: "art-tape", title: "Tape 4 Side 2 — Weapons Logistics", tapeLabel: "Tape 04B", tag: "Logistics", audio: `${ART}/Tape 04 Side 2.mp3`, audioLabel: "Artillery Tape 04 Side 2", sections: [{ type: "intro", text: "Weapons and ammunition logistics." }, { type: "pdfs", files: [{ label: "Logistics — Weapons & Ammo", path: `${B}/t 2/Czechoslovak Artillery/Logistics Weapons & Ammunition.pdf` }]}]},
-    { id: "art-05a", group: "art-tape", title: "Tape 5 Side 1 — Training/Tactics", tapeLabel: "Tape 05A", tag: "Tactics", audio: `${ART}/Tape 05 Side 1.mp3`, audioLabel: "Artillery Tape 05 Side 1", sections: [{ type: "intro", text: "Artillery training and tactics: fire support, deployment, defensive positions." }, { type: "pdfs", files: [{ label: "Training and Tactics 01", path: `${B}/t 2/Czechoslovak Artillery/Training and Tactics 01.pdf` }, { label: "Training and Tactics", path: `${B}/t 2/Czechoslovak Artillery/Training and Tactics.pdf` }]}]},
-    { id: "art-05b", group: "art-tape", title: "Tape 5 Side 2", tapeLabel: "Tape 05B", tag: "Tactics", audio: `${ART}/Tape 05 Side 2.mp3`, audioLabel: "Artillery Tape 05 Side 2", sections: [{ type: "intro", text: "Continued tactics and training." }, { type: "pdfs", files: [{ label: "Training and Tactics", path: `${B}/t 2/Czechoslovak Artillery/Training and Tactics.pdf` }]}]},
+    { id: "art-01a", group: "art-tape", title: "Tape 1 Side 1", tapeLabel: "Tape 01A", tag: "Artillery", audio: `${ART}/Tape 01 Side 1.mp3`, audioLabel: "Artillery Tape 01 Side 1", sections: [
+      { type: "teacher", title: "Welcome to Czechoslovak Artillery!", html: `
+        <div class="teacher-note">
+          Welcome to the Czechoslovak Artillery specialist course! These are authentic DLI materials from the Cold War era — you will learn vocabulary used to analyze Soviet-bloc military forces.<br><br>
+          The Czech word for artillery: <strong>dělostřelectvo</strong> — from <em>dělo</em> (cannon/weapon) + <em>střelet</em> (to shoot). Literally "weapon-shooting force"!<br><br>
+          Fascinating historical linguistics. These tapes were made to train US Army linguists to understand Czechoslovak military broadcasts.
+        </div>
+        <div class="fun-scene">   💥 CZECHOSLOVAK ARTILLERY 💥
+   dělostřelectvo = "weapon-shooting force"
+
+   STRUCTURE:
+   armáda (army) → sbor (corps) → divize (division)
+                → pluk (regiment) → prapor (battalion)
+                → baterie (battery) ← ARTILLERY UNIT
+
+   KEY EQUIPMENT:
+   🔫 houfnice = howitzer
+   🚀 raketový systém = rocket system
+   💣 minometná četa = mortar platoon
+
+<span class="caption">Every 🔫 houfnice (howitzer) in a baterie (battery) is waiting for a rozkaz (order)</span></div>` },
+      { type: "berlitz", title: "Artillery Unit Language", items: [
+        { pic: "💥", cz: "Dělostřelectvo podporuje pěchotu.", en: "Artillery supports infantry.", note: "podporovat = to support. pěchota = infantry. Artillery's main job!" },
+        { pic: "🔫", cz: "Houfnice je namířena na cíl.", en: "The howitzer is aimed at the target.", note: "namířit = to aim. namířena = aimed (passive). cíl = target." },
+        { pic: "🗺️", cz: "Baterie zaujala palebné postavení.", en: "The battery took up firing position.", note: "baterie = battery (artillery unit). palebné postavení = firing position." },
+        { pic: "📡", cz: "Dělostřelectvo čeká na rozkaz k palbě.", en: "Artillery awaits the order to fire.", note: "čekat na = to wait for. rozkaz k palbě = order to fire. k + dative." },
+      ]},
+      { type: "pdfs", files: [{ label: "Course Manual", path: `${B}/t 2/Czechoslovak Artillery/Course Manual.pdf` }, { label: "Composition, Organization & ID", path: `${B}/t 2/Czechoslovak Artillery/Composition Organization & Identification.pdf` }]},
+    ]},
+    { id: "art-01b", group: "art-tape", title: "Tape 1 Side 2", tapeLabel: "Tape 01B", tag: "Artillery", audio: `${ART}/Tape 01 Side 2.mp3`, audioLabel: "Artillery Tape 01 Side 2", sections: [
+      { type: "teacher", title: "Artillery Unit Composition", html: `
+        <div class="teacher-note">
+          Artillery unit composition: <em>baterie</em> (battery) = basic tactical unit with 4–6 guns. <em>divizion</em> (battalion equivalent) = 2–3 batteries. Full vocabulary for identifying and reporting unit strength.<br><br>
+          <strong>Genitive after numbers:</strong> two batteries = <em>dvě baterie</em> (nom pl), but five batteries = <em>pět baterií</em> (gen pl). The same rule you learned for other nouns.
+        </div>` },
+      { type: "berlitz", title: "Unit Composition Language", items: [
+        { pic: "🪖", cz: "Baterie má šest houfnic.", en: "The battery has six howitzers.", note: "šest + genitive plural: houfnic (gen pl of houfnice). mít = to have." },
+        { pic: "📋", cz: "Divizion se skládá ze tří baterií.", en: "The battalion consists of three batteries.", note: "skládat se z = to consist of + genitive. ze tří = from three." },
+        { pic: "🔢", cz: "Celková síla: sto padesát mužů.", en: "Total strength: 150 men.", note: "celková = total. síla = strength/force. sto padesát mužů = 150 men (gen pl)." },
+        { pic: "📍", cz: "Postavení je zde na mapě.", en: "The position is here on the map.", note: "postavení = position. zde = here. na mapě = on the map (locative)." },
+      ]},
+      { type: "pdfs", files: [{ label: "Czechoslovak Artillery (main text)", path: `${B}/t 2/Czechoslovak Artillery/Czechoslovak Artillery.pdf` }, { label: "Job Aid", path: `${B}/t 2/Czechoslovak Artillery/Job Aid.pdf` }]},
+    ]},
+    { id: "art-02a", group: "art-tape", title: "Tape 2 Side 1", tapeLabel: "Tape 02A", tag: "Strength", audio: `${ART}/Tape 02 Side 1.mp3`, audioLabel: "Artillery Tape 02 Side 1", sections: [
+      { type: "teacher", title: "Personnel Strength Reporting", html: `
+        <div class="teacher-note">
+          Strength reporting (<em>hlášení o síle</em>) is a core military skill. Czech strength reports use precise numbers with correct case:<br>
+          • <em>dva vojíni</em> (2 privates — nominative plural)<br>
+          • <em>pět vojínů</em> (5 privates — genitive plural)<br><br>
+          The number determines the case — a rule you have already learned. Here it is in real military reports!<br><br>
+          <em>vojín</em> = private soldier (the lowest rank). <em>nadporučík</em> = first lieutenant.
+        </div>` },
+      { type: "berlitz", title: "Strength Report Language", items: [
+        { pic: "📊", cz: "Stav: padesát mužů v poli.", en: "Strength: fifty men in the field.", note: "stav = status/strength. v poli = in the field (locative of pole)." },
+        { pic: "⚠️", cz: "Ztráty: dva ranění.", en: "Casualties: two wounded.", note: "ztráty = casualties/losses. dva ranění = two wounded (nominative pl, small number)." },
+        { pic: "✅", cz: "Doplňování provedeno.", en: "Reinforcement/replenishment completed.", note: "doplňování = replenishment/reinforcement. provedeno = completed (past passive neuter)." },
+        { pic: "📋", cz: "Hlásím: jednotka je bojeschopná.", en: "I report: unit is combat-ready.", note: "hlásím = I report. bojeschopný = combat-capable/ready." },
+      ]},
+      { type: "pdfs", files: [{ label: "Strength — Personnel", path: `${B}/t 2/Czechoslovak Artillery/Strength-Personnel.pdf` }, { label: "Strength — Weapons & Ammo", path: `${B}/t 2/Czechoslovak Artillery/Strength Weapons & Ammunition.pdf` }]},
+    ]},
+    { id: "art-02b", group: "art-tape", title: "Tape 2 Side 2", tapeLabel: "Tape 02B", tag: "Strength", audio: `${ART}/Tape 02 Side 2.mp3`, audioLabel: "Artillery Tape 02 Side 2", sections: [
+      { type: "teacher", title: "Weapons and Ammunition Inventories", html: `
+        <div class="teacher-note">
+          Ammunition reports: Czech uses <em>náboj</em> (round/cartridge), <em>granát</em> (shell/grenade), <em>zásoby střeliva</em> (ammunition stocks).<br><br>
+          Quantities always followed by correct case: <em>sto nábojů</em> (100 rounds — genitive plural).<br><br>
+          Note: <em>granát</em> in Czech means both grenade AND artillery shell — context tells you which. In artillery context it is always a shell.
+        </div>` },
+      { type: "berlitz", title: "Ammunition Report Language", items: [
+        { pic: "💣", cz: "Zásoby střeliva na tři dny.", en: "Ammunition stocks for three days.", note: "zásoby = stocks/supplies. střelivo = ammunition. na tři dny = for three days." },
+        { pic: "🔫", cz: "Každá houfnice má sto granátů.", en: "Each howitzer has 100 shells.", note: "každý = each/every. sto granátů = 100 shells (genitive plural after sto)." },
+        { pic: "🚛", cz: "Doplňování munice probíhá.", en: "Ammunition resupply is in progress.", note: "doplňování = replenishment. munice = ammunition. probíhat = to be in progress." },
+        { pic: "⚠️", cz: "Střelivo dochází — potřebujeme zásoby.", en: "Ammunition is running out — we need supplies.", note: "docházet = to run out/be used up. potřebovat = to need." },
+      ]},
+      { type: "pdfs", files: [{ label: "Strength — Weapons & Ammo", path: `${B}/t 2/Czechoslovak Artillery/Strength Weapons & Ammunition.pdf` }]},
+    ]},
+    { id: "art-03a", group: "art-tape", title: "Tape 3 Side 1", tapeLabel: "Tape 03A", tag: "Mission", audio: `${ART}/Tape 03 Side 1.mp3`, audioLabel: "Artillery Tape 03 Side 1", sections: [
+      { type: "teacher", title: "Fire Missions — The Core Artillery Task", html: `
+        <div class="teacher-note">
+          Fire mission (<em>palebný úkol</em>) is the core artillery task. Vocabulary: <em>cíl</em> (target), <em>souřadnice</em> (coordinates), <em>vzdálenost</em> (distance), <em>výchylka</em> (correction), <em>salva</em> (salvo).<br><br>
+          The fire command sequence is standardized across both NATO and Warsaw Pact — the <em>vocabulary</em> differs but the structure is identical. Learn the structure once, apply it in any army!
+        </div>` },
+      { type: "berlitz", title: "Fire Mission Language", items: [
+        { pic: "🎯", cz: "Cíl identifikován v souřadnicích čtyři-sedm-dva.", en: "Target identified at coordinates 4-7-2.", note: "souřadnice = coordinates (always plural). v souřadnicích = at coordinates (locative)." },
+        { pic: "🔫", cz: "Zahájit palbu na rozkaz.", en: "Open fire on command.", note: "zahájit palbu = to open fire. na rozkaz = on command/order." },
+        { pic: "📡", cz: "Výchylka: sto metrů vlevo.", en: "Correction: 100 metres left.", note: "výchylka = deviation/correction. vlevo = to the left. vpravo = to the right." },
+        { pic: "💥", cz: "Salva vypálena, čekáme na výsledky.", en: "Salvo fired, awaiting results.", note: "salva = salvo. vypálena = fired (passive). výsledky = results." },
+      ]},
+      { type: "pdfs", files: [{ label: "Mission", path: `${B}/t 2/Czechoslovak Artillery/Mission.pdf` }]},
+    ]},
+    { id: "art-03b", group: "art-tape", title: "Tape 3 Side 2", tapeLabel: "Tape 03B", tag: "Mission", audio: `${ART}/Tape 03 Side 2.mp3`, audioLabel: "Artillery Tape 03 Side 2", sections: [
+      { type: "teacher", title: "Advanced Fire Mission Types", html: `
+        <div class="teacher-note">
+          Advanced fire missions include:<br>
+          • <em>přehradná palba</em> (barrage fire) — a wall of fire<br>
+          • <em>přímá palba</em> (direct fire) — aimed directly at visible target<br>
+          • <em>nepřímá palba</em> (indirect fire) — lobbed over terrain at unseen target<br><br>
+          Czech preposition <em>na</em> + accusative for the target: <em>palba na cíl</em> (fire on target).
+        </div>` },
+      { type: "berlitz", title: "Advanced Fire Types", items: [
+        { pic: "💥", cz: "Přehradná palba zahájena.", en: "Barrage fire initiated.", note: "přehradná = barrage/blocking. zahájena = initiated (passive, feminine)." },
+        { pic: "🎯", cz: "Nepřímá palba na nepřátelské postavení.", en: "Indirect fire on enemy position.", note: "nepřímý = indirect. nepřátelský = enemy (adjective). postavení = position." },
+        { pic: "🛡️", cz: "Zahajte podpůrnou palbu!", en: "Initiate support fire!", note: "podpůrný = support (adjective). zahajte = initiate (imperative plural)." },
+        { pic: "✅", cz: "Palebný úkol splněn.", en: "Fire mission accomplished.", note: "palebný úkol = fire mission. splněn = accomplished (passive, masculine)." },
+      ]},
+      { type: "pdfs", files: [{ label: "Mission", path: `${B}/t 2/Czechoslovak Artillery/Mission.pdf` }, { label: "Air Defense", path: `${B}/t 2/Czechoslovak Artillery/Air Defense.pdf` }]},
+    ]},
+    { id: "art-04a", group: "art-tape", title: "Tape 4 Side 1 — Logistics", tapeLabel: "Tape 04A", tag: "Logistics", audio: `${ART}/Tape 04 Side 1.mp3`, audioLabel: "Artillery Tape 04 Side 1", sections: [
+      { type: "teacher", title: "Artillery Logistics — Food, Vehicles, Fuel", html: `
+        <div class="teacher-note">
+          Artillery logistics (<em>zásobování</em>): food (<em>stravování</em>), vehicles (<em>vozidla</em>), petroleum (<em>pohonné hmoty</em>, abbreviated <em>PHM</em>).<br><br>
+          Czech fuel vocabulary: <em>benzín</em> (petrol/gasoline), <em>nafta</em> (diesel), <em>mazivo</em> (lubricant).<br>
+          <em>PHM = pohonné hmoty a maziva</em> = petroleum, oil, and lubricants (POL in English military).
+        </div>` },
+      { type: "berlitz", title: "Logistics Language", items: [
+        { pic: "🚛", cz: "Zásobování pohonnými hmotami probíhá.", en: "Fuel supply is in progress.", note: "zásobování = supply/resupply. pohonné hmoty = fuels (instrumental plural after zásobování)." },
+        { pic: "🍲", cz: "Stravování jednotky je zajištěno.", en: "Unit catering is secured.", note: "stravování = catering/feeding. zajistit = to secure/arrange. zajištěno = secured (passive)." },
+        { pic: "🔧", cz: "Vozidla jsou v technickém stavu.", en: "Vehicles are in working order.", note: "vozidlo = vehicle. technický stav = technical condition/working order." },
+        { pic: "⛽", cz: "Potřebujeme doplnit PHM.", en: "We need to replenish POL.", note: "doplnit = to replenish/top up. PHM = pohonné hmoty a maziva (POL)." },
+      ]},
+      { type: "pdfs", files: [{ label: "Logistics — Food, Water, Vehicles, POL", path: `${B}/t 2/Czechoslovak Artillery/Logistics Food & Water,Vehicles,Petroleum,Oil & Lubricants.pdf` }]},
+    ]},
+    { id: "art-04b", group: "art-tape", title: "Tape 4 Side 2 — Weapons Logistics", tapeLabel: "Tape 04B", tag: "Logistics", audio: `${ART}/Tape 04 Side 2.mp3`, audioLabel: "Artillery Tape 04 Side 2", sections: [
+      { type: "teacher", title: "Weapons Maintenance and Supply", html: `
+        <div class="teacher-note">
+          Weapons maintenance (<em>údržba zbraní</em>) and supply. Key verbs:<br>
+          • <em>opravit</em> (to repair) — pf.<br>
+          • <em>zkontrolovat</em> (to check/inspect) — pf.<br>
+          • <em>vyměnit</em> (to replace) — pf.<br>
+          • <em>namazat</em> (to lubricate/oil) — pf.<br><br>
+          Note these are all <strong>perfective</strong> verbs — they describe completed actions in a report.
+        </div>` },
+      { type: "berlitz", title: "Maintenance Report Language", items: [
+        { pic: "🔧", cz: "Houfnice potřebuje opravu.", en: "The howitzer needs repair.", note: "potřebovat = to need. oprava = repair (noun). potřebuje opravu = needs a repair." },
+        { pic: "✅", cz: "Zbraně jsou zkontrolovány a připraveny.", en: "Weapons are inspected and ready.", note: "zkontrolovat → zkontrolovány (passive pl). připraveny = ready (passive pl)." },
+        { pic: "🔄", cz: "Vadná součástka byla vyměněna.", en: "The faulty component was replaced.", note: "vadný = faulty/defective. součástka = component/part. vyměněna = replaced (passive f.)." },
+        { pic: "🛠️", cz: "Opravna pracuje nepřetržitě.", en: "The repair shop works continuously.", note: "opravna = repair shop/workshop. nepřetržitě = continuously/without interruption." },
+      ]},
+      { type: "pdfs", files: [{ label: "Logistics — Weapons & Ammo", path: `${B}/t 2/Czechoslovak Artillery/Logistics Weapons & Ammunition.pdf` }]},
+    ]},
+    { id: "art-05a", group: "art-tape", title: "Tape 5 Side 1 — Training/Tactics", tapeLabel: "Tape 05A", tag: "Tactics", audio: `${ART}/Tape 05 Side 1.mp3`, audioLabel: "Artillery Tape 05 Side 1", sections: [
+      { type: "teacher", title: "Artillery Tactics — Fire Support Types", html: `
+        <div class="teacher-note">
+          Artillery tactics vocabulary:<br>
+          • <em>palebná příprava</em> (fire preparation = artillery prep before an assault)<br>
+          • <em>doprovodná palba</em> (accompanying fire = support during advance)<br>
+          • <em>soustředěná palba</em> (concentrated fire)<br><br>
+          These terms appear in all Warsaw Pact military doctrine. Knowing them lets you understand not just Czech, but Soviet-era military planning language across Eastern Europe.
+        </div>` },
+      { type: "berlitz", title: "Tactics Language", items: [
+        { pic: "💥", cz: "Palebná příprava trvá třicet minut.", en: "Fire preparation lasts thirty minutes.", note: "palebná příprava = fire preparation (artillery prep). trvat = to last/take time." },
+        { pic: "🚶", cz: "Pěchota postupuje za doprovodnou palbou.", en: "Infantry advances behind accompanying fire.", note: "postupovat = to advance. za + instrumental = behind. doprovodný = accompanying." },
+        { pic: "🎯", cz: "Soustředěná palba na klíčový cíl.", en: "Concentrated fire on key target.", note: "soustředěný = concentrated. klíčový = key/critical. na + accusative = on/at." },
+        { pic: "📋", cz: "Taktické cvičení probíhá podle plánu.", en: "Tactical exercise proceeding according to plan.", note: "cvičení = exercise/training. podle plánu = according to plan." },
+      ]},
+      { type: "pdfs", files: [{ label: "Training and Tactics 01", path: `${B}/t 2/Czechoslovak Artillery/Training and Tactics 01.pdf` }, { label: "Training and Tactics", path: `${B}/t 2/Czechoslovak Artillery/Training and Tactics.pdf` }]},
+    ]},
+    { id: "art-05b", group: "art-tape", title: "Tape 5 Side 2", tapeLabel: "Tape 05B", tag: "Tactics", audio: `${ART}/Tape 05 Side 2.mp3`, audioLabel: "Artillery Tape 05 Side 2", sections: [
+      { type: "teacher", title: "Defensive Artillery Positions", html: `
+        <div class="teacher-note">
+          Defensive artillery positions vocabulary:<br>
+          • <em>krytá palebná postavení</em> (covered firing positions)<br>
+          • <em>záložní postavení</em> (alternate/reserve positions)<br>
+          • <em>výměna palebného postavení</em> (change of firing position)<br><br>
+          Mobility is key in artillery: a battery that stays in one place too long gets destroyed by counter-battery fire. <em>Přesun</em> (move/displacement) is a critical word.
+        </div>` },
+      { type: "berlitz", title: "Defensive Position Language", items: [
+        { pic: "🛡️", cz: "Zaujměte kryté postavení!", en: "Take up covered position!", note: "zaujmout → zaujměte (imperative plural). krytý = covered/concealed." },
+        { pic: "🔄", cz: "Přesun na záložní postavení zahájen.", en: "Move to alternate position initiated.", note: "přesun = move/displacement. záložní = alternate/reserve. zahájen = initiated." },
+        { pic: "🗺️", cz: "Nové postavení je lépe krytá.", en: "New position is better covered.", note: "nové = new. lépe = better (comparative adverb). krytá = covered (adj)." },
+        { pic: "⏱️", cz: "Přesun musí být dokončen do úsvitu.", en: "Move must be completed by dawn.", note: "musí být = must be. dokončen = completed. do úsvitu = by dawn." },
+      ]},
+      { type: "pdfs", files: [{ label: "Training and Tactics", path: `${B}/t 2/Czechoslovak Artillery/Training and Tactics.pdf` }]},
+    ]},
     { id: "art-06a", group: "art-tape", title: "Tape 6 Side 1", tapeLabel: "Tape 06A", tag: "Air Defense", audio: `${ART}/Tape 06 Side 1.mp3`, audioLabel: "Artillery Tape 06 Side 1", sections: [{ type: "intro", text: "Air defense systems integrated with artillery." }, { type: "pdfs", files: [{ label: "Air Defense", path: `${B}/t 2/Czechoslovak Artillery/Air Defense.pdf` }]}]},
     { id: "art-06b", group: "art-tape", title: "Tape 6 Side 2", tapeLabel: "Tape 06B", tag: "Air Defense", audio: `${ART}/Tape 06 Side 2.mp3`, audioLabel: "Artillery Tape 06 Side 2", sections: [{ type: "intro", text: "Air defense operations and reporting." }, { type: "pdfs", files: [{ label: "Air Defense", path: `${B}/t 2/Czechoslovak Artillery/Air Defense.pdf` }]}]},
     { id: "art-07a", group: "art-tape", title: "Tape 7 Side 1", tapeLabel: "Tape 07A", tag: "Review", audio: `${ART}/Tape 07 Side 1.mp3`, audioLabel: "Artillery Tape 07 Side 1", sections: [{ type: "intro", text: "Review and consolidation: mixed scenarios." }, { type: "pdfs", files: [{ label: "Job Aid (quick reference)", path: `${B}/t 2/Czechoslovak Artillery/Job Aid.pdf` }]}]},
