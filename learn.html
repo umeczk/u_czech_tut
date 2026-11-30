@@ -1980,7 +1980,21 @@ const COURSES = [
     tag: "Numbers", audio: `${DRL}/Tape 01 Numbers Unit 01-11.mp3`,
     audioLabel: "Drill Tape 01 — Numbers Units 1–11",
     sections: [
-      { type: "intro", text: "Number drills Units 1–11. Repeat each number and phrase after the speaker." },
+      { type: "teacher", title: "Number Drills — Repeat After the Speaker!", html: `
+        <div class="teacher-note">These drill tapes are <strong>pure repetition practice</strong>. The speaker says a number or phrase — you repeat it aloud immediately. The goal is automatic recall: hearing <em>pět</em> and knowing it's 5 without thinking. Like the Hindi counting rhyme you learned as a child — just repeat until it's reflex.</div>
+        <div class="fun-scene">   🔢 CZECH NUMBERS — YOUR REFLEX DRILL 🔢
+
+   Hindi bridge: एक दो तीन चार पाँच
+                  ↕    ↕    ↕
+   Czech:        jeden dva tři čtyři pět
+
+   TRICK: Czech numbers 11-19 all end in -náct
+   (like English -teen: thir-TEEN, four-TEEN)
+   třináct = 13, čtrnáct = 14, patnáct = 15...
+
+   Numbers 5+ take GENITIVE PLURAL:
+   pět mužů = five men (not pět muž!)
+   This is like Hindi: पाँच आदमियों में</div>` },
       { type: "vocab", title: "Numbers 0–10", rows: [
         ["nula","","0"],["jedna / jeden","f./m.","1"],["dva / dvě","m./f.+n.","2"],
         ["tři","","3"],["čtyři","","4"],["pět","","5"],["šest","","6"],
@@ -3075,7 +3089,24 @@ západ  │  východ
       audio: `${MRT}/Tape ${String(n).padStart(2,"0")} Less ${String(n).padStart(2,"0")}.mp3`,
       audioLabel: `MRT Tape ${String(n).padStart(2,"0")} — Lesson ${n}`,
       sections: [
-        { type: "intro", text: `Lesson ${n} of the Motorized Rifle Troops specialist course. Topics vary: logistics, tactics, strength reporting, and operational scenarios.` },
+        { type: "teacher", title: `MRT Lesson ${n} — Listening & Analysis`, html: `
+          <div class="teacher-note">
+            <strong>Your task for this lesson:</strong> Listen to the tape and try to decode:<br>
+            1. <em>Who</em> is speaking? (unit, rank, role)<br>
+            2. <em>What</em> is happening? (action, event, order)<br>
+            3. <em>Where/When?</em> (location, time, direction)<br><br>
+            Use the PDFs alongside the audio to follow terminology. By this point in the MRT course you have all the core vocabulary — this lesson extends it with new scenarios and vocabulary combinations.
+          </div>
+          <div class="fun-scene">   🪖 MRT LESSON ${n} DECODE FRAMEWORK 🪖
+
+   WHO?   │ unit name + rank
+   WHAT?  │ action verb + object
+   WHERE? │ direction/location
+   WHEN?  │ time phrase
+
+   Listen for: hlásí (reports) · postupuje (advances)
+               zaujímá (takes up) · přijímá (receives)
+               vydává (issues) · plní (carries out)</div>` },
         { type: "pdfs", files: [
           { label: "Planning & Preparation", path: `${B}/t 2/Czechoslovak Motorized Rifle Troops/Planning & Preparation.pdf` },
           { label: "Job Aid", path: `${B}/t 2/Czechoslovak Motorized Rifle Troops/Job Aid.pdf` },
@@ -3263,7 +3294,29 @@ západ  │  východ
       tag: "Reference", audio: `${MRT}/Tape 01 Less 01.mp3`,
       audioLabel: "MRT Tape 01 (use as reference audio)",
       sections: [
-        { type: "intro", text: "Czechoslovak Rifle Troops reference materials. No dedicated audio for this sub-course — use alongside Motorized Rifle Troops tapes." },
+        { type: "teacher", title: "Rifle Troops — Your Reference Library", html: `
+          <div class="teacher-note">
+            The <strong>Czechoslovak Rifle Troops</strong> course has no dedicated audio tapes — it is a <em>reference PDF library</em>. Use these documents alongside the Motorized Rifle Troops audio tapes for deeper vocabulary and context.<br><br>
+            What's here: composition, mission, all logistics categories (comms, food/water, medical, NBC, vehicles/POL, weapons/ammo), callsigns &amp; frequencies, obstacles, tactics, and even interrogation termination procedures.<br><br>
+            <strong>Tip:</strong> For each MRT audio lesson, open the matching PDF here to see the visual aids — tables, diagrams, and checklists that the instructor references in the audio.
+          </div>
+          <div class="fun-scene">   📚 RIFLE TROOPS REFERENCE PDFs 📚
+
+   LOGISTICS (zásobování):
+   📡 Communications Equipment
+   🍲 Food &amp; Water
+   🏥 Medical
+   ☢️  NBC (Nuclear/Biological/Chemical)
+   🚗 Vehicles, Petroleum, Oil &amp; Lubricants
+   🔫 Weapons &amp; Ammunition
+
+   MISCELLANEOUS:
+   📻 Callsigns, Frequencies &amp; Passwords
+   🚧 Obstacles
+   ⚔️  Tactics &amp; Training (3 volumes)
+   🗣️  Termination of Interrogation
+
+   Use these while listening to MRT tapes!</div>` },
         { type: "pdfs", files: [
           { label: "Course Manual", path: `${B}/t 2/Czechoslovak Rifle Troops/Course Manual.pdf` },
           { label: "Mission", path: `${B}/t 2/Czechoslovak Rifle Troops/Mission.pdf` },
