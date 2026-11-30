@@ -170,6 +170,30 @@ header .subtitle { font-size: 0.75rem; opacity: 0.7; }
 .quiz-a { padding: 9px 14px; font-size: 0.82rem; color: #666; display: none; border-top: 1px solid var(--border); background: #fff; }
 .quiz-btn { padding: 4px 12px; font-size: 0.72rem; border: 1px solid var(--accent); color: var(--accent); background: none; border-radius: 4px; cursor: pointer; margin: 6px 14px; }
 .quiz-btn:hover { background: var(--active-bg); }
+
+/* Fun emoji scene */
+.fun-scene { background:#fff; border:2px solid #e0dbd0; border-radius:10px; padding:16px 20px; font-family:monospace; font-size:0.88rem; line-height:1.8; white-space:pre; overflow-x:auto; text-align:center; }
+.fun-scene .caption { font-family:-apple-system,sans-serif; font-size:0.72rem; color:#888; margin-top:8px; display:block; white-space:normal; text-align:center; }
+
+/* ── Teleprompter ── */
+#teleprompter { width:0; overflow:hidden; transition:width 0.25s ease; background:#0b1928; position:relative; flex-shrink:0; }
+#teleprompter.open { width:300px; overflow-y:auto; padding-bottom:60px; }
+#tp-inner { min-width:300px; }
+#tp-header { position:sticky; top:0; z-index:10; background:#0b1928; padding:10px 16px 8px; border-bottom:1px solid rgba(255,255,255,0.08); }
+#tp-title { font-size:0.65rem; font-weight:700; text-transform:uppercase; letter-spacing:0.1em; color:rgba(255,255,255,0.4); }
+#tp-status { font-size:0.68rem; color:#5ba3d9; margin-top:2px; }
+.tp-section { padding:8px 16px 2px; font-size:0.58rem; font-weight:700; text-transform:uppercase; letter-spacing:0.1em; color:rgba(255,255,255,0.22); margin-top:4px; }
+.tp-line { padding:9px 16px; cursor:pointer; border-left:3px solid transparent; transition:background 0.12s; }
+.tp-line:hover { background:rgba(255,255,255,0.05); }
+.tp-line.active { background:rgba(29,65,102,0.7); border-left-color:#5ba3d9; }
+.tp-cz { font-size:0.95rem; font-weight:600; color:#d8eaff; line-height:1.45; }
+.tp-line.active .tp-cz { font-size:1.05rem; color:#fff; }
+.tp-en { font-size:0.73rem; color:rgba(180,210,240,0.6); margin-top:2px; }
+.tp-line.active .tp-en { color:rgba(180,210,240,0.9); }
+.page-ref { display:inline-block; background:#1d4166; border:1px solid #2a5f8a; border-radius:4px; font-size:0.65rem; color:#7fd4ff; padding:2px 8px; margin-bottom:8px; font-weight:600; }
+.tp-toggle { background:rgba(255,255,255,0.15); border:1px solid rgba(255,255,255,0.3); color:#fff; border-radius:5px; padding:4px 10px; font-size:0.7rem; font-weight:700; cursor:pointer; white-space:nowrap; flex-shrink:0; }
+.tp-toggle:hover { background:rgba(255,255,255,0.28); }
+.tp-toggle.on { background:#5ba3d9; border-color:#5ba3d9; }
 </style>
 </head>
 <body>
@@ -196,6 +220,7 @@ header .subtitle { font-size: 0.75rem; opacity: 0.7; }
     <div class="audio-strip" id="audioStrip" style="display:none">
       <span class="audio-label" id="audioLabel"></span>
       <audio id="audioPlayer" controls></audio>
+      <button class="tp-toggle" id="tpToggle" onclick="toggleTP()">📜 Script</button>
     </div>
     <div id="contentArea">
       <div class="welcome">
@@ -207,6 +232,7 @@ header .subtitle { font-size: 0.75rem; opacity: 0.7; }
       </div>
     </div>
   </div>
+  <div id="teleprompter"><div id="tp-inner"><div id="tp-header"><div id="tp-title">📜 Audio Script</div><div id="tp-status">Select a lesson</div></div><div id="tp-body"></div></div></div>
 </div>
 
 <script>
@@ -270,6 +296,10 @@ function renderSection(sec, scroll) {
     const c = mkCard(sec.title || "Teacher's Note");
     c.querySelector(".card-body").innerHTML = sec.html;
     scroll.appendChild(c);
+  } else if (sec.type === "fun-scene") {
+    const c = mkCard(sec.title || "Scene");
+    c.querySelector(".card-body").innerHTML = sec.html;
+    scroll.appendChild(c);
   } else if (sec.type === "berlitz") {
     const c = mkCard(sec.title || "Picture It");
     const rows = (sec.items || []).map(it =>
@@ -326,6 +356,7 @@ function loadUnit(unit, rowEl) {
   const player = document.getElementById("audioPlayer");
   player.src = unit.audio;
   player.load();
+  buildTP(unit);
 
   // Content
   const area = document.getElementById("contentArea");
@@ -451,7 +482,21 @@ const COURSES = [
     tag: "Vol 1 · Lessons 1–3",
     audio: `${DLG}/Tape 01 Vol 01 Less 01-03 .mp3`,
     audioLabel: "Tape 01 — Lessons 1–3 (Dialogues)",
+    pageRef: "Book Vol 1 — pp. 1–38 (Lessons 1–3)",
     sections: [
+      { type: "fun-scene", title: "Scene: First Day in Prague! 🇨🇿", html: `<div class="fun-scene">
+<pre>
+  🏫  CZECH CLASSROOM — DAY 1
+  ━━━━━━━━━━━━━━━━━━━━━━━━━━
+  👩‍🏫  Teacher: "Co je to?"  (pointing at 🗺️)
+  🧑  Student: "To je... mapa?"
+  👩‍🏫  "Výborně! Excellent!" ⭐
+  ━━━━━━━━━━━━━━━━━━━━━━━━━━
+  🗺️ mapa   🪟 okno   🪑 židle
+  ✏️ tužka  🧺 koš    📋 tabule
+</pre>
+<div class="caption">Your classroom vocabulary — point at each object and say its Czech name!</div>
+</div>` },
       { type: "teacher", title: "Welcome — Your First Czech Words", html: `
         <div class="teacher-note">
           <strong>Dear student</strong> — Welcome! You speak Hindi. That means you already know something magical: in Hindi you say <em>यह क्या है?</em> (Yah kya hai?) — "What is this?" In Czech we say <strong>Co je to?</strong> (Tso yeh toh). Same meaning. Same 3-word shape. That is your first bridge. Czech is not as far as you think.
@@ -536,7 +581,22 @@ const COURSES = [
     tag: "Vol 1 · Lessons 4–5",
     audio: `${DLG}/Tape 02 Vol 01 Less 04-05.mp3`,
     audioLabel: "Tape 02 — Lessons 4–5",
+    pageRef: "Book Vol 1 — pp. 39–68 (Lessons 4–5)",
     sections: [
+      { type: "fun-scene", title: "Scene: A Czech Street 🏘️", html: `<div class="fun-scene">
+<pre>
+  🌦️  PRAGUE STREET — MORNING
+  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  🏠 Teta je doma.  (Aunt is home)
+  🚲 Kolo je venku. (Bike is outside)
+  🥶 Venku je zima! (It's cold out!)
+  ☕ Ale tady je teplo. (But here is warm)
+  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  💡 "doma" (home) — sounds like a name
+     but it means "at home" every time!
+</pre>
+<div class="caption">Imagine you are standing outside a Czech house on a cold morning...</div>
+</div>` },
       { type: "teacher", title: "New Setting: Home, Outside, Weather", html: `
         <div class="teacher-note">
           Today we move from the classroom to the world outside. You will learn to talk about where things are (<em>doma</em> = at home, <em>venku</em> = outside) and what the weather is like. These are survival words — you will use them every day.<br><br>
@@ -607,7 +667,25 @@ const COURSES = [
     tag: "Vol 1 · Lessons 6–7",
     audio: `${DLG}/Tape 03 Vol 01 Less 06-07.mp3`,
     audioLabel: "Tape 03 — Lessons 6–7",
+    pageRef: "Book Vol 1 — pp. 69–102 (Lessons 6–7)",
     sections: [
+      { type: "fun-scene", title: "Scene: Reading News at a Café ☕📰", html: `<div class="fun-scene">
+<pre>
+  ☕  PRAGUE CAFÉ — AFTERNOON
+  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  🧑 reads newspaper 📰
+  👨‍💼 "Je ta zpráva dobrá?"
+     (Is the news good?)
+  🧑 "Ne, je špatná..."
+     (No, it's bad...)
+  👨‍💼 "To je škoda."
+     (That's a pity.)
+  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  dobr-Ý/Á/É (good) changes by gender!
+  špatn-Ý/Á/É (bad) — same pattern
+</pre>
+<div class="caption">Adjectives agree with the noun's gender. Watch the endings!</div>
+</div>` },
       { type: "teacher", title: "Long Vowels Change Meaning — Like Hindi Matras!", html: `
         <div class="teacher-note">
           This lesson is <strong>critical</strong>. Czech has short and long vowels — just like Hindi! In Hindi, <em>क</em> (ka) vs <em>का</em> (kaa) is a different sound. Czech does the same:<br><br>
@@ -687,7 +765,27 @@ const COURSES = [
     tag: "Vol 1 · Lesson 8",
     audio: `${DLG}/Tape 04 Vol 01 Less 08.mp3`,
     audioLabel: "Tape 04 — Lesson 8",
+    pageRef: "Book Vol 1 — pp. 103–122 (Lesson 8)",
     sections: [
+      { type: "fun-scene", title: "Scene: Army Roll Call 🪖", html: `<div class="fun-scene">
+<pre>
+  🪖  CZECH ARMY BARRACKS
+  ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  👨‍✈️ Sergeant: "Jsi voják?"
+               (Are you a soldier?)
+  🧑 Recruit:  "Ano, jsem voják."
+               (Yes, I am a soldier.)
+  👨‍✈️          "Jsi vojín?"
+               (Are you a private?)
+  🧑           "Ne, nejsem vojín.
+                Jsem desátník."
+  (No, I am not a private. I'm a corporal.)
+  ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  jsem = I am   nejsem = I am NOT
+  jsi  = you are  není = he/she is NOT
+</pre>
+<div class="caption">být = to be. This one verb unlocks Czech identity sentences!</div>
+</div>` },
       { type: "teacher", title: "The Verb 'to be' — Your Most Important Czech Verb", html: `
         <div class="teacher-note">
           Today you learn <strong>být</strong> (to be) — the most important verb in any language. You already know <em>je</em> (is) from lesson 1. Now you get the whole family.<br><br>
@@ -760,6 +858,7 @@ const COURSES = [
     tag: "Vol 1 · Lesson 9",
     audio: `${DLG}/Tape 05 Vol 01 Less 09.mp3`,
     audioLabel: "Tape 05 — Lesson 9",
+    pageRef: "Book Vol 1 — pp. 123–140 (Lesson 9)",
     sections: [
       { type: "teacher", title: "The /ň/ Sound — It's In Your Hindi Already!", html: `
         <div class="teacher-note">
@@ -824,6 +923,7 @@ const COURSES = [
     tag: "Vol 1 · Lesson 10",
     audio: `${DLG}/Tape 06 Vol 01 Less 10.mp3`,
     audioLabel: "Tape 06 — Lesson 10",
+    pageRef: "Book Vol 1 — pp. 141–160 (Lesson 10)",
     sections: [
       { type: "teacher", title: "The Accusative Case — Like Hindi 'को' (ko)", html: `
         <div class="teacher-note">
@@ -898,6 +998,7 @@ const COURSES = [
     tag: "Vol 1 · Lesson 11",
     audio: `${DLG}/Tape 07 Vol 01 Less 11.mp3`,
     audioLabel: "Tape 07 — Lesson 11",
+    pageRef: "Book Vol 1 — pp. 161–180 (Lesson 11)",
     sections: [
       { type: "teacher", title: "Animate vs Inanimate — Czech Sees Them Differently!", html: `
         <div class="teacher-note">
@@ -972,6 +1073,7 @@ const COURSES = [
     tag: "Vol 1 · Lesson 12",
     audio: `${DLG}/Tape 08 Vol 01 Less 12.mp3`,
     audioLabel: "Tape 08 — Lesson 12",
+    pageRef: "Book Vol 1 — pp. 181–200 (Lesson 12)",
     sections: [
       { type: "teacher", title: "Syllabic Consonants — Czech's Unique Superpower!", html: `
         <div class="teacher-note">
@@ -1049,6 +1151,7 @@ const COURSES = [
   { id: "b-d09", group: "basic-dialog", title: "Lessons 1–11: Review", tapeLabel: "Tape 09",
     tag: "Vol 1 · Review Tape", audio: `${DLG}/Tape 09 Vol 01 Less 01-11.mp3`,
     audioLabel: "Tape 09 — Lessons 1–11 Review",
+    pageRef: "Book Vol 1 — Review all pp. 1–200 (Lessons 1–11)",
     sections: [
       { type: "teacher", title: "Congratulations — 11 Lessons Done!", html: `
         <div class="teacher-note">
@@ -1119,6 +1222,7 @@ const COURSES = [
   { id: "b-d10", group: "basic-dialog", title: "Lessons 12–20", tapeLabel: "Tape 10",
     tag: "Vol 1 · Lessons 12–20", audio: `${DLG}/Tape 10 Vol 01 Less 12-20.mp3`,
     audioLabel: "Tape 10 — Lessons 12–20",
+    pageRef: "Book Vol 1 — pp. 201–310 (Lessons 12–20)",
     sections: [
       { type: "teacher", title: "Czech Has 7 Cases — Don't Panic!", html: `
         <div class="teacher-note">
@@ -2324,6 +2428,80 @@ const COURSES = [
 },
 
 ]; // end COURSES
+</script>
+
+<script>
+// ── Teleprompter ──────────────────────────────────────────────
+let _tpLines = [];
+let _tpActive = -1;
+
+function toggleTP() {
+  const tp = document.getElementById('teleprompter');
+  const btn = document.getElementById('tpToggle');
+  const isOpen = tp.classList.contains('open');
+  tp.classList.toggle('open', !isOpen);
+  btn.classList.toggle('on', !isOpen);
+  btn.textContent = isOpen ? '📜 Script' : '✕ Script';
+}
+
+function buildTP(unit) {
+  _tpLines = [];
+  _tpActive = -1;
+  const body = document.getElementById('tp-body');
+  const status = document.getElementById('tp-status');
+  body.innerHTML = '';
+  status.textContent = unit.title;
+  if (unit.pageRef) {
+    const chip = document.createElement('div');
+    chip.className = 'page-ref';
+    chip.style.margin = '10px 16px 0';
+    chip.textContent = '📖 ' + unit.pageRef;
+    body.appendChild(chip);
+  }
+  (unit.sections || []).forEach(sec => {
+    if (sec.type === 'dialogue') {
+      const hdr = document.createElement('div'); hdr.className = 'tp-section'; hdr.textContent = sec.title || 'Dialogue'; body.appendChild(hdr);
+      (sec.rows || []).forEach(([num, cz, en]) => {
+        if (!cz) return;
+        const line = document.createElement('div'); line.className = 'tp-line';
+        line.innerHTML = `<div class="tp-cz">${num ? `<span style="color:rgba(255,255,255,0.3);font-size:0.72rem;margin-right:6px">${num}</span>` : ''}${cz}</div><div class="tp-en">${en}</div>`;
+        line.onclick = () => setTPActive(_tpLines.length);
+        _tpLines.push(line); body.appendChild(line);
+      });
+    }
+    if (sec.type === 'drills') {
+      const hdr = document.createElement('div'); hdr.className = 'tp-section'; hdr.textContent = sec.title || 'Pattern Drills'; body.appendChild(hdr);
+      (sec.items || []).forEach(item => {
+        const line = document.createElement('div'); line.className = 'tp-line';
+        line.innerHTML = `<div class="tp-cz">${item.prompt}</div><div class="tp-en">→ ${item.answer}</div>`;
+        line.onclick = () => setTPActive(_tpLines.length);
+        _tpLines.push(line); body.appendChild(line);
+      });
+    }
+    if (sec.type === 'berlitz') {
+      const hdr = document.createElement('div'); hdr.className = 'tp-section'; hdr.textContent = sec.title || 'Practice Sentences'; body.appendChild(hdr);
+      (sec.items || []).forEach(item => {
+        const line = document.createElement('div'); line.className = 'tp-line';
+        line.innerHTML = `<div class="tp-cz">${item.pic || ''} ${item.cz}</div><div class="tp-en">${item.en}</div>`;
+        line.onclick = () => setTPActive(_tpLines.length);
+        _tpLines.push(line); body.appendChild(line);
+      });
+    }
+  });
+  if (_tpLines.length === 0) body.innerHTML += '<div style="padding:16px;color:rgba(255,255,255,0.3);font-size:0.78rem">No script lines for this lesson.</div>';
+}
+
+function setTPActive(idx) {
+  _tpLines.forEach((l, i) => l.classList.toggle('active', i === idx));
+  _tpActive = idx;
+  if (_tpLines[idx]) _tpLines[idx].scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+
+document.addEventListener('keydown', e => {
+  if (!document.getElementById('teleprompter').classList.contains('open')) return;
+  if (e.key === 'ArrowDown' || e.key === 'ArrowRight') { e.preventDefault(); setTPActive(Math.min(_tpActive + 1, _tpLines.length - 1)); }
+  if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') { e.preventDefault(); setTPActive(Math.max(_tpActive - 1, 0)); }
+});
 </script>
 </body>
 </html>
