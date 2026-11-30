@@ -19,7 +19,7 @@
   --sidebar-w: 280px;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
-body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: var(--bg); color: var(--text); height: 100vh; display: flex; flex-direction: column; overflow: hidden; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: var(--bg); color: var(--text); min-height: 100vh; display: flex; flex-direction: column; }
 
 /* Header */
 header { background: var(--accent2); color: #fff; padding: 11px 20px; flex-shrink: 0; display: flex; align-items: center; gap: 16px; }
@@ -30,7 +30,7 @@ header .subtitle { font-size: 0.75rem; opacity: 0.7; }
 .progress-fill { height: 100%; background: #7fd; border-radius: 3px; transition: width 0.3s; }
 
 /* Layout */
-.layout { display: flex; flex: 1; overflow: hidden; }
+.layout { display: flex; flex: 1; min-height: 0; }
 
 /* Sidebar */
 .sidebar { width: var(--sidebar-w); flex-shrink: 0; border-right: 1px solid var(--border); overflow-y: auto; background: var(--surface); }
@@ -61,7 +61,7 @@ header .subtitle { font-size: 0.75rem; opacity: 0.7; }
 .lesson-row .lr-tape { font-size: 0.67rem; color: var(--muted); }
 
 /* Main content */
-.main { flex: 1; display: flex; flex-direction: column; overflow: hidden; }
+.main { flex: 1; display: flex; flex-direction: column; overflow-y: auto; min-height: 0; }
 
 /* Lesson header */
 .lesson-bar { padding: 10px 20px; border-bottom: 1px solid var(--border); background: var(--surface); flex-shrink: 0; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; box-shadow: var(--shadow); min-height: 46px; }
@@ -76,7 +76,7 @@ header .subtitle { font-size: 0.75rem; opacity: 0.7; }
 .audio-label { font-size: 0.7rem; color: var(--muted); white-space: nowrap; max-width: 200px; overflow: hidden; text-overflow: ellipsis; }
 
 /* Content scroll */
-.content-scroll { flex: 1; overflow-y: auto; padding: 16px 20px; display: flex; flex-direction: column; gap: 14px; }
+.content-scroll { flex: 1; overflow-y: visible; padding: 16px 20px 40px; display: flex; flex-direction: column; gap: 14px; }
 
 /* Welcome */
 .welcome { flex: 1; display: flex; align-items: center; justify-content: center; padding: 40px; }
