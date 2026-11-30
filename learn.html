@@ -2734,16 +2734,216 @@ const COURSES = [
       ]},
       { type: "pdfs", files: [{ label: "Training and Tactics", path: `${B}/t 2/Czechoslovak Artillery/Training and Tactics.pdf` }]},
     ]},
-    { id: "art-06a", group: "art-tape", title: "Tape 6 Side 1", tapeLabel: "Tape 06A", tag: "Air Defense", audio: `${ART}/Tape 06 Side 1.mp3`, audioLabel: "Artillery Tape 06 Side 1", sections: [{ type: "intro", text: "Air defense systems integrated with artillery." }, { type: "pdfs", files: [{ label: "Air Defense", path: `${B}/t 2/Czechoslovak Artillery/Air Defense.pdf` }]}]},
-    { id: "art-06b", group: "art-tape", title: "Tape 6 Side 2", tapeLabel: "Tape 06B", tag: "Air Defense", audio: `${ART}/Tape 06 Side 2.mp3`, audioLabel: "Artillery Tape 06 Side 2", sections: [{ type: "intro", text: "Air defense operations and reporting." }, { type: "pdfs", files: [{ label: "Air Defense", path: `${B}/t 2/Czechoslovak Artillery/Air Defense.pdf` }]}]},
-    { id: "art-07a", group: "art-tape", title: "Tape 7 Side 1", tapeLabel: "Tape 07A", tag: "Review", audio: `${ART}/Tape 07 Side 1.mp3`, audioLabel: "Artillery Tape 07 Side 1", sections: [{ type: "intro", text: "Review and consolidation: mixed scenarios." }, { type: "pdfs", files: [{ label: "Job Aid (quick reference)", path: `${B}/t 2/Czechoslovak Artillery/Job Aid.pdf` }]}]},
-    { id: "art-07b", group: "art-tape", title: "Tape 7 Side 2", tapeLabel: "Tape 07B", tag: "Review", audio: `${ART}/Tape 07 Side 2.mp3`, audioLabel: "Artillery Tape 07 Side 2", sections: [{ type: "intro", text: "Continued review." }, { type: "pdfs", files: [{ label: "Job Aid", path: `${B}/t 2/Czechoslovak Artillery/Job Aid.pdf` }]}]},
-    { id: "art-08a", group: "art-tape", title: "Tape 8 Side 1", tapeLabel: "Tape 08A", tag: "Advanced", audio: `${ART}/Tape 08 Side 1.mp3`, audioLabel: "Artillery Tape 08 Side 1", sections: [{ type: "intro", text: "Advanced artillery scenarios." }, { type: "pdfs", files: [{ label: "Czechoslovak Artillery", path: `${B}/t 2/Czechoslovak Artillery/Czechoslovak Artillery.pdf` }]}]},
-    { id: "art-08b", group: "art-tape", title: "Tape 8 Side 2", tapeLabel: "Tape 08B", tag: "Advanced", audio: `${ART}/Tape 08 Side 2.mp3`, audioLabel: "Artillery Tape 08 Side 2", sections: [{ type: "intro", text: "Advanced artillery scenarios continued." }, { type: "pdfs", files: [{ label: "Czechoslovak Artillery", path: `${B}/t 2/Czechoslovak Artillery/Czechoslovak Artillery.pdf` }]}]},
-    { id: "art-09a", group: "art-tape", title: "Tape 9 Side 1", tapeLabel: "Tape 09A", tag: "Final", audio: `${ART}/Tape 09 Side 1.mp3`, audioLabel: "Artillery Tape 09 Side 1", sections: [{ type: "intro", text: "Final course content." }, { type: "pdfs", files: [{ label: "Job Aid", path: `${B}/t 2/Czechoslovak Artillery/Job Aid.pdf` }]}]},
-    { id: "art-09b", group: "art-tape", title: "Tape 9 Side 2", tapeLabel: "Tape 09B", tag: "Final", audio: `${ART}/Tape 09 Side 2.mp3`, audioLabel: "Artillery Tape 09 Side 2", sections: [{ type: "intro", text: "Final course content continued." }, { type: "pdfs", files: [{ label: "Job Aid", path: `${B}/t 2/Czechoslovak Artillery/Job Aid.pdf` }]}]},
-    { id: "art-10a", group: "art-tape", title: "Tape 10 Side 1", tapeLabel: "Tape 10A", tag: "Final", audio: `${ART}/Tape 10 Side 1.mp3`, audioLabel: "Artillery Tape 10 Side 1", sections: [{ type: "intro", text: "Course completion tape." }, { type: "pdfs", files: [{ label: "Course Manual", path: `${B}/t 2/Czechoslovak Artillery/Course Manual.pdf` }]}]},
-    { id: "art-10b", group: "art-tape", title: "Tape 10 Side 2", tapeLabel: "Tape 10B", tag: "Final", audio: `${ART}/Tape 10 Side 2.mp3`, audioLabel: "Artillery Tape 10 Side 2", sections: [{ type: "intro", text: "Course completion tape continued." }, { type: "pdfs", files: [{ label: "Course Manual", path: `${B}/t 2/Czechoslovak Artillery/Course Manual.pdf` }]}]},
+    { id: "art-06a", group: "art-tape", title: "Tape 6 Side 1", tapeLabel: "Tape 06A", tag: "Air Defense", audio: `${ART}/Tape 06 Side 1.mp3`, audioLabel: "Artillery Tape 06 Side 1", sections: [
+      { type: "teacher", title: "Air Defense — Protivzdušná Obrana (PVO)", html: `
+        <div class="teacher-note">Air defense (<strong>protivzdušná obrana</strong>, abbrev. <strong>PVO</strong>) is a critical artillery task. Czech anti-aircraft units use: <em>protiletadlový kanón</em> (anti-aircraft gun, often 'flak'), <em>protiletadlová raketa</em> (surface-to-air missile = SAM), <em>radarová stanice</em> (radar station). Key warning phrase: <em>výstraha vzdušného nebezpečí</em> (air-threat warning).</div>
+        <div class="fun-scene">   ✈️ CZECH AIR DEFENSE (PVO) ✈️
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   THREATS:    ✈️ letoun (aircraft)
+               🚁 vrtulník (helicopter)
+               🚀 řízená střela (guided missile)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   DEFENSES:   🔫 protiletadlový kanón (AA gun)
+               🎯 SAM raketa (surface-to-air)
+               📡 radarová stanice (radar)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   ALERT:      výstraha = warning
+               poplach  = alarm/alert</div>` },
+      { type: "berlitz", title: "Air Defense Sentences", items: [
+        { pic: "📡", cz: "Radar detekoval nepřátelský letoun.", en: "Radar detected an enemy aircraft.", note: "detekovat = to detect. nepřátelský = enemy (adj). letoun = aircraft." },
+        { pic: "🔫", cz: "Protiletadlová baterie je připravena.", en: "The anti-aircraft battery is ready.", note: "protiletadlová = anti-aircraft (adj). připravena = ready (fem)." },
+        { pic: "⚠️", cz: "Výstraha! Vzdušný cíl na jihu.", en: "Warning! Air target to the south.", note: "výstraha = warning. vzdušný cíl = air target. na jihu = to the south." },
+        { pic: "🚀", cz: "Odpálena protiletadlová raketa.", en: "Anti-aircraft missile launched.", note: "odpálena = launched/fired (past passive fem). raketa = missile/rocket." },
+      ]},
+      { type: "quiz", title: "Quick Check", items: [
+        { q: "What is 'protivzdušná obrana'?", a: "Air defense (abbreviated PVO)" },
+        { q: "What does 'protiletadlový kanón' mean?", a: "Anti-aircraft gun (flak gun)" },
+        { q: "How do you say 'Warning! Air threat!'?", a: "Výstraha! Vzdušné nebezpečí!" },
+      ]},
+      { type: "pdfs", files: [{ label: "Air Defense", path: `${B}/t 2/Czechoslovak Artillery/Air Defense.pdf` }]},
+    ]},
+    { id: "art-06b", group: "art-tape", title: "Tape 6 Side 2", tapeLabel: "Tape 06B", tag: "Air Defense", audio: `${ART}/Tape 06 Side 2.mp3`, audioLabel: "Artillery Tape 06 Side 2", sections: [
+      { type: "teacher", title: "Air Contact Reporting Format", html: `
+        <div class="teacher-note">Reporting an air contact uses a fixed order: <strong>sektor</strong> (sector) → <strong>azimut</strong> (bearing) → <strong>výška</strong> (altitude) → <strong>rychlost</strong> (speed). Czech military uses degrees for azimut: <em>'azimut tři-nula-nula'</em> = 300°. Always give all four data points — that is what a PVO HQ needs to track the contact.</div>` },
+      { type: "berlitz", title: "Air Contact Reporting", items: [
+        { pic: "📋", cz: "Vzdušný kontakt, sektor čtyři, azimut dvě stě.", en: "Air contact, sector four, bearing 200.", note: "vzdušný kontakt = air contact. sektor = sector. azimut = bearing (degrees)." },
+        { pic: "🔢", cz: "Výška: dva tisíce metrů. Rychlost: neznámá.", en: "Altitude: 2000 metres. Speed: unknown.", note: "výška = altitude/height. rychlost = speed. neznámá = unknown (fem)." },
+        { pic: "📡", cz: "Předávám kontakt velitelství PVO.", en: "Passing contact to air defence HQ.", note: "předávám = I am passing/handing off. velitelství = HQ/command." },
+        { pic: "✅", cz: "Cíl zneškodněn, vzdušný poplach zrušen.", en: "Target neutralized, air alert cancelled.", note: "zneškodněn = neutralized. poplach zrušen = alert cancelled." },
+      ]},
+      { type: "quiz", title: "Quick Check", items: [
+        { q: "What four data points make an air contact report?", a: "sector (sektor), bearing (azimut), altitude (výška), speed (rychlost)" },
+        { q: "What does 'azimut' mean?", a: "Bearing — in degrees, clockwise from north" },
+        { q: "How do you cancel an air alert?", a: "Vzdušný poplach zrušen. (Air alert cancelled.)" },
+      ]},
+      { type: "pdfs", files: [{ label: "Air Defense", path: `${B}/t 2/Czechoslovak Artillery/Air Defense.pdf` }]},
+    ]},
+    { id: "art-07a", group: "art-tape", title: "Tape 7 Side 1", tapeLabel: "Tape 07A", tag: "Review", audio: `${ART}/Tape 07 Side 1.mp3`, audioLabel: "Artillery Tape 07 Side 1", sections: [
+      { type: "teacher", title: "Review — The Czech Military Sentence Decoder", html: `
+        <div class="teacher-note">Tape 7 is review. You will hear a mix of everything: strength reports, fire missions, logistics, air defense. Key review tip: every Czech military sentence follows this skeleton: <strong>WHO + DID WHAT + WHERE/WHEN</strong>. Identify these three and you can decode any report.</div>
+        <div class="fun-scene">   📋 ARTILLERY CZECH DECODER 📋
+
+   EVERY sentence = WHO + WHAT + WHERE/WHEN
+
+   Baterie  │  zahájila palbu  │  na severní cíl
+   (WHO)    │  (WHAT)          │  (WHERE)
+   The battery  opened fire     on the northern target
+
+   Jednotka  │  se stáhla  │  za úsvitu
+   (WHO)     │  (WHAT)     │  (WHEN)
+   The unit     withdrew     at dawn
+
+   Master this skeleton → understand ANY Czech military text!</div>` },
+      { type: "berlitz", title: "Review Sentences", items: [
+        { pic: "🪖", cz: "Baterie střílela po celou noc.", en: "The battery fired throughout the night.", note: "střílela = fired (impf, past, fem). po celou noc = throughout the night." },
+        { pic: "📡", cz: "Velitel hlásí: situace se normalizuje.", en: "The commander reports: situation normalizing.", note: "hlásí = reports. situace se normalizuje = situation is normalizing." },
+        { pic: "🗺️", cz: "Všechny jednotky jsou na pozicích.", en: "All units are in position.", note: "všechny = all. jednotky = units. na pozicích = in positions (locative pl)." },
+        { pic: "✅", cz: "Cvičení bylo úspěšné.", en: "The exercise was successful.", note: "cvičení = exercise/drill. bylo = was. úspěšné = successful." },
+      ]},
+      { type: "quiz", title: "Quick Check", items: [
+        { q: "What is the universal Czech military sentence skeleton?", a: "WHO + DID WHAT + WHERE/WHEN" },
+        { q: "How do you say 'throughout the night'?", a: "po celou noc" },
+        { q: "What does 'situace se normalizuje' mean?", a: "The situation is normalizing" },
+      ]},
+      { type: "pdfs", files: [{ label: "Job Aid (quick reference)", path: `${B}/t 2/Czechoslovak Artillery/Job Aid.pdf` }]},
+    ]},
+    { id: "art-07b", group: "art-tape", title: "Tape 7 Side 2", tapeLabel: "Tape 07B", tag: "Review", audio: `${ART}/Tape 07 Side 2.mp3`, audioLabel: "Artillery Tape 07 Side 2", sections: [
+      { type: "teacher", title: "Review — Czech Connectors in Multi-Sentence Reports", html: `
+        <div class="teacher-note">In this tape you will hear longer connected texts — not just single sentences but multi-sentence reports. Czech connectors to watch: <em>pak</em> (then), <em>potom</em> (afterwards), <em>proto</em> (therefore), <em>protože</em> (because), <em>ale</em> (but), <em>i když</em> (even though). Watch out: <strong>proto</strong> = therefore, <strong>protože</strong> = because — easy to confuse!</div>` },
+      { type: "berlitz", title: "Connected Report Language", items: [
+        { pic: "🔗", cz: "Zahájili palbu, pak se stáhli.", en: "They opened fire, then withdrew.", note: "zahájili = they initiated. pak = then. stáhli se = they withdrew." },
+        { pic: "📋", cz: "Zpráva je neúplná, proto čekáme.", en: "The report is incomplete, therefore we wait.", note: "neúplná = incomplete. proto = therefore. čekáme = we wait." },
+        { pic: "⚠️", cz: "Situace je vážná, ale zvládnutelná.", en: "Situation is serious but manageable.", note: "vážná = serious. ale = but. zvládnutelná = manageable." },
+        { pic: "🤔", cz: "Pochybuji, protože zprávy si protiřečí.", en: "I doubt it because the reports contradict each other.", note: "pochybuji = I doubt. protože = because. protiřečí = contradict." },
+      ]},
+      { type: "quiz", title: "Quick Check", items: [
+        { q: "What does 'proto' mean?", a: "therefore" },
+        { q: "How do you say 'but'?", a: "ale" },
+        { q: "What does 'protože' mean? (Don't confuse it with 'proto'!)", a: "because — proto = therefore, protože = because" },
+      ]},
+      { type: "pdfs", files: [{ label: "Job Aid", path: `${B}/t 2/Czechoslovak Artillery/Job Aid.pdf` }]},
+    ]},
+    { id: "art-08a", group: "art-tape", title: "Tape 8 Side 1", tapeLabel: "Tape 08A", tag: "Advanced", audio: `${ART}/Tape 08 Side 1.mp3`, audioLabel: "Artillery Tape 08 Side 1", sections: [
+      { type: "teacher", title: "Advanced — Combined Arms Coordination (Součinnost)", html: `
+        <div class="teacher-note">Advanced scenarios require coordinating artillery with other arms: <em>pěchota</em> (infantry), <em>tanky</em> (tanks), <em>letectvo</em> (air force). Key coordination term: <strong>součinnost</strong> (combined arms coordination). Without součinnost, units work at cross-purposes — the whole Warsaw Pact doctrine was built around this concept.<br><br>Hindi parallel: like टीम वर्क (team work) but at a military scale — every unit knowing what the others are doing.</div>` },
+      { type: "berlitz", title: "Combined Arms Coordination", items: [
+        { pic: "🤝", cz: "Součinnost dělostřelectva s tanky je klíčová.", en: "Artillery-tank coordination is key.", note: "součinnost = combined arms coordination. s tanky = with tanks (instr). klíčová = key (fem)." },
+        { pic: "📋", cz: "Plán palby byl odsouhlasen velitelstvím.", en: "The fire plan was approved by HQ.", note: "plán palby = fire plan. odsouhlasen = approved. velitelstvím = by HQ (instr)." },
+        { pic: "🎯", cz: "Podpůrná palba kryje postup pěchoty.", en: "Support fire covers the infantry advance.", note: "podpůrná = support (adj). kryje = covers. postup = advance. pěchoty = of infantry (gen)." },
+        { pic: "⏱️", cz: "Přesné časování je podmínkou úspěchu.", en: "Precise timing is the condition for success.", note: "přesné = precise. časování = timing. podmínkou = condition (instr). úspěchu = of success (gen)." },
+      ]},
+      { type: "quiz", title: "Quick Check", items: [
+        { q: "What is 'součinnost'?", a: "Combined arms coordination — cooperation between different military branches" },
+        { q: "What does 'plán palby' mean?", a: "fire plan" },
+        { q: "How do you say 'timing is key'?", a: "přesné časování je klíčové" },
+      ]},
+      { type: "pdfs", files: [{ label: "Czechoslovak Artillery", path: `${B}/t 2/Czechoslovak Artillery/Czechoslovak Artillery.pdf` }]},
+    ]},
+    { id: "art-08b", group: "art-tape", title: "Tape 8 Side 2", tapeLabel: "Tape 08B", tag: "Advanced", audio: `${ART}/Tape 08 Side 2.mp3`, audioLabel: "Artillery Tape 08 Side 2", sections: [
+      { type: "teacher", title: "Advanced — Night Operations", html: `
+        <div class="teacher-note">Night operations (<strong>noční operace</strong>) use different vocabulary: <em>noční vidění</em> (night vision), <em>osvětlovací střely</em> (illumination rounds), <em>skrytý pohyb</em> (concealed movement). Czech key phrase: <em>pod rouškou tmy</em> = under cover of darkness. Same metaphor exists in Hindi: अँधेरे की आड़ में (in the cover of darkness).</div>` },
+      { type: "berlitz", title: "Night Operations", items: [
+        { pic: "🌙", cz: "Přesun proběhne pod rouškou tmy.", en: "The movement will occur under cover of darkness.", note: "přesun = movement. proběhne = will occur. pod rouškou tmy = under cover of darkness." },
+        { pic: "💡", cz: "Odpálíme osvětlovací střely.", en: "We will fire illumination rounds.", note: "odpálíme = we will fire. osvětlovací střely = illumination rounds (flares)." },
+        { pic: "👁️", cz: "Noční vidění aktivní, pokračujeme.", en: "Night vision active, we continue.", note: "noční vidění = night vision. aktivní = active. pokračujeme = we continue." },
+        { pic: "🤫", cz: "Zachovávejte ticho — skrytý pohyb.", en: "Maintain silence — concealed movement.", note: "zachovávejte = maintain (imperative pl). ticho = silence. skrytý = concealed." },
+      ]},
+      { type: "quiz", title: "Quick Check", items: [
+        { q: "What does 'pod rouškou tmy' mean?", a: "Under cover of darkness" },
+        { q: "What are 'osvětlovací střely'?", a: "Illumination rounds — flares fired from artillery to light up the battlefield" },
+        { q: "How do you say 'night vision'?", a: "noční vidění" },
+      ]},
+      { type: "pdfs", files: [{ label: "Czechoslovak Artillery", path: `${B}/t 2/Czechoslovak Artillery/Czechoslovak Artillery.pdf` }]},
+    ]},
+    { id: "art-09a", group: "art-tape", title: "Tape 9 Side 1", tapeLabel: "Tape 09A", tag: "Final", audio: `${ART}/Tape 09 Side 1.mp3`, audioLabel: "Artillery Tape 09 Side 1", sections: [
+      { type: "teacher", title: "Operational Orders — Bojový Rozkaz", html: `
+        <div class="teacher-note">An operational order (<strong>bojový rozkaz</strong>) in Czech follows a fixed 5-part format. This is the Czech equivalent of the NATO SMEAC / OPORDER format — every army uses the same skeleton.</div>
+        <div class="fun-scene">   📋 BOJOVÝ ROZKAZ (CZECH OPORDER) 📋
+   ═══════════════════════════════════
+   1. SITUACE     = Situation
+   2. ÚKOL        = Mission/Task
+   3. PROVEDENÍ   = Execution
+   4. ZÁSOBOVÁNÍ  = Logistics
+   5. VELENÍ      = Command
+      SPOJENÍ     = Communications
+   ═══════════════════════════════════
+   Hindi parallel:
+   आदेश का प्रारूप = Order format
+   Every army uses this 5-part structure!</div>` },
+      { type: "berlitz", title: "Operational Order Language", items: [
+        { pic: "📋", cz: "Bojový rozkaz byl vydán v šest hodin.", en: "The operational order was issued at 0600.", note: "vydán = issued (past passive masc). v šest hodin = at six o'clock." },
+        { pic: "🎯", cz: "Úkol: zaujmout a udržet palebné postavení.", en: "Mission: take up and hold firing position.", note: "úkol = mission/task. zaujmout = take up. udržet = hold/maintain." },
+        { pic: "📡", cz: "Spojení: rádiová frekvence čtyřicet-pět.", en: "Communications: radio frequency 45.", note: "spojení = communications/link. frekvence = frequency." },
+        { pic: "✅", cz: "Všechny oddíly potvrdily přijetí rozkazu.", en: "All sections confirmed receipt of the order.", note: "oddíly = sections. potvrdily = confirmed. přijetí = receipt. rozkazu = of the order (gen)." },
+      ]},
+      { type: "quiz", title: "Quick Check", items: [
+        { q: "What are the 5 parts of a Czech bojový rozkaz?", a: "Situace, Úkol, Provedení, Zásobování, Velení/Spojení" },
+        { q: "What does 'úkol' mean?", a: "mission / task" },
+        { q: "How do you say 'The order was issued'?", a: "Rozkaz byl vydán." },
+      ]},
+      { type: "pdfs", files: [{ label: "Job Aid", path: `${B}/t 2/Czechoslovak Artillery/Job Aid.pdf` }]},
+    ]},
+    { id: "art-09b", group: "art-tape", title: "Tape 9 Side 2", tapeLabel: "Tape 09B", tag: "Final", audio: `${ART}/Tape 09 Side 2.mp3`, audioLabel: "Artillery Tape 09 Side 2", sections: [
+      { type: "teacher", title: "After-Action Review — Hodnocení", html: `
+        <div class="teacher-note">After-action review (<strong>hodnocení</strong>) is how militaries learn from exercises. Czech AAR language: <em>splněno</em> (accomplished), <em>nesplněno</em> (not accomplished), <em>nedostatky</em> (deficiencies/shortcomings), <em>doporučení</em> (recommendations). These exact words appear in every real Czech military after-action report.</div>` },
+      { type: "berlitz", title: "After-Action Review Language", items: [
+        { pic: "📊", cz: "Cvičení bylo celkově úspěšné.", en: "The exercise was overall successful.", note: "celkově = overall. úspěšné = successful." },
+        { pic: "⚠️", cz: "Nedostatky: komunikace mezi četami.", en: "Deficiencies: communication between platoons.", note: "nedostatky = deficiencies/shortcomings. mezi = between. četami = platoons (instr pl)." },
+        { pic: "💡", cz: "Doporučení: více nočních cvičení.", en: "Recommendations: more night exercises.", note: "doporučení = recommendations. více = more. nočních cvičení = night exercises (gen pl)." },
+        { pic: "✅", cz: "Veškeré cíle splněny ve stanoveném čase.", en: "All objectives met within the set time.", note: "veškeré = all/entire. splněny = met/accomplished. stanoveném čase = set time (loc)." },
+      ]},
+      { type: "quiz", title: "Quick Check", items: [
+        { q: "What does 'hodnocení' mean?", a: "evaluation / after-action review" },
+        { q: "How do you say 'deficiencies'?", a: "nedostatky" },
+        { q: "What is the Czech word for 'recommendations'?", a: "doporučení" },
+      ]},
+      { type: "pdfs", files: [{ label: "Job Aid", path: `${B}/t 2/Czechoslovak Artillery/Job Aid.pdf` }]},
+    ]},
+    { id: "art-10a", group: "art-tape", title: "Tape 10 Side 1", tapeLabel: "Tape 10A", tag: "Final", audio: `${ART}/Tape 10 Side 1.mp3`, audioLabel: "Artillery Tape 10 Side 1", sections: [
+      { type: "teacher", title: "Artillery Course — Nearly Complete!", html: `
+        <div class="teacher-note">You are nearing the end of the Czechoslovak Artillery course. You can now identify artillery units, describe their composition, report strength and casualties, give fire missions, describe logistics, and coordinate combined arms operations — all in Czech.</div>
+        <div class="fun-scene">   🏆 CZECHOSLOVAK ARTILLERY COURSE 🏆
+
+   What you can now do in Czech:
+   ✅ Describe artillery unit composition
+   ✅ Report personnel strength & casualties
+   ✅ Give and receive fire missions
+   ✅ Describe ammunition & logistics
+   ✅ Coordinate combined arms
+   ✅ Write and understand oporders
+   ✅ Conduct after-action reviews
+
+   Gratulujeme! You are now an artillery
+   Czech specialist.</div>` },
+      { type: "berlitz", title: "Achievement Language", items: [
+        { pic: "🎓", cz: "Absolvoval jsem kurz dělostřelectva.", en: "I completed the artillery course.", note: "absolvoval jsem = I completed/graduated. kurz = course. dělostřelectva = of artillery (gen)." },
+        { pic: "🪖", cz: "Ovládám terminologii dělostřeleckého kurzu.", en: "I have mastered the artillery course terminology.", note: "ovládám = I master/command. terminologii = terminology (acc). dělostřeleckého = artillery (adj gen)." },
+        { pic: "📋", cz: "Mohu číst a psát bojové rozkazy.", en: "I can read and write operational orders.", note: "mohu = I can. číst = to read. psát = to write. bojové rozkazy = operational orders (acc pl)." },
+        { pic: "🤝", cz: "Koordinuji součinnost všech zbraní.", en: "I coordinate combined arms.", note: "koordinuji = I coordinate. součinnost = combined arms coordination. všech zbraní = of all arms (gen pl)." },
+      ]},
+      { type: "quiz", title: "Quick Check", items: [
+        { q: "What does 'gratulujeme' mean?", a: "Congratulations! (we congratulate — the 'we' form is used for congratulating others)" },
+        { q: "How do you say 'I completed the course'?", a: "Absolvoval/a jsem kurz." },
+        { q: "What does 'ovládám' mean?", a: "I master / I command / I am proficient in" },
+      ]},
+      { type: "pdfs", files: [{ label: "Course Manual", path: `${B}/t 2/Czechoslovak Artillery/Course Manual.pdf` }]},
+    ]},
+    { id: "art-10b", group: "art-tape", title: "Tape 10 Side 2", tapeLabel: "Tape 10B", tag: "Final", audio: `${ART}/Tape 10 Side 2.mp3`, audioLabel: "Artillery Tape 10 Side 2", sections: [
+      { type: "teacher", title: "Final Tape — Exit Exam Mode", html: `
+        <div class="teacher-note">Final tape. Treat this as your exit exam: can you understand everything? Don't worry if you miss details — focus on the overall meaning. That is the ILR 2 skill: getting the gist and the key facts, not word-for-word translation.<br><br>The goal is never 100% comprehension on first listen — it is <em>confident extraction of key information</em>. You have that now.</div>` },
+      { type: "berlitz", title: "Final Mastery Sentences", items: [
+        { pic: "🎯", cz: "Rozumím hlavnímu smyslu sdělení.", en: "I understand the main meaning of the message.", note: "rozumím = I understand. hlavnímu smyslu = to the main meaning (dat). sdělení = message." },
+        { pic: "📻", cz: "Zachytil jsem klíčové informace z rádia.", en: "I caught the key information from the radio.", note: "zachytil jsem = I caught/intercepted. klíčové = key. z rádia = from the radio (gen)." },
+        { pic: "💪", cz: "Stále se zlepšuji — to je cíl.", en: "I keep improving — that is the goal.", note: "stále = constantly/still. zlepšuji se = I improve. to je cíl = that is the goal." },
+        { pic: "🇨🇿", cz: "Čeština mi jde stále lépe!", en: "My Czech keeps getting better!", note: "jde mi = it goes for me / I manage. stále lépe = increasingly better." },
+      ]},
+      { type: "quiz", title: "Quick Check", items: [
+        { q: "What ILR level is 'getting the gist and key facts'?", a: "ILR Level 2 — professional working proficiency" },
+        { q: "What does 'zachytit' mean?", a: "to catch / to intercept (information from a radio)" },
+        { q: "How do you say 'My Czech keeps improving'?", a: "Čeština mi jde stále lépe." },
+      ]},
+      { type: "pdfs", files: [{ label: "Course Manual", path: `${B}/t 2/Czechoslovak Artillery/Course Manual.pdf` }]},
+    ]},
   ]
 },
 
@@ -2759,11 +2959,114 @@ const COURSES = [
     { id: "mrt-tape", label: "Lessons 1–24", defaultOpen: true },
   ],
   units: [
-    { id: "mrt-01", group: "mrt-tape", title: "Lesson 1: Composition & Organization", tapeLabel: "Tape 01", tag: "Composition", audio: `${MRT}/Tape 01 Less 01.mp3`, audioLabel: "MRT Tape 01 — Lesson 1", sections: [{ type: "intro", text: "Introduction to Czechoslovak Motorized Rifle Troops. Lesson 1: Unit composition and organizational structure." }, { type: "pdfs", files: [{ label: "Composition — Organization", path: `${B}/t 2/Czechoslovak Motorized Rifle Troops/Composition-Organization.pdf` }, { label: "Job Aid", path: `${B}/t 2/Czechoslovak Motorized Rifle Troops/Job Aid.pdf` }]}]},
-    { id: "mrt-02", group: "mrt-tape", title: "Lesson 2: Weapons & Equipment", tapeLabel: "Tape 02", tag: "Weapons", audio: `${MRT}/Tape 02 Less 02.mp3`, audioLabel: "MRT Tape 02 — Lesson 2", sections: [{ type: "intro", text: "Weapons and equipment of motorized rifle units." }, { type: "pdfs", files: [{ label: "Composition — Weapons & Equipment", path: `${B}/t 2/Czechoslovak Motorized Rifle Troops/Composition-Weapons & Equipment.pdf` }]}]},
-    { id: "mrt-03", group: "mrt-tape", title: "Lesson 3: Weapons & Equipment (2)", tapeLabel: "Tape 03", tag: "Weapons", audio: `${MRT}/Tape 03 Less 03.mp3`, audioLabel: "MRT Tape 03 — Lesson 3", sections: [{ type: "intro", text: "Additional weapons and equipment." }, { type: "pdfs", files: [{ label: "Weapons & Equipment 01", path: `${B}/t 2/Czechoslovak Motorized Rifle Troops/Composition-Weapons & Equipment 01.pdf` }, { label: "Weapons & Equipment 02", path: `${B}/t 2/Czechoslovak Motorized Rifle Troops/Composition-Weapons & Equipment 02.pdf` }]}]},
-    { id: "mrt-04", group: "mrt-tape", title: "Lesson 4: Map & Tracking", tapeLabel: "Tape 04", tag: "Disposition", audio: `${MRT}/Tape 04 Less 04.mp3`, audioLabel: "MRT Tape 04 — Lesson 4", sections: [{ type: "intro", text: "Disposition reporting: map reading, unit tracking, position reports." }, { type: "pdfs", files: [{ label: "Disposition — Map Tracking", path: `${B}/t 2/Czechoslovak Motorized Rifle Troops/Disposition-Map Tracking 01.pdf` }]}]},
-    { id: "mrt-05", group: "mrt-tape", title: "Lesson 5: Mission", tapeLabel: "Tape 05", tag: "Mission", audio: `${MRT}/Tape 05 Less 05.mp3`, audioLabel: "MRT Tape 05 — Lesson 5", sections: [{ type: "intro", text: "Mission reporting for rifle troops." }, { type: "pdfs", files: [{ label: "Planning & Preparation", path: `${B}/t 2/Czechoslovak Motorized Rifle Troops/Planning & Preparation.pdf` }]}]},
+    { id: "mrt-01", group: "mrt-tape", title: "Lesson 1: Composition & Organization", tapeLabel: "Tape 01", tag: "Composition", audio: `${MRT}/Tape 01 Less 01.mp3`, audioLabel: "MRT Tape 01 — Lesson 1", sections: [
+      { type: "teacher", title: "Welcome to Motorized Rifle Troops!", html: `
+        <div class="teacher-note">Welcome to the Motorized Rifle Troops course! <strong>Motorizovaní střelci</strong> (motorized riflemen) are the backbone of Warsaw Pact ground forces — infantry that moves in armored personnel carriers (<em>obrněný transportér</em>, abbrev. OT). The basic unit hierarchy: <em>družstvo</em> (squad) → <em>četa</em> (platoon) → <em>rota</em> (company) → <em>prapor</em> (battalion).</div>
+        <div class="fun-scene">   🚒 MOTORIZED RIFLE TROOPS (MRT) 🚒
+
+   UNIT HIERARCHY:
+   armáda (army)
+     └── sbor (corps)
+          └── divize (division)
+               └── pluk (regiment)
+                    └── prapor (battalion)
+                         └── rota (company)  ← ~100 men
+                              └── četa (platoon) ← ~30 men
+                                   └── družstvo (squad) ← ~10 men
+
+   VEHICLE: 🚒 OT (obrněný transportér)
+            = armored personnel carrier (APC)</div>` },
+      { type: "berlitz", title: "MRT Unit Language", items: [
+        { pic: "🚒", cz: "Rota se přepravuje na obrněných transportérech.", en: "The company is transported in APCs.", note: "přepravuje se = is transported. na obrněných transportérech = in APCs (loc pl)." },
+        { pic: "🪖", cz: "Četa se skládá ze tří družstev.", en: "The platoon consists of three squads.", note: "skládá se = consists. ze tří = of three (gen). družstev = of squads (gen pl)." },
+        { pic: "📋", cz: "Velitel roty podává hlášení.", en: "The company commander submits the report.", note: "velitel roty = company commander. podává = submits/hands in. hlášení = report." },
+        { pic: "🗺️", cz: "Prapor je rozmístěn v lese.", en: "The battalion is deployed in the forest.", note: "rozmístěn = deployed/positioned. v lese = in the forest (loc)." },
+      ]},
+      { type: "quiz", title: "Quick Check", items: [
+        { q: "What is 'obrněný transportér'?", a: "armored personnel carrier (APC), abbreviated OT" },
+        { q: "What does 'četa' mean?", a: "platoon — approximately 30 men" },
+        { q: "What is a 'rota'?", a: "company — approximately 100 men" },
+      ]},
+      { type: "pdfs", files: [{ label: "Composition — Organization", path: `${B}/t 2/Czechoslovak Motorized Rifle Troops/Composition-Organization.pdf` }, { label: "Job Aid", path: `${B}/t 2/Czechoslovak Motorized Rifle Troops/Job Aid.pdf` }]},
+    ]},
+    { id: "mrt-02", group: "mrt-tape", title: "Lesson 2: Weapons & Equipment", tapeLabel: "Tape 02", tag: "Weapons", audio: `${MRT}/Tape 02 Less 02.mp3`, audioLabel: "MRT Tape 02 — Lesson 2", sections: [
+      { type: "teacher", title: "MRT Weapons — samopal, kulomet, granátomet", html: `
+        <div class="teacher-note">MRT weapons vocabulary: <em>samopal</em> (submachine gun / assault rifle), <em>kulomet</em> (machine gun), <em>protitankový granátomet</em> (anti-tank grenade launcher = RPG). Czech assault rifle: <strong>Vz.58</strong> (vzor fifty-eight = model 1958). Key verb: <em>vybaven</em> (equipped with).<br><br>Hindi memory hook: samopal → स्वचालित (automatic) pistol (not quite, but sounds like स्वयं/samo = self + pal = moment → self-firing).</div>` },
+      { type: "berlitz", title: "Weapons Sentences", items: [
+        { pic: "🔫", cz: "Každý vojín je vybaven samopalem.", en: "Every soldier is equipped with an assault rifle.", note: "každý = every. vojín = private/soldier. vybaven = equipped. samopalem = with assault rifle (instr)." },
+        { pic: "💥", cz: "Četa má dva kulomety.", en: "The platoon has two machine guns.", note: "má = has. dva = two. kulomety = machine guns (acc pl)." },
+        { pic: "🎯", cz: "Protitankový granátomet je účinný na 300 metrů.", en: "The RPG is effective at 300 metres.", note: "účinný = effective. na 300 metrů = at 300 metres (acc)." },
+        { pic: "🛡️", cz: "Obrněný transportér chrání posádku.", en: "The APC protects the crew.", note: "chrání = protects. posádku = the crew (acc)." },
+      ]},
+      { type: "quiz", title: "Quick Check", items: [
+        { q: "What is 'samopal'?", a: "submachine gun / assault rifle" },
+        { q: "What does 'kulomet' mean?", a: "machine gun" },
+        { q: "What Czech assault rifle was standard MRT issue?", a: "Vz.58 (vzor fifty-eight = model 1958)" },
+      ]},
+      { type: "pdfs", files: [{ label: "Composition — Weapons & Equipment", path: `${B}/t 2/Czechoslovak Motorized Rifle Troops/Composition-Weapons & Equipment.pdf` }]},
+    ]},
+    { id: "mrt-03", group: "mrt-tape", title: "Lesson 3: Weapons & Equipment (2)", tapeLabel: "Tape 03", tag: "Weapons", audio: `${MRT}/Tape 03 Less 03.mp3`, audioLabel: "MRT Tape 03 — Lesson 3", sections: [
+      { type: "teacher", title: "Anti-Tank Weapons & Support", html: `
+        <div class="teacher-note">Anti-tank weapons (<strong>protitankové zbraně</strong>): <em>protitankový kanón</em> (anti-tank gun), <em>protitankový řízený střelný prostředek</em> (ATGM = anti-tank guided missile). Mortar: <em>minomet</em>. Artillery support request: <em>Žádám o podporu dělostřelectva</em> (I request artillery support).<br><br>Hindi parallel for ATGM: टैंक-रोधी निर्देशित मिसाइल — same concept, different language!</div>` },
+      { type: "berlitz", title: "Anti-Tank & Support Weapons", items: [
+        { pic: "🚀", cz: "ATGM je namířen na nepřátelský tank.", en: "The ATGM is aimed at the enemy tank.", note: "namířen = aimed. na nepřátelský tank = at the enemy tank (acc)." },
+        { pic: "💥", cz: "Minomet střílí na vzdálenost dvou kilometrů.", en: "The mortar fires to a distance of two kilometers.", note: "střílí = fires. vzdálenost = distance. dvou kilometrů = of two kilometres (gen)." },
+        { pic: "📡", cz: "Žádám o podporu dělostřelectva.", en: "I request artillery support.", note: "žádám = I request. o podporu = for support (acc). dělostřelectva = of artillery (gen)." },
+        { pic: "⚠️", cz: "Nepřátelské tanky se blíží — připravit protitankové zbraně!", en: "Enemy tanks approaching — prepare anti-tank weapons!", note: "blíží se = are approaching. připravit = prepare (imperative inf). zbraně = weapons." },
+      ]},
+      { type: "quiz", title: "Quick Check", items: [
+        { q: "What does 'žádat' mean?", a: "to request / to ask for" },
+        { q: "How do you say 'I request artillery support'?", a: "Žádám o podporu dělostřelectva." },
+        { q: "What is 'minomet'?", a: "mortar" },
+      ]},
+      { type: "pdfs", files: [{ label: "Weapons & Equipment 01", path: `${B}/t 2/Czechoslovak Motorized Rifle Troops/Composition-Weapons & Equipment 01.pdf` }, { label: "Weapons & Equipment 02", path: `${B}/t 2/Czechoslovak Motorized Rifle Troops/Composition-Weapons & Equipment 02.pdf` }]},
+    ]},
+    { id: "mrt-04", group: "mrt-tape", title: "Lesson 4: Map & Tracking", tapeLabel: "Tape 04", tag: "Disposition", audio: `${MRT}/Tape 04 Less 04.mp3`, audioLabel: "MRT Tape 04 — Lesson 4", sections: [
+      { type: "teacher", title: "Map Reading — Čtení Mapy", html: `
+        <div class="teacher-note">Map reading (<strong>čtení mapy</strong>) is a core MRT skill. Key terms: <em>souřadnice</em> (coordinates), <em>čtvercová síť</em> (grid), <em>vrstevnice</em> (contours), <em>legenda</em> (legend). Position reports use direction: <em>na sever</em> (north), <em>na jih</em> (south), <em>na východ</em> (east), <em>na západ</em> (west). Reference point: <em>výchozí bod</em>.</div>
+        <div class="fun-scene">   🗺️ CZECH MAP READING 🗺️
+
+        S (sever = North)
+        ↑
+   Z ←─┼─→ V
+západ  │  východ
+(West) ↓  (East)
+        J (jih = South)
+
+   Grid reference: čtvercová síť
+   Coordinates:    souřadnice
+   Contours:       vrstevnice
+   Scale:          měřítko
+   Legend:         legenda</div>` },
+      { type: "berlitz", title: "Map & Position Language", items: [
+        { pic: "🗺️", cz: "Naše poloha je v souřadnicích čtyři-sedm.", en: "Our position is at coordinates 4-7.", note: "naše = our. poloha = position. souřadnicích = coordinates (loc pl)." },
+        { pic: "➡️", cz: "Pohybujeme se směrem na severovýchod.", en: "We are moving in a north-east direction.", note: "pohybujeme se = we are moving. směrem na = in the direction of. severovýchod = north-east." },
+        { pic: "📍", cz: "Výchozí bod je u mostu.", en: "The reference point is at the bridge.", note: "výchozí bod = reference/starting point. u mostu = at the bridge (gen)." },
+        { pic: "📏", cz: "Vzdálenost k cíli: tři kilometry.", en: "Distance to target: three kilometres.", note: "vzdálenost = distance. k cíli = to the target (dat). tři kilometry = three kilometres." },
+      ]},
+      { type: "quiz", title: "Quick Check", items: [
+        { q: "What does 'souřadnice' mean?", a: "coordinates" },
+        { q: "How do you say 'north-east'?", a: "severovýchod" },
+        { q: "What is 'výchozí bod'?", a: "reference point / starting point" },
+      ]},
+      { type: "pdfs", files: [{ label: "Disposition — Map Tracking", path: `${B}/t 2/Czechoslovak Motorized Rifle Troops/Disposition-Map Tracking 01.pdf` }]},
+    ]},
+    { id: "mrt-05", group: "mrt-tape", title: "Lesson 5: Mission", tapeLabel: "Tape 05", tag: "Mission", audio: `${MRT}/Tape 05 Less 05.mp3`, audioLabel: "MRT Tape 05 — Lesson 5", sections: [
+      { type: "teacher", title: "Mission Orders — Rozkaz k Plnění Úkolu", html: `
+        <div class="teacher-note">Mission vocabulary: <em>útok</em> (attack), <em>obrana</em> (defence), <em>průzkum</em> (reconnaissance/patrol), <em>záloha</em> (ambush — but also reserve!). Key verbs: <em>útočit</em> (to attack), <em>bránit</em> (to defend), <em>průzkumovat</em> (to reconnoitre). The acknowledgement drill: <em>Přijímám rozkaz</em> (I acknowledge) → <em>Plním rozkaz</em> (I am carrying out the order).<br><br><strong>Watch out:</strong> záloha has two meanings: (1) reserve troops, (2) ambush. Context tells you which!</div>` },
+      { type: "berlitz", title: "Mission Order Language", items: [
+        { pic: "⚔️", cz: "Rota dostala rozkaz k útoku.", en: "The company received the order to attack.", note: "dostala = received (pf, fem). rozkaz k útoku = order to attack. k = for/to (dat)." },
+        { pic: "🛡️", cz: "Četa bude bránit most.", en: "The platoon will defend the bridge.", note: "bude bránit = will defend (future). most = bridge (acc)." },
+        { pic: "👁️", cz: "Průzkumná hlídka odešla před úsvitem.", en: "The reconnaissance patrol left before dawn.", note: "průzkumná hlídka = recon patrol. odešla = left/departed. před úsvitem = before dawn." },
+        { pic: "✅", cz: "Přijímám rozkaz. Plním rozkaz.", en: "I acknowledge the order. I am carrying out the order.", note: "přijímám = I receive/acknowledge. plním = I carry out/fulfil." },
+      ]},
+      { type: "quiz", title: "Quick Check", items: [
+        { q: "What does 'průzkum' mean?", a: "reconnaissance / patrol" },
+        { q: "How do you say 'I acknowledge the order'?", a: "Přijímám rozkaz." },
+        { q: "What is 'záloha' — two meanings?", a: "1. reserve (military unit held back) 2. ambush — context determines which!" },
+      ]},
+      { type: "pdfs", files: [{ label: "Planning & Preparation", path: `${B}/t 2/Czechoslovak Motorized Rifle Troops/Planning & Preparation.pdf` }]},
+    ]},
     ...[6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24].map(n => ({
       id: `mrt-${String(n).padStart(2,"0")}`, group: "mrt-tape",
       title: `Lesson ${n}`,
@@ -2794,13 +3097,156 @@ const COURSES = [
     { id: "tank-tape", label: "Tank Troops Lessons 1–10", defaultOpen: true },
   ],
   units: [
-    { id: "tk-01", group: "tank-tape", title: "Lessons 1–2: Mission & Composition", tapeLabel: "Tape 01", tag: "CTT Lessons 1–2", audio: `${TNK}/Tape 01 Less 01-02 CTT, M.mp3`, audioLabel: "Tank Troops Tape 01 — Lessons 1–2", sections: [{ type: "intro", text: "Introduction to Czechoslovak Tank Troops (CTT). Lessons 1–2: Mission of tank troops and organizational composition." }, { type: "pdfs", files: [{ label: "Composition, Organization & Strength", path: `${B}/t 2/Czechoslovak Tank Troops/Composition Qrganization and Strength.pdf` }]}]},
-    { id: "tk-02", group: "tank-tape", title: "Lessons 3–4: Organization, Weapons", tapeLabel: "Tape 02", tag: "COS, CWE Lessons 3–4", audio: `${TNK}/Tape 02 Less 03-04 COS, CWE.mp3`, audioLabel: "Tank Troops Tape 02 — Lessons 3–4", sections: [{ type: "intro", text: "Lessons 3–4: Detailed organizational charts (COS) and weapons/equipment inventory (CWE-1)." }, { type: "pdfs", files: [{ label: "Composition — Weapons & Equipment 01", path: `${B}/t 2/Czechoslovak Tank Troops/Composition-Weapons & Equipment 01.pdf` }, { label: "Composition — Weapons & Equipment 02", path: `${B}/t 2/Czechoslovak Tank Troops/Composition-Weapons & Equipment 02.pdf` }]}]},
-    { id: "tk-03", group: "tank-tape", title: "Lesson 5: Weapons & Equipment (2)", tapeLabel: "Tape 03", tag: "CWE-2 Lesson 5", audio: `${TNK}/Tape 03 Less 05 CWE-2.mp3`, audioLabel: "Tank Troops Tape 03 — Lesson 5", sections: [{ type: "intro", text: "Lesson 5: Continued weapons and equipment — secondary weapons, communications gear." }, { type: "pdfs", files: [{ label: "Composition — Weapons & Equipment 02", path: `${B}/t 2/Czechoslovak Tank Troops/Composition-Weapons & Equipment 02.pdf` }, { label: "Composition — Weapons & Equipment 03", path: `${B}/t 2/Czechoslovak Tank Troops/Composition - Weapons & Equipment 03.pdf` }]}]},
-    { id: "tk-04", group: "tank-tape", title: "Lessons 6: Weapons (3) & Logistics", tapeLabel: "Tape 04", tag: "CWE-3, LCE Lesson 6", audio: `${TNK}/Tape 04 Less 06 CWE-3, LCE.mp3`, audioLabel: "Tank Troops Tape 04 — Lesson 6", sections: [{ type: "intro", text: "Lesson 6: Final weapons inventory and logistics — communications equipment (LCE)." }, { type: "pdfs", files: [{ label: "Composition — Weapons & Equipment 03", path: `${B}/t 2/Czechoslovak Tank Troops/Composition - Weapons & Equipment 03.pdf` }]}]},
-    { id: "tk-05", group: "tank-tape", title: "Lessons 7–8: Logistics (Weapons, Food)", tapeLabel: "Tape 05", tag: "LWA, LF Lessons 7–8", audio: `${TNK}/Tape 05 Less 07-08  LWA, LF.mp3`, audioLabel: "Tank Troops Tape 05 — Lessons 7–8", sections: [{ type: "intro", text: "Lessons 7–8: Logistics — weapons and ammunition (LWA) and food/water supply (LF)." }, { type: "pdfs", files: [{ label: "Logistics — Weapons & Ammo", path: `${B}/t 2/Czechoslovak Tank Troops/Logistics-Weapons & Ammunitions.pdf` }, { label: "Logistics — Food & Water", path: `${B}/t 2/Czechoslovak Tank Troops/Logistics-Food & Water.pdf` }]}]},
-    { id: "tk-06", group: "tank-tape", title: "Lesson 9: Training & Tactics (1)", tapeLabel: "Tape 06", tag: "TT-1 Lesson 9", audio: `${TNK}/Tape 06 Less  09 TT-1.mp3`, audioLabel: "Tank Troops Tape 06 — Lesson 9", sections: [{ type: "intro", text: "Lesson 9: Training and tactics of tank troops — offensive operations, attack formations." }, { type: "pdfs", files: [{ label: "Training and Tactics 01", path: `${B}/t 2/Czechoslovak Tank Troops/Training and Tactics - 01.pdf` }]}]},
-    { id: "tk-07", group: "tank-tape", title: "Lesson 10: Training & Tactics (2)", tapeLabel: "Tape 07", tag: "TT-2 Lesson 10", audio: `${TNK}/Tape 07 Less 10  TT-2.mp3`, audioLabel: "Tank Troops Tape 07 — Lesson 10", sections: [{ type: "intro", text: "Lesson 10: Defensive operations, withdrawal, coordination with artillery and infantry." }, { type: "pdfs", files: [{ label: "Training and Tactics 02", path: `${B}/t 2/Czechoslovak Tank Troops/Training and Tactics - 02.pdf` }]}]},
+    { id: "tk-01", group: "tank-tape", title: "Lessons 1–2: Mission & Composition", tapeLabel: "Tape 01", tag: "CTT Lessons 1–2", audio: `${TNK}/Tape 01 Less 01-02 CTT, M.mp3`, audioLabel: "Tank Troops Tape 01 — Lessons 1–2", sections: [
+      { type: "teacher", title: "Welcome to Czechoslovak Tank Troops!", html: `
+        <div class="teacher-note">Tank troops (<strong>tankové vojsko</strong>) — the armored fist of Warsaw Pact forces. Tank = tank (same word in Czech and English!). Crew: <em>posádka</em>. Driver: <em>řidič</em>. Gunner: <em>střelec</em>. Loader: <em>nabíječ</em>. Commander: <em>velitel</em>. The main Czech tank was the T-54/T-55 (Soviet design, Czech-built). Czech abbreviation: CTT = Czechoslovak Tank Troops.</div>
+        <div class="fun-scene">   🪖 CZECHOSLOVAK TANK TROOPS 🪖
+
+   THE TANK:
+   ┌──────────────────────┐
+   │  💥  🔭  📡          │  ← věž (turret)
+   │  gun scope antenna   │
+   └──┬──────────────┬────┘
+      │              │   ← hull = trup
+   ═══╧══════════════╧═══  ← pásy (tracks)
+
+   CREW (posádka):
+   velitel = commander
+   střelec = gunner
+   nabíječ = loader
+   řidič   = driver</div>` },
+      { type: "berlitz", title: "Tank Crew Language", items: [
+        { pic: "🪖", cz: "Tank má čtyřčlennou posádku.", en: "The tank has a four-man crew.", note: "čtyřčlennou = four-member (adj acc fem). posádku = crew (acc)." },
+        { pic: "💥", cz: "Střelec zamíří na cíl a vystřelí.", en: "The gunner aims at the target and fires.", note: "zamíří = will aim. na cíl = at the target. vystřelí = will fire." },
+        { pic: "🚗", cz: "Řidič ovládá tank v terénu.", en: "The driver operates the tank across terrain.", note: "ovládá = operates/controls. v terénu = across/in terrain (loc)." },
+        { pic: "📡", cz: "Velitel koordinuje pohyb přes rádio.", en: "The commander coordinates movement via radio.", note: "koordinuje = coordinates. pohyb = movement. přes rádio = via radio." },
+      ]},
+      { type: "quiz", title: "Quick Check", items: [
+        { q: "What is 'posádka'?", a: "crew (of a vehicle)" },
+        { q: "What does 'střelec' mean?", a: "gunner" },
+        { q: "How do you say 'The tank has a four-man crew'?", a: "Tank má čtyřčlennou posádku." },
+      ]},
+      { type: "pdfs", files: [{ label: "Composition, Organization & Strength", path: `${B}/t 2/Czechoslovak Tank Troops/Composition Qrganization and Strength.pdf` }]},
+    ]},
+    { id: "tk-02", group: "tank-tape", title: "Lessons 3–4: Organization, Weapons", tapeLabel: "Tape 02", tag: "COS, CWE Lessons 3–4", audio: `${TNK}/Tape 02 Less 03-04 COS, CWE.mp3`, audioLabel: "Tank Troops Tape 02 — Lessons 3–4", sections: [
+      { type: "teacher", title: "Tank Unit Organization & Main Armament", html: `
+        <div class="teacher-note">Tank unit structure: tank → <em>četa</em> (platoon, 3 tanks) → <em>rota</em> (company, 10 tanks) → <em>prapor</em> (battalion, 31 tanks) → <em>pluk</em> (regiment, 94 tanks). Main armament: <em>hlavní zbraň</em> (main gun), typically 100mm or 115mm cannon. Secondary: <em>kulometná výzbroj</em> (machine gun armament).</div>` },
+      { type: "berlitz", title: "Organization & Weapons", items: [
+        { pic: "🔢", cz: "Tanková rota má deset tanků.", en: "A tank company has ten tanks.", note: "tanková rota = tank company. má = has. deset tanků = ten tanks (gen pl)." },
+        { pic: "💣", cz: "Hlavní zbraň: sto milimetrový kanón.", en: "Main armament: 100mm cannon.", note: "hlavní = main. zbraň = weapon/armament. kanón = cannon." },
+        { pic: "🔫", cz: "Sekundární výzbroj: dva kulomety.", en: "Secondary armament: two machine guns.", note: "sekundární = secondary. výzbroj = armament. kulomety = machine guns (acc pl)." },
+        { pic: "📋", cz: "Pluk se skládá ze tří praporů.", en: "The regiment consists of three battalions.", note: "pluk = regiment. skládá se = consists of. ze tří = of three. praporů = of battalions (gen pl)." },
+      ]},
+      { type: "quiz", title: "Quick Check", items: [
+        { q: "How many tanks in a tanková četa (platoon)?", a: "3 tanks" },
+        { q: "What is 'hlavní zbraň'?", a: "main armament / main gun" },
+        { q: "What does 'výzbroj' mean?", a: "armament / weapons fit" },
+      ]},
+      { type: "pdfs", files: [{ label: "Composition — Weapons & Equipment 01", path: `${B}/t 2/Czechoslovak Tank Troops/Composition-Weapons & Equipment 01.pdf` }, { label: "Composition — Weapons & Equipment 02", path: `${B}/t 2/Czechoslovak Tank Troops/Composition-Weapons & Equipment 02.pdf` }]},
+    ]},
+    { id: "tk-03", group: "tank-tape", title: "Lesson 5: Weapons & Equipment (2)", tapeLabel: "Tape 03", tag: "CWE-2 Lesson 5", audio: `${TNK}/Tape 03 Less 05 CWE-2.mp3`, audioLabel: "Tank Troops Tape 03 — Lesson 5", sections: [
+      { type: "teacher", title: "Tank Communications Equipment", html: `
+        <div class="teacher-note">Tank communications: <em>radiová stanice</em> (radio set), <em>frekvence</em> (frequency), <em>šifrování</em> (encryption/encoding). Czech tanks use abbreviated call signs in transmissions. Standard comms check in Czech: <em>Přijímáte? — Přijímám, hlásím se.</em> (Do you receive? — I receive, checking in.)</div>` },
+      { type: "berlitz", title: "Tank Communications", items: [
+        { pic: "📡", cz: "Každý tank je vybaven radiovou stanicí.", en: "Every tank is equipped with a radio set.", note: "vybaven = equipped. radiovou stanicí = with a radio set (instr)." },
+        { pic: "🔐", cz: "Šifrování aktivní — přecházíme na kódový provoz.", en: "Encryption active — switching to coded operation.", note: "šifrování = encryption. přecházíme = we are switching. kódový provoz = coded operation." },
+        { pic: "📻", cz: "Velitel volá na frekvenci čtyřicet-dvě.", en: "Commander calling on frequency 42.", note: "volá = is calling. frekvenci = frequency (acc). čtyřicet-dvě = forty-two." },
+        { pic: "✅", cz: "Přijímám na všech frekvencích.", en: "Receiving on all frequencies.", note: "přijímám = I receive/receiving. na všech frekvencích = on all frequencies (loc pl)." },
+      ]},
+      { type: "quiz", title: "Quick Check", items: [
+        { q: "What is 'radiová stanice'?", a: "radio set" },
+        { q: "What does 'šifrování' mean?", a: "encryption / encoding" },
+        { q: "How do you say 'Receiving on all frequencies'?", a: "Přijímám na všech frekvencích." },
+      ]},
+      { type: "pdfs", files: [{ label: "Composition — Weapons & Equipment 02", path: `${B}/t 2/Czechoslovak Tank Troops/Composition-Weapons & Equipment 02.pdf` }, { label: "Composition — Weapons & Equipment 03", path: `${B}/t 2/Czechoslovak Tank Troops/Composition - Weapons & Equipment 03.pdf` }]},
+    ]},
+    { id: "tk-04", group: "tank-tape", title: "Lessons 6: Weapons (3) & Logistics", tapeLabel: "Tape 04", tag: "CWE-3, LCE Lesson 6", audio: `${TNK}/Tape 04 Less 06 CWE-3, LCE.mp3`, audioLabel: "Tank Troops Tape 04 — Lesson 6", sections: [
+      { type: "teacher", title: "Tank Logistics — Maintenance & Spare Parts", html: `
+        <div class="teacher-note">Tank logistics vocabulary: <em>náhradní díly</em> (spare parts), <em>opravna</em> (repair workshop), <em>technická pomoc</em> (technical assistance), <em>přesun</em> (movement/transfer), <em>technická příprava</em> (technical preparation = maintenance check before mission). A tank that isn't maintained doesn't fight — logistics is as important as firepower.</div>` },
+      { type: "berlitz", title: "Logistics & Maintenance", items: [
+        { pic: "🔧", cz: "Technická příprava trvá dvě hodiny.", en: "Technical preparation takes two hours.", note: "technická příprava = tech prep / maintenance check. trvá = takes/lasts. dvě hodiny = two hours." },
+        { pic: "🛠️", cz: "Opravna je v záloze za frontou.", en: "The repair workshop is in reserve behind the front.", note: "opravna = repair workshop. záloze = reserve (loc). za frontou = behind the front." },
+        { pic: "📦", cz: "Zásoby náhradních dílů jsou dostatečné.", en: "Spare parts stocks are sufficient.", note: "zásoby = stocks/supplies. náhradních dílů = of spare parts (gen pl). dostatečné = sufficient." },
+        { pic: "🚒", cz: "Technická pomoc přijíždí k poškozenému tanku.", en: "Technical assistance is arriving at the damaged tank.", note: "přijíždí = is arriving. k poškozenému = at the damaged (dat). poškozenému tanku = damaged tank." },
+      ]},
+      { type: "quiz", title: "Quick Check", items: [
+        { q: "What does 'náhradní díly' mean?", a: "spare parts" },
+        { q: "What is 'technická příprava'?", a: "technical preparation — the pre-mission maintenance check" },
+        { q: "How do you say 'The repair workshop is behind the front'?", a: "Opravna je za frontou." },
+      ]},
+      { type: "pdfs", files: [{ label: "Composition — Weapons & Equipment 03", path: `${B}/t 2/Czechoslovak Tank Troops/Composition - Weapons & Equipment 03.pdf` }]},
+    ]},
+    { id: "tk-05", group: "tank-tape", title: "Lessons 7–8: Logistics (Weapons, Food)", tapeLabel: "Tape 05", tag: "LWA, LF Lessons 7–8", audio: `${TNK}/Tape 05 Less 07-08  LWA, LF.mp3`, audioLabel: "Tank Troops Tape 05 — Lessons 7–8", sections: [
+      { type: "teacher", title: "Ammunition & Food Logistics", html: `
+        <div class="teacher-note">Ammunition logistics: <em>zásoby munice</em> (ammunition stocks), <em>doplňování střeliva</em> (ammunition resupply), <em>výstřel</em> (a tank gun round — different from <em>náboj</em> which is a small-arms cartridge). Food: <em>polní kuchyně</em> (field kitchen), <em>zásobování vodou</em> (water supply), <em>příděl potravin</em> (food ration).<br><br>Hindi parallel: क्षेत्र रसोई (field kitchen) — the army that eats fights!</div>` },
+      { type: "berlitz", title: "Ammo & Food Supply", items: [
+        { pic: "💣", cz: "Každý tank nese čtyřicet výstřelů.", en: "Each tank carries 40 rounds.", note: "nese = carries. čtyřicet = forty. výstřelů = rounds (gen pl, here counted)." },
+        { pic: "🍲", cz: "Polní kuchyně zásobuje rotu třikrát denně.", en: "The field kitchen supplies the company three times daily.", note: "zásobuje = supplies. třikrát denně = three times daily." },
+        { pic: "💧", cz: "Zásobování vodou je kritické v létě.", en: "Water supply is critical in summer.", note: "zásobování = supply. vodou = with water (instr). v létě = in summer (loc)." },
+        { pic: "📦", cz: "Doplňování munice proběhne v noci.", en: "Ammunition resupply will occur at night.", note: "doplňování = resupply/replenishment. proběhne = will occur. v noci = at night." },
+      ]},
+      { type: "quiz", title: "Quick Check", items: [
+        { q: "What is 'výstřel' (for a tank)?", a: "A tank gun round/shot — different from náboj (small arms cartridge)" },
+        { q: "What does 'polní kuchyně' mean?", a: "field kitchen" },
+        { q: "How do you say 'ammunition resupply'?", a: "doplňování střeliva / doplňování munice" },
+      ]},
+      { type: "pdfs", files: [{ label: "Logistics — Weapons & Ammo", path: `${B}/t 2/Czechoslovak Tank Troops/Logistics-Weapons & Ammunitions.pdf` }, { label: "Logistics — Food & Water", path: `${B}/t 2/Czechoslovak Tank Troops/Logistics-Food & Water.pdf` }]},
+    ]},
+    { id: "tk-06", group: "tank-tape", title: "Lesson 9: Training & Tactics (1)", tapeLabel: "Tape 06", tag: "TT-1 Lesson 9", audio: `${TNK}/Tape 06 Less  09 TT-1.mp3`, audioLabel: "Tank Troops Tape 06 — Lesson 9", sections: [
+      { type: "teacher", title: "Tank Offensive Tactics — Attack Formations", html: `
+        <div class="teacher-note">Attack formations (<strong>útočné formace</strong>): <em>šikmo</em> (echelon), <em>klín</em> (wedge), <em>linie</em> (line abreast). Czech offensive doctrine: <em>první sled útočí, druhý sled využívá průlom</em> (first echelon attacks, second echelon exploits the breakthrough). Key verbs: <em>pronikat</em> (to penetrate), <em>obklíčit</em> (to encircle), <em>pronásledovat</em> (to pursue).</div>
+        <div class="fun-scene">   ⚔️ TANK ATTACK FORMATIONS ⚔️
+
+   KLÍN (wedge):       LINIE (line):
+       🪖              🪖  🪖  🪖
+      🪖 🪖             →   →   →
+     →  →  →
+
+   ŠIKMO (echelon):
+   🪖
+     🪖
+       🪖  →→→</div>` },
+      { type: "berlitz", title: "Offensive Operations", items: [
+        { pic: "⚔️", cz: "Tanky útočí ve formaci klín.", en: "Tanks attack in wedge formation.", note: "útočí = attack. ve formaci = in formation (loc). klín = wedge." },
+        { pic: "💨", cz: "První sled pronikl nepřátelskou obranou.", en: "The first echelon penetrated enemy defences.", note: "první sled = first echelon. pronikl = penetrated (pf, masc). obranou = defences (instr)." },
+        { pic: "🔄", cz: "Druhý sled využívá průlom.", en: "The second echelon exploits the breakthrough.", note: "druhý sled = second echelon. využívá = exploits/uses. průlom = breakthrough." },
+        { pic: "🏃", cz: "Pronásledujeme ustupujícího nepřítele.", en: "We are pursuing the retreating enemy.", note: "pronásledujeme = we pursue. ustupujícího = retreating (gen). nepřítele = enemy (gen)." },
+      ]},
+      { type: "quiz", title: "Quick Check", items: [
+        { q: "What does 'klín' mean?", a: "wedge — a tank attack formation with one tank leading" },
+        { q: "What is 'průlom'?", a: "breakthrough" },
+        { q: "How do you say 'to pursue'?", a: "pronásledovat" },
+      ]},
+      { type: "pdfs", files: [{ label: "Training and Tactics 01", path: `${B}/t 2/Czechoslovak Tank Troops/Training and Tactics - 01.pdf` }]},
+    ]},
+    { id: "tk-07", group: "tank-tape", title: "Lesson 10: Training & Tactics (2)", tapeLabel: "Tape 07", tag: "TT-2 Lesson 10", audio: `${TNK}/Tape 07 Less 10  TT-2.mp3`, audioLabel: "Tank Troops Tape 07 — Lesson 10", sections: [
+      { type: "teacher", title: "Tank Defensive Tactics — Hold & Withdraw", html: `
+        <div class="teacher-note">Defensive operations: <em>obranná linie</em> (defensive line), <em>protitankový příkop</em> (anti-tank ditch), <em>minové pole</em> (minefield), <em>záložní postavení</em> (alternate position). Withdrawal under fire: <em>bojový odchod</em> (fighting withdrawal) — an orderly, tactical retreat. Very different from panic flight (<em>ústup</em>).</div>
+        <div class="fun-scene">   🛡️ TANK DEFENSIVE POSITIONS 🛡️
+
+   ENEMY →→→→
+   ══════════════════════════════
+   protitankový příkop (AT ditch)
+   ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+   minové pole (minefield)
+   ══════════════════════════════
+   🪖 🪖 🪖  obranná linie
+            (defensive line)
+   ══════════════════════════════
+   záložní postavení (alt. position)</div>` },
+      { type: "berlitz", title: "Defensive Operations", items: [
+        { pic: "🛡️", cz: "Zaujali jsme obrannou linii na hřebeni.", en: "We took up a defensive line on the ridge.", note: "zaujali jsme = we took up. obrannou linii = defensive line (acc). na hřebeni = on the ridge (loc)." },
+        { pic: "💣", cz: "Před námi je minové pole.", en: "In front of us is a minefield.", note: "před námi = in front of us. minové pole = minefield." },
+        { pic: "↩️", cz: "Bojový odchod na záložní postavení zahájen.", en: "Fighting withdrawal to alternate position initiated.", note: "bojový odchod = fighting withdrawal. záložní postavení = alternate position. zahájen = initiated." },
+        { pic: "🤝", cz: "Koordinujeme obranu s dělostřelectvem.", en: "We are coordinating the defence with artillery.", note: "koordinujeme = we coordinate. obranu = defence (acc). s dělostřelectvem = with artillery (instr)." },
+      ]},
+      { type: "quiz", title: "Quick Check", items: [
+        { q: "What is 'bojový odchod'?", a: "Fighting withdrawal — an orderly tactical retreat under fire (not a panic rout)" },
+        { q: "What does 'minové pole' mean?", a: "minefield" },
+        { q: "How do you say 'defensive line'?", a: "obranná linie" },
+      ]},
+      { type: "pdfs", files: [{ label: "Training and Tactics 02", path: `${B}/t 2/Czechoslovak Tank Troops/Training and Tactics - 02.pdf` }]},
+    ]},
   ]
 },
 
