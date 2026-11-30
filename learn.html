@@ -3339,6 +3339,703 @@ západ  │  východ
   ]
 },
 
+,
+
+// ────────────────────────────────────────────────────────────────────────────
+// 7. B1 EXAM PREP COURSE — Civilian Czech, CEFR B1
+// ────────────────────────────────────────────────────────────────────────────
+{
+  id: "b1",
+  title: "B1 Exam Prep — Civilian Czech",
+  description: "CEFR B1 exam preparation. Civilian vocabulary, grammar mastery, reading & writing tasks. Target: pass Czech B1 in 3–6 months.",
+  color: "#1a6b3a",
+  groups: [
+    { id: "b1-foundations", label: "Foundations (A1→A2)", defaultOpen: true },
+    { id: "b1-grammar",     label: "Grammar Mastery (Cases, Aspects, Verbs)", defaultOpen: false },
+    { id: "b1-topics",      label: "B1 Topic Units (Everyday Life)", defaultOpen: false },
+    { id: "b1-skills",      label: "Exam Skills (Reading, Writing, Listening)", defaultOpen: false },
+  ],
+  units: [
+
+  // ── FOUNDATIONS ─────────────────────────────────────────────────────────
+
+  { id: "b1-f01", group: "b1-foundations", title: "The Czech Alphabet & Sounds", tapeLabel: "F-01", tag: "Pronunciation",
+    audio: `${BASE_AUDIO}/Czech Basic Course/Dialog Tapes/Tape 01 Side 1.mp3`,
+    audioLabel: "Czech Basic Tape 1 — use for pronunciation practice",
+    sections: [
+      { type: "teacher", title: "Your Biggest Advantage: Czech is PHONETIC", html: `
+        <div class="teacher-note">
+          Unlike English, Czech is <strong>100% phonetic</strong> — every letter always makes the same sound. Once you learn the alphabet, you can read and pronounce any Czech word correctly. This is your biggest advantage as a learner.<br><br>
+          <strong>Hindi parallel:</strong> Just like Devanagari — once you know the letters, you read exactly what you see. Czech is the same, just with Latin letters.<br><br>
+          Czech has <strong>42 sounds</strong> (vs English's ~44) but only <strong>3 that don't exist in Hindi:</strong><br>
+          • <strong>ř</strong> — unique to Czech, like a rolled R and zh together (Dvořák)<br>
+          • <strong>ě</strong> — softens the consonant before it<br>
+          • Long vowels: á, é, í/ý, ó, ú/ů — just hold them twice as long
+        </div>
+        <div class="fun-scene">   🔤 CZECH ALPHABET OVERVIEW 🔤
+
+   SAME AS ENGLISH:  a b d e f g h i j k l m n o p r s t u v z
+   WITH HÁČEK (ˇ):  č = ch  š = sh  ž = zh  ř = unique!
+                    ě = softener  ň = ny
+   LONG VOWELS (´): á  é  í/ý  ó  ú/ů  (hold twice as long)
+   SPECIAL:         ch = Scottish "loch"
+                    c  = "ts" always
+
+   STRESS: ALWAYS on the FIRST syllable
+   Praha = PRA-ha  |  Dobrý = DOB-ry  |  Čeština = ČEŠ-ti-na
+
+   Hindi bridge: लंबे स्वर = दीर्घ (like aa, ee, oo in Hindi)
+   á ≈ आ  |  í ≈ ई  |  ú ≈ ऊ  — just hold them longer!</div>` },
+      { type: "sounds", title: "Czech Sounds That Differ from English", items: [
+        { letter: "č", like: "like 'ch' in 'chair'", example: "čaj (tea) = CHAI — you already know this word!" },
+        { letter: "š", like: "like 'sh' in 'show'", example: "škola (school) = SHKO-la" },
+        { letter: "ž", like: "like 's' in 'measure'", example: "žena (woman) = ZHE-na" },
+        { letter: "ř", like: "rolled R + zh together", example: "říjen (October), Dvořák — listen carefully!" },
+        { letter: "ch", like: "like 'ch' in Scottish 'loch'", example: "chléb (bread) = KHLEYB" },
+        { letter: "c", like: "ALWAYS 'ts' (never 'k' or 's')", example: "cena (price) = TSE-na" },
+        { letter: "á/í/ú", like: "long vowels — hold 2× longer", example: "máma (mom), místo (place), dům (house)" },
+      ]},
+      { type: "quiz", title: "Pronunciation Quick Check", items: [
+        { q: "How do you pronounce 'č'?", a: "Like 'ch' in 'chair'. So 'čaj' = CHAI — same as the Hindi/English word for tea!" },
+        { q: "Where is stress in Czech words?", a: "Always on the FIRST syllable. Praha = PRA-ha. Never changes." },
+        { q: "What is special about 'ř'?", a: "It's unique to Czech — a rolled R combined with a zh sound. Only in Czech in the world!" },
+        { q: "How is 'c' pronounced in Czech?", a: "Always 'ts' — like German 'z'. cena = TSE-na. Never like English 'k'." },
+      ]},
+    ]
+  },
+
+  { id: "b1-f02", group: "b1-foundations", title: "Greetings, Introductions & Numbers", tapeLabel: "F-02", tag: "A1 Basics",
+    audio: `${BASE_AUDIO}/Czech Basic Course/Dialog Tapes/Tape 01 Side 1.mp3`,
+    audioLabel: "Czech Basic Tape 1 — Greetings",
+    sections: [
+      { type: "teacher", title: "First Words — Survive Day 1 in Prague", html: `
+        <div class="teacher-note">
+          These are your Day 1 survival phrases. The goal: be able to introduce yourself, say where you're from, ask basic questions, and count to 100.<br><br>
+          <strong>Key insight — Czech formality:</strong> Czech has two ways to say "you":<br>
+          • <strong>ty</strong> (informal) — friends, family, children, fellow students<br>
+          • <strong>vy / Vy</strong> (formal) — strangers, older people, officials<br><br>
+          Hindi parallel: exactly like तुम (ty) vs आप (Vy). Use formal with anyone you'd call "aap".
+        </div>
+        <div class="fun-scene">   👋 GREETINGS BY TIME OF DAY 👋
+
+   MORNING (ráno):   Dobré ráno!     Good morning!
+   DAYTIME (den):    Dobrý den!      Good day/Hello! ← most common
+   EVENING (večer):  Dobrý večer!    Good evening!
+   NIGHT (noc):      Dobrou noc!     Good night!
+   INFORMAL:         Ahoj! / Čau!    Hi! / Bye!
+   GOODBYE:          Na shledanou!   Goodbye! (formal)
+                     Čau! / Ahoj!    Bye! (informal)
+
+   NOTE: Dobrý/Dobrá/Dobré — the ending changes by gender!
+   den (m) → Dobrý den   |   ráno (n) → Dobré ráno
+   noc (f) → Dobrou noc  ← accusative because it's a wish!</div>` },
+      { type: "berlitz", title: "Introductions", items: [
+        { pic: "🙋", cz: "Jmenuji se Priya. / Jmenuji se Rahul.", en: "My name is Priya. / My name is Rahul.", note: "jmenovat se = to be named. Literally: 'I name myself'. Used in formal/neutral contexts." },
+        { pic: "🌍", cz: "Jsem z Indie. Jsem Ind/Indka.", en: "I am from India. I am Indian (m/f).", note: "z + genitive = from. Ind = Indian man, Indka = Indian woman." },
+        { pic: "🎓", cz: "Studuji češtinu. Pracuji v IT.", en: "I study Czech. I work in IT.", note: "studuji = I study. pracuji = I work. v + locative = in." },
+        { pic: "🤝", cz: "Těší mě. — Mě také.", en: "Pleased to meet you. — Me too.", note: "těší mě = literally 'it pleases me'. Standard response: Mě také = Me too." },
+        { pic: "❓", cz: "Jak se jmenuješ? / Jak se jmenujete?", en: "What's your name? (informal / formal)", note: "-š ending = informal ty form. -te ending = formal Vy form." },
+      ]},
+      { type: "vocab", title: "Numbers 1–100", rows: [
+        ["1–10","","jeden, dva, tři, čtyři, pět, šest, sedm, osm, devět, deset"],
+        ["11–19","","jedenáct, dvanáct, třináct... devatenáct (all end in -náct = -teen)"],
+        ["20, 30, 40...","","dvacet, třicet, čtyřicet, padesát, šedesát, sedmdesát, osmdesát, devadesát"],
+        ["100","","sto — 200 = dvěstě, 300 = tři sta, 1000 = tisíc"],
+        ["21, 22...","","dvacet jedna, dvacet dva (just combine: twenty + one, twenty + two)"],
+        ["How much?","","Kolik to stojí? — How much does it cost?"],
+        ["phone/address","","Jaké je vaše číslo? — What is your number?"],
+      ]},
+      { type: "quiz", title: "Quick Check", items: [
+        { q: "How do you say 'My name is [name]'?", a: "Jmenuji se [name]. — formal/neutral. Or: Jmenuji se Rahul." },
+        { q: "What is the difference between 'ty' and 'Vy'?", a: "ty = informal (like तुम), Vy = formal (like आप). Use Vy with strangers/officials." },
+        { q: "How do you say 'I am from India'?", a: "Jsem z Indie. (z + genitive = from)" },
+        { q: "What do numbers 11–19 all end in?", a: "-náct (like English -teen: třináct = thirteen, čtrnáct = fourteen...)" },
+      ]},
+    ]
+  },
+
+  { id: "b1-f03", group: "b1-foundations", title: "Czech Nouns — Gender & the 7 Cases", tapeLabel: "F-03", tag: "Core Grammar",
+    audio: `${BASE_AUDIO}/Czech Basic Course/Dialog Tapes/Tape 01 Side 2.mp3`,
+    audioLabel: "Czech Basic Tape 1 Side 2",
+    sections: [
+      { type: "teacher", title: "The Case System — Your Master Key to Czech", html: `
+        <div class="teacher-note">
+          Czech has <strong>7 cases</strong> — word endings change to show the word's role in the sentence. This is NOT as hard as it sounds. Hindi does this too with postpositions:<br><br>
+          <table style="width:100%;font-size:0.82rem;border-collapse:collapse">
+            <tr style="background:#eaf2f9"><th style="padding:4px 8px;text-align:left">Case</th><th style="padding:4px 8px;text-align:left">Question</th><th style="padding:4px 8px;text-align:left">Use</th><th style="padding:4px 8px;text-align:left">Hindi parallel</th></tr>
+            <tr style="border-bottom:1px solid #e0dbd0"><td style="padding:4px 8px"><strong>1. Nominative</strong></td><td style="padding:4px 8px">Kdo? Co? (Who? What?)</td><td style="padding:4px 8px">Subject of sentence</td><td style="padding:4px 8px">plain noun (राम)</td></tr>
+            <tr style="border-bottom:1px solid #e0dbd0;background:#f9f8f5"><td style="padding:4px 8px"><strong>2. Genitive</strong></td><td style="padding:4px 8px">Koho? Čeho? (Of whom?)</td><td style="padding:4px 8px">Possession, negation, after numbers 5+</td><td style="padding:4px 8px">का/के/की (rám kā)</td></tr>
+            <tr style="border-bottom:1px solid #e0dbd0"><td style="padding:4px 8px"><strong>3. Dative</strong></td><td style="padding:4px 8px">Komu? Čemu? (To whom?)</td><td style="padding:4px 8px">Indirect object (giving to)</td><td style="padding:4px 8px">को (rám ko)</td></tr>
+            <tr style="border-bottom:1px solid #e0dbd0;background:#f9f8f5"><td style="padding:4px 8px"><strong>4. Accusative</strong></td><td style="padding:4px 8px">Koho? Co? (Whom? What?)</td><td style="padding:4px 8px">Direct object (doing to)</td><td style="padding:4px 8px">को (rám ko) — same!</td></tr>
+            <tr style="border-bottom:1px solid #e0dbd0"><td style="padding:4px 8px"><strong>5. Vocative</strong></td><td style="padding:4px 8px">— (calling someone)</td><td style="padding:4px 8px">Addressing directly</td><td style="padding:4px 8px">ए राम! (hey Raam!)</td></tr>
+            <tr style="border-bottom:1px solid #e0dbd0;background:#f9f8f5"><td style="padding:4px 8px"><strong>6. Locative</strong></td><td style="padding:4px 8px">O kom? O čem? (About/where?)</td><td style="padding:4px 8px">Location, topic (always with preposition)</td><td style="padding:4px 8px">में / पर (mein/par)</td></tr>
+            <tr><td style="padding:4px 8px"><strong>7. Instrumental</strong></td><td style="padding:4px 8px">Kým? Čím? (By/with whom?)</td><td style="padding:4px 8px">Means, accompaniment</td><td style="padding:4px 8px">से / के साथ (se/ke sāth)</td></tr>
+          </table><br>
+          <strong>Study tip:</strong> Learn each case with one anchor sentence, not abstract rules. The cases come naturally with exposure.
+        </div>
+        <div class="fun-scene">   🏠 ONE WORD — 7 FORMS: "dům" (house) 🏠
+
+   1. NOM:   dům      — Dům je velký. (The house is big.)
+   2. GEN:   domu     — vedle domu (next to the house)
+   3. DAT:   domu     — Jdu k domu. (I go to the house.)
+   4. ACC:   dům      — Vidím dům. (I see the house.)
+   5. VOC:   dome!    — (rarely used for houses)
+   6. LOC:   domě     — v domě / o domě (in the house)
+   7. INS:   domem    — před domem (in front of the house)
+
+   KEY INSIGHT: Cases 2 &amp; 3 are often identical for masculine nouns!
+   Only 5 truly different forms to learn for most nouns.</div>` },
+      { type: "berlitz", title: "Cases in Real Sentences", items: [
+        { pic: "🙋", cz: "Klára čte knihu.", en: "Klára reads a book.", note: "Klára = NOM (subject). knihu = ACC (direct object). kniha → knihu in accusative." },
+        { pic: "🎁", cz: "Dávám knihu Karlovi.", en: "I give the book to Karel.", note: "knihu = ACC (what I give). Karlovi = DAT (to whom). Karel → Karlovi in dative." },
+        { pic: "🏠", cz: "Bydlím v Praze.", en: "I live in Prague.", note: "v + LOC. Praha → Praze in locative. This is the most common location pattern." },
+        { pic: "✏️", cz: "Píšu perem.", en: "I write with a pen.", note: "pero → perem in instrumental. 'With' or 'by means of' = instrumental, no preposition." },
+        { pic: "❌", cz: "Nemám čas.", en: "I don't have time.", note: "Negation uses GENITIVE: mít čas → nemít čas → nemám čas (gen: času → čas stays here)." },
+      ]},
+      { type: "quiz", title: "Quick Check", items: [
+        { q: "Which case is used for the direct object (what you do to)?", a: "Accusative (4th case). Vidím dům = I see the house. dům → dům (stays same for masculine inanimate)." },
+        { q: "Which case is used for location — 'in Prague', 'in the house'?", a: "Locative (6th case), always with a preposition (v, na, o, při). v Praze, v domě." },
+        { q: "What case does negation trigger?", a: "Genitive. Mám čas (I have time) → Nemám čas (genitive). Mám auto → Nemám auto (neuter same form)." },
+        { q: "What is the Hindi equivalent of the Czech Instrumental case?", a: "से / के साथ (se / ke sāth) — 'with' or 'by means of'. Píšu perem = I write with a pen." },
+      ]},
+    ]
+  },
+
+  { id: "b1-f04", group: "b1-foundations", title: "Verb Conjugation — Present Tense", tapeLabel: "F-04", tag: "Core Grammar",
+    audio: `${BASE_AUDIO}/Czech Basic Course/Dialog Tapes/Tape 02 Side 1.mp3`,
+    audioLabel: "Czech Basic Tape 2",
+    sections: [
+      { type: "teacher", title: "Czech Verbs — 4 Patterns Cover 90% of All Verbs", html: `
+        <div class="teacher-note">
+          Czech verbs conjugate by person (I/you/he/we/you/they). There are <strong>4 main conjugation patterns</strong>. Good news: once you learn the pattern, all verbs in that group behave identically.<br><br>
+          <div class="fun-scene" style="margin:0">   📊 THE 4 VERB PATTERNS (present tense) 📊
+
+   Pattern 1 (-at verbs):   dělat = to do/make
+   já dělám    my děláme
+   ty děláš    vy děláte
+   on/ona dělá oni dělají
+
+   Pattern 2 (-it/-et verbs):  mluvit = to speak
+   já mluvím   my mluvíme
+   ty mluvíš   vy mluvíte
+   on/ona mluví oni mluví
+
+   Pattern 3 (-ovat verbs):   pracovat = to work
+   já pracuji  my pracujeme
+   ty pracuješ vy pracujete
+   on pracuje  oni pracují
+
+   Pattern 4 (irregular):   být = to be (most important!)
+   já jsem     my jsme
+   ty jsi      vy jste
+   on je       oni jsou</div><br>
+          <strong>Key verbs to learn first:</strong> být (be), mít (have), jít (go), jet (ride/drive), dělat (do), mluvit (speak), rozumět (understand), chtít (want), moci (can), muset (must).
+        </div>` },
+      { type: "berlitz", title: "Common Verbs in Action", items: [
+        { pic: "🗣️", cz: "Mluvím česky trochu. Nerozumím dobře.", en: "I speak Czech a little. I don't understand well.", note: "mluvím = I speak. nerozumím = I don't understand. trochu = a little. dobře = well." },
+        { pic: "💼", cz: "Kde pracujete? — Pracuji v bance.", en: "Where do you work? — I work in a bank.", note: "pracovat = Pattern 3 (-ovat). v + locative: banka → bance." },
+        { pic: "🏃", cz: "Kam jdeš? — Jdu do školy.", en: "Where are you going? — I'm going to school.", note: "jít = to go on foot. do + genitive = to (a place). škola → školy (genitive)." },
+        { pic: "❤️", cz: "Chci se naučit česky.", en: "I want to learn Czech.", note: "chtít = to want (irregular). naučit se = to learn (reflexive). Very common structure." },
+      ]},
+      { type: "vocab", title: "Essential Verbs — B1 Core List", rows: [
+        ["být","","to be (jsem, jsi, je, jsme, jste, jsou)"],
+        ["mít","","to have (mám, máš, má, máme, máte, mají)"],
+        ["jít","","to go on foot (jdu, jdeš, jde...)"],
+        ["jet","","to go by vehicle (jedu, jedeš, jede...)"],
+        ["dělat","","to do/make — Pattern 1"],
+        ["mluvit","","to speak — Pattern 2"],
+        ["pracovat","","to work — Pattern 3"],
+        ["rozumět","","to understand — Pattern 2 variant"],
+        ["chtít","","to want (irregular: chci, chceš, chce...)"],
+        ["moci/moct","","can/be able to (irregular: mohu, můžeš, může...)"],
+        ["muset","","must/have to (musím, musíš, musí...)"],
+        ["vědět","","to know a fact (vím, víš, ví...)"],
+        ["znát","","to know a person/place (znám, znáš...)"],
+        ["vidět","","to see (vidím, vidíš, vidí...)"],
+        ["slyšet","","to hear (slyším, slyšíš, slyší...)"],
+      ]},
+      { type: "quiz", title: "Quick Check", items: [
+        { q: "Conjugate 'pracovat' (to work) for já/ty/on:", a: "já pracuji / ty pracuješ / on pracuje (Pattern 3: -ovat → -uji/-uješ/-uje)" },
+        { q: "What is the difference between 'jít' and 'jet'?", a: "jít = go on foot (walking). jet = go by vehicle (car, train, bus). Both mean 'to go' but specify the mode!" },
+        { q: "How do you say 'I want to learn Czech'?", a: "Chci se naučit česky. (chtít = to want + infinitive)" },
+        { q: "What are the two Czech words for 'to know'?", a: "vědět = know a fact (Vím, že...). znát = know a person/place (Znám Prahu)." },
+      ]},
+    ]
+  },
+
+  // ── GRAMMAR MASTERY ──────────────────────────────────────────────────────
+
+  { id: "b1-g01", group: "b1-grammar", title: "Verb Aspects — The Czech Superpower", tapeLabel: "G-01", tag: "Hardest Topic",
+    audio: `${BASE_AUDIO}/Czech Basic Course/Dialog Tapes/Tape 05 Side 1.mp3`,
+    audioLabel: "Czech Basic Tape 5",
+    sections: [
+      { type: "teacher", title: "Perfective vs Imperfective — The Hardest Czech Concept", html: `
+        <div class="teacher-note">
+          <strong>This is the single hardest thing for non-Slavic learners.</strong> Czech verbs come in pairs:<br><br>
+          • <strong>Imperfective (nedokonavý)</strong> — ongoing, repeated, or general action<br>
+          • <strong>Perfective (dokonavý)</strong> — completed, one-time, with a result<br><br>
+          <div class="analogy-box">🤔 <strong>Hindi parallel:</strong><br>
+          रोज़ खाना खाता हूँ = I eat food (daily) → <strong>imperfective</strong> (jím)<br>
+          मैंने खाना खा लिया = I ate the food (done, finished) → <strong>perfective</strong> (snědl jsem)<br><br>
+          Czech makes this distinction MANDATORY in every tense!</div><br>
+          <div class="fun-scene" style="margin:0">   📊 ASPECT PAIRS — 10 ESSENTIAL PAIRS 📊
+
+   IMPERFECTIVE          PERFECTIVE
+   (ongoing/repeated)    (completed/result)
+   ─────────────────────────────────────────
+   číst (to read)   →   přečíst (to read through)
+   psát (to write)  →   napsat (to write up/finish)
+   jíst (to eat)    →   sníst (to eat up)
+   kupovat (to buy) →   koupit (to buy — done)
+   dělat (to do)    →   udělat (to do — finish)
+   říkat (to say)   →   říct (to say — once)
+   volat (to call)  →   zavolat (to make a call)
+   učit se (study)  →   naučit se (to have learned)
+   přicházet (come) →   přijít (to arrive)
+   otvírat (open)   →   otevřít (to open — done)</div>
+        </div>` },
+      { type: "berlitz", title: "Aspects in Action — Feel the Difference", items: [
+        { pic: "📖", cz: "Každý den čtu noviny. / Přečetl jsem celou knihu.", en: "Every day I read the newspaper. / I read (finished) the whole book.", note: "čtu = imperfective (daily habit). přečetl jsem = perfective (completed, whole book done)." },
+        { pic: "✉️", cz: "Píšu dopis. / Napsal jsem dopis.", en: "I am writing a letter. / I wrote the letter (finished).", note: "píšu = in progress right now. napsal jsem = done, the letter exists and is complete." },
+        { pic: "☎️", cz: "Volám mu každý den. / Zavolám ti zítra.", en: "I call him every day. / I will call you tomorrow.", note: "volám = repeated action. zavolám = one specific completed future call. Future = only perfective!" },
+        { pic: "🎓", cz: "Učím se česky. / Naučil jsem se deset slov.", en: "I am studying Czech. / I learned ten words (now I know them).", note: "učím se = ongoing process. naučil jsem se = result achieved — I now know those words." },
+      ]},
+      { type: "quiz", title: "Quick Check — Aspect Challenge", items: [
+        { q: "Which verb: 'I am writing an email right now' — psát or napsat?", a: "psát (imperfective) — it's ongoing right now. píšu email." },
+        { q: "Which verb: 'I finished writing the report' — psát or napsat?", a: "napsat (perfective) — it's completed with a result. Napsal jsem zprávu." },
+        { q: "Can you use an imperfective verb for a simple future action?", a: "No! For simple future (I will call, I will buy), you MUST use perfective. Zavolám ti = I will call you." },
+        { q: "What is the aspect pair for 'dělat' (to do)?", a: "udělat (to do/finish — perfective). Dělám úkol (I'm doing homework) vs Udělal jsem úkol (I finished the homework)." },
+      ]},
+    ]
+  },
+
+  { id: "b1-g02", group: "b1-grammar", title: "Past & Future Tense", tapeLabel: "G-02", tag: "Tenses",
+    audio: `${BASE_AUDIO}/Czech Basic Course/Dialog Tapes/Tape 06 Side 1.mp3`,
+    audioLabel: "Czech Basic Tape 6",
+    sections: [
+      { type: "teacher", title: "Past Tense — Easier Than You Think!", html: `
+        <div class="teacher-note">
+          Czech past tense is formed with: <strong>past participle + auxiliary (být)</strong><br><br>
+          <div class="fun-scene" style="margin:0">   📊 PAST TENSE FORMULA 📊
+
+   MASCULINE:  dělal jsem   (I did — masc.)
+   FEMININE:   dělala jsem  (I did — fem.)
+   NEUTER:     dělalo —     (it did)
+
+   ALL PERSONS (masculine example):
+   já dělal jsem  →  dělal jsem  (I did)
+   ty dělal jsi   →  dělal jsi   (you did)
+   on dělal       →  dělal       (he did — no auxiliary!)
+   ona dělala     →  dělala      (she did)
+   my dělali jsme →  dělali jsme (we did)
+   vy dělali jste →  dělali jste (you did)
+   oni dělali     →  dělali      (they did)
+
+   NOTICE: 3rd person (he/she/it/they) = NO auxiliary!
+   Only 1st and 2nd persons use jsem/jsi/jsme/jste.</div><br>
+          <strong>Future tense:</strong><br>
+          • Perfective verbs = simple future (zavolám = I will call)<br>
+          • Imperfective = budu + infinitive (budu dělat = I will be doing)
+        </div>` },
+      { type: "berlitz", title: "Past & Future in Real Sentences", items: [
+        { pic: "⏮️", cz: "Včera jsem byl v Praze.", en: "Yesterday I was in Prague.", note: "Past of být: byl jsem (m) / byla jsem (f). včera = yesterday." },
+        { pic: "🛒", cz: "Koupil jsem chléb. / Koupila jsem chléb.", en: "I bought bread. (m/f)", note: "koupit = perfective. Past participle: koupil (m) / koupila (f). No auxiliary for 3rd person: koupil / koupila." },
+        { pic: "⏭️", cz: "Zítra půjdu do školy.", en: "Tomorrow I will go to school.", note: "půjdu = future of jít (imperfective with built-in future). do + genitive: škola → školy." },
+        { pic: "📅", cz: "Budeme pracovat celý víkend.", en: "We will be working the whole weekend.", note: "budu/budeme + infinitive = future imperfective. celý víkend = the whole weekend (accusative)." },
+      ]},
+      { type: "quiz", title: "Quick Check", items: [
+        { q: "Make past tense: 'She bought a ticket' (koupit lístek):", a: "Koupila lístek. (feminine past participle: koupila. 3rd person = no auxiliary)" },
+        { q: "What is the difference between 'zavolám' and 'budu volat'?", a: "zavolám = I will make one call (perfective, completed future). budu volat = I will be calling (imperfective, ongoing)." },
+        { q: "How do you say 'I was in Prague yesterday' (female speaker)?", a: "Včera jsem byla v Praze. (feminine past: byla jsem → byla jsem)" },
+      ]},
+    ]
+  },
+
+  { id: "b1-g03", group: "b1-grammar", title: "Adjectives & Agreement", tapeLabel: "G-03", tag: "Adjectives",
+    audio: `${BASE_AUDIO}/Czech Basic Course/Dialog Tapes/Tape 03 Side 1.mp3`,
+    audioLabel: "Czech Basic Tape 3",
+    sections: [
+      { type: "teacher", title: "Adjectives Match the Noun — Gender + Case", html: `
+        <div class="teacher-note">
+          In Czech, adjectives <strong>agree with the noun</strong> in gender, number, and case. This is exactly like Hindi adjectives (अच्छा/अच्छी/अच्छे matching the noun).<br><br>
+          <div class="fun-scene" style="margin:0">   🎨 ADJECTIVE "dobrý" (good) — NOMINATIVE SINGULAR 🎨
+
+   MASCULINE:  dobrý muž       (good man)
+   FEMININE:   dobrá žena      (good woman)
+   NEUTER:     dobré město     (good city)
+
+   Hindi parallel:
+   अच्छा आदमी  |  अच्छी औरत  |  अच्छा शहर
+   dobrý muž   |  dobrá žena  |  dobré město
+
+   IN ACCUSATIVE (direct object):
+   MASCULINE inanimate: dobrý chléb (good bread — same!)
+   MASCULINE animate:   dobrého muže (good man — changes!)
+   FEMININE:            dobrou ženu (good woman)
+   NEUTER:              dobré město (good city — same!)</div><br>
+          <strong>Key pattern:</strong> Masculine animate nouns change more than others. Feminine nouns change -á to -ou in accusative. Neuter often stays the same.
+        </div>` },
+      { type: "berlitz", title: "Adjectives in Sentences", items: [
+        { pic: "🌆", cz: "Praha je krásné město.", en: "Prague is a beautiful city.", note: "město = neuter → krásné. Nominative predicate = same as nom. subject." },
+        { pic: "☕", cz: "Dám si velkou kávu, prosím.", en: "I'll have a large coffee, please.", note: "káva = feminine acc → velkou kávu. Dát si = to have/order (lit. 'give oneself')." },
+        { pic: "🧑", cz: "Vidím vysokého muže.", en: "I see a tall man.", note: "muž = masculine animate acc → vysokého (not vysoký!). Animate change: -ý → -ého." },
+        { pic: "🏨", cz: "Bydlím v malém hotelu.", en: "I live in a small hotel.", note: "hotel = masculine, locative → v malém hotelu. Locative: -ý/-á/-é all → -ém/-é." },
+      ]},
+      { type: "quiz", title: "Quick Check", items: [
+        { q: "What gender ending does 'dobrý' take for feminine nouns?", a: "dobrá (feminine nominative). dobrá žena, dobrá práce, dobrá kniha." },
+        { q: "How does 'dobrý' change in accusative for a masculine animate noun?", a: "dobrého — animate masculines take genitive-like ending in accusative. Vidím dobrého muže." },
+        { q: "What is the Hindi parallel for Czech adjective gender agreement?", a: "अच्छा/अच्छी/अच्छे — same system! dobrý/dobrá/dobré matches the noun's gender just like Hindi." },
+      ]},
+    ]
+  },
+
+  // ── B1 TOPIC UNITS ──────────────────────────────────────────────────────
+
+  { id: "b1-t01", group: "b1-topics", title: "Family, Home & Daily Life", tapeLabel: "T-01", tag: "Everyday",
+    audio: `${BASE_AUDIO}/Czech Basic Course/Dialog Tapes/Tape 04 Side 1.mp3`,
+    audioLabel: "Czech Basic Tape 4",
+    sections: [
+      { type: "teacher", title: "Topic: Family & Home — B1 Must-Know", html: `
+        <div class="teacher-note">
+          Family vocabulary is core B1 exam material. You will describe your family, home, and daily routine. This vocabulary also helps you understand Czech culture — family is central in Czech life.<br><br>
+          <strong>Fun fact:</strong> Czech has specific words for in-laws that English doesn't: <em>tchán</em> (father-in-law), <em>tchyně</em> (mother-in-law), <em>zeť</em> (son-in-law), <em>snacha</em> (daughter-in-law). No confusion about which side!
+        </div>
+        <div class="fun-scene">   👨‍👩‍👧‍👦 CZECH FAMILY TREE (rodina) 👨‍👩‍👧‍👦
+
+   rodiče (parents):
+     otec/táta = father/dad    matka/máma = mother/mom
+
+   sourozenci (siblings):
+     bratr = brother    sestra = sister
+
+   partner:
+     manžel = husband    manželka = wife
+     přítel = boyfriend  přítelkyně = girlfriend
+
+   children (děti):
+     syn = son    dcera = daughter
+
+   grandparents (prarodiče):
+     dědeček = grandfather    babička = grandmother
+
+   in-laws:
+     tchán = father-in-law    tchyně = mother-in-law</div>` },
+      { type: "berlitz", title: "Describing Family & Home", items: [
+        { pic: "👨‍👩‍👧", cz: "Mám malou rodinu — rodiče a jednoho bratra.", en: "I have a small family — parents and one brother.", note: "malou = acc fem. rodiče = parents (acc pl). jednoho = one (acc masc animate)." },
+        { pic: "🏠", cz: "Bydlím v bytě na třetím patře.", en: "I live in a flat on the third floor.", note: "byt = flat/apartment. na + locative: patro → patře. třetím = third (locative)." },
+        { pic: "☀️", cz: "Ráno vstávám v sedm. Snídám a jdu do práce.", en: "In the morning I get up at seven. I have breakfast and go to work.", note: "vstávat = to get up. snídat = to have breakfast. jít do práce = go to work." },
+        { pic: "🌙", cz: "Večer vařím, dívám se na televizi a jdu spát.", en: "In the evening I cook, watch TV, and go to sleep.", note: "vařit = to cook. dívat se na = to watch. jít spát = to go to sleep." },
+      ]},
+      { type: "vocab", title: "Home & Daily Routine Vocabulary", rows: [
+        ["byt / dům","m.","flat / house"],["pokoj","m.","room"],["ložnice","f.","bedroom"],
+        ["kuchyně","f.","kitchen"],["koupelna","f.","bathroom"],["obývací pokoj","m.","living room"],
+        ["vstávat / vstát","","to get up (imp/pf)"],["snídat / nasnídat se","","to have breakfast"],
+        ["obědvat / naobědvat se","","to have lunch"],["večeřet / povečeřet","","to have dinner"],
+        ["vařit / uvařit","","to cook"],["uklízet / uklidit","","to clean/tidy up"],
+        ["nakupovat / nakoupit","","to shop"],["odpočívat","","to rest/relax"],
+        ["chodit spát","","to go to sleep"],["pracovat z domova","","to work from home"],
+      ]},
+      { type: "quiz", title: "B1 Topic Check", items: [
+        { q: "Describe your morning routine in 2 Czech sentences.", a: "Example: Vstávám v šest hodin. Snídám a pak jedu do práce." },
+        { q: "How do you say 'I live in a flat on the second floor'?", a: "Bydlím v bytě na druhém patře. (na + locative: patro → patře, druhý → druhém)" },
+        { q: "What is the difference between 'byt' and 'dům'?", a: "byt = flat/apartment (one unit within a building). dům = house or the whole building." },
+      ]},
+    ]
+  },
+
+  { id: "b1-t02", group: "b1-topics", title: "Food, Shopping & Restaurants", tapeLabel: "T-02", tag: "Everyday",
+    audio: `${BASE_AUDIO}/Czech Basic Course/Dialog Tapes/Tape 08 Side 1.mp3`,
+    audioLabel: "Czech Basic Tape 8",
+    sections: [
+      { type: "teacher", title: "Food & Shopping — Survival + B1 Exam Vocabulary", html: `
+        <div class="teacher-note">
+          Food vocabulary appears in <strong>every B1 exam</strong>: ordering in a restaurant, shopping, describing preferences. Czech restaurants still have traditional food culture — knowing this vocabulary will serve you in real Prague too.<br><br>
+          <strong>Key restaurant phrases:</strong> Ordering uses accusative case (Dám si = I'll have), asking for the bill: Zaplatím / Účet, prosím.
+        </div>
+        <div class="fun-scene">   🍽️ IN A CZECH RESTAURANT (v restauraci) 🍽️
+
+   ENTERING:
+   "Máte volný stůl?" = Do you have a free table?
+   "Pro dvě osoby, prosím." = For two people, please.
+
+   ORDERING (objednávat):
+   "Co si dáte?" = What will you have?
+   "Dám si svíčkovou a pivo." = I'll have beef tenderloin and beer.
+   "Přinesl byste...?" = Would you bring...? (polite)
+
+   PAYING (platit):
+   "Zaplatím, prosím." = I'd like to pay, please.
+   "Dohromady nebo zvlášť?" = Together or separate?
+   "Nechte si." = Keep the change.
+
+   TYPICAL CZECH DISHES:
+   🥩 svíčková = beef in cream sauce + bread dumpling
+   🥣 guláš = goulash + bread dumpling
+   🐖 vepřo-knedlo-zelo = pork + dumpling + sauerkraut</div>` },
+      { type: "berlitz", title: "Shopping & Ordering", items: [
+        { pic: "🛒", cz: "Kolik to stojí? — Stojí to sto korun.", en: "How much does it cost? — It costs 100 crowns.", note: "stát = to cost (stojí). korun = crowns (genitive plural after numbers 5+)." },
+        { pic: "🍺", cz: "Dám si jedno pivo a svíčkovou, prosím.", en: "I'll have one beer and svíčková, please.", note: "Dát si = to have/order. jedno = one (neuter accusative). prosím = please." },
+        { pic: "🧾", cz: "Zaplatím, prosím. Můžu platit kartou?", en: "I'd like to pay, please. Can I pay by card?", note: "platit kartou = to pay by card. kartou = instrumental case (by means of)." },
+        { pic: "🥦", cz: "Kupuji zeleninu na trhu každou sobotu.", en: "I buy vegetables at the market every Saturday.", note: "trh = market, na trhu = at the market (locative). každou sobotu = every Saturday (acc)." },
+      ]},
+      { type: "vocab", title: "Food & Restaurant Vocabulary", rows: [
+        ["jídelní lístek","m.","menu"],["objednat si","","to order"],["zaplatit","","to pay"],
+        ["účet","m.","bill/check"],["obsluha / číšník","","service / waiter"],
+        ["talíř","m.","plate"],["sklenice","f.","glass"],["příbor","m.","cutlery"],
+        ["chléb / rohlík","m.","bread / bread roll"],["maso","n.","meat"],
+        ["zelenina","f.","vegetables"],["ovoce","n.","fruit"],
+        ["Dobrou chuť!","","Bon appétit! / Enjoy your meal!"],
+        ["Bylo to výborné.","","It was excellent."],
+        ["Jsem vegetarián/vegetariánka.","","I am vegetarian (m/f)."],
+      ]},
+      { type: "quiz", title: "Restaurant Role-Play Check", items: [
+        { q: "How do you ask for the bill in Czech?", a: "Zaplatím, prosím. — or — Účet, prosím." },
+        { q: "How do you say 'Can I pay by card?'", a: "Můžu platit kartou? (kartou = instrumental — 'by means of card')" },
+        { q: "What does 'Dám si...' literally mean, and when do you use it?", a: "'I'll give myself...' — used for ordering food/drink. Dám si kávu = I'll have a coffee." },
+      ]},
+    ]
+  },
+
+  { id: "b1-t03", group: "b1-topics", title: "Transport, Travel & Directions", tapeLabel: "T-03", tag: "Everyday",
+    audio: `${BASE_AUDIO}/Czech Basic Course/Dialog Tapes/Tape 10 Side 1.mp3`,
+    audioLabel: "Czech Basic Tape 10",
+    sections: [
+      { type: "teacher", title: "Getting Around — Prague Public Transport is World-Class", html: `
+        <div class="teacher-note">
+          Transport vocabulary is core B1 exam content. Prague has an excellent metro (metro), tram (tramvaj), and bus (autobus) system. At B1 level you should be able to: ask for directions, buy tickets, describe how to get somewhere, and talk about travel plans.<br><br>
+          <strong>Direction prepositions:</strong> These trigger different cases!<br>
+          • do + genitive = to (a place, enclosed): do Prahy, do školy, do hotelu<br>
+          • na + accusative = to (an event/open place): na koncert, na nádraží, na letiště<br>
+          • z + genitive = from: z Prahy, ze školy<br>
+          • od + genitive = from (a person/point): od doktora
+        </div>
+        <div class="fun-scene">   🚇 PRAGUE TRANSPORT (doprava) 🚇
+
+   METRO:    linka A (green), B (yellow), C (red)
+   TRAM:     tramvaj — 24 lines, very convenient
+   BUS:      autobus — suburban and night lines
+   TAXI:     taxi — say the address clearly!
+
+   TICKET (jízdenka):
+   "Jednu jízdenku, prosím." = One ticket please.
+   Single: jednorázová | Day: celodenní
+   Monthly: měsíční | Inspect: revisor!
+
+   DIRECTIONS:
+   rovně = straight ahead  |  doleva = left  |  doprava = right
+   na rohu = at the corner |  přejděte = cross (imperative)
+   nasednout = to board     |  vystoupit = to get off</div>` },
+      { type: "berlitz", title: "Transport & Directions", items: [
+        { pic: "🚇", cz: "Jak se dostanu na Václavské náměstí?", en: "How do I get to Wenceslas Square?", note: "dostat se = to get to (perfective). na + acc: náměstí = square." },
+        { pic: "🗺️", cz: "Jděte rovně, pak doleva. Je to na rohu.", en: "Go straight, then left. It's on the corner.", note: "Jděte = Go! (imperative, formal). doleva = to the left. na rohu = at the corner (locative)." },
+        { pic: "🎫", cz: "Kde si koupím jízdenku? — V automatu nebo u řidiče.", en: "Where do I buy a ticket? — In the machine or from the driver.", note: "koupit si = to buy for oneself. v automatu = in the machine (locative). u řidiče = at the driver (genitive)." },
+        { pic: "🚆", cz: "Vlak odjíždí v deset čtyřicet pět z prvního nástupiště.", en: "The train departs at 10:45 from platform 1.", note: "odjíždět = to depart (imperfective). z + gen: nástupiště = platform. prvního = first (genitive)." },
+      ]},
+      { type: "quiz", title: "Transport Quick Check", items: [
+        { q: "What case follows 'do' (to a place)?", a: "Genitive. do Prahy, do školy, do restaurace, do hotelu." },
+        { q: "How do you say 'I'm going to the concert' vs 'I'm going to school'?", a: "Jdu na koncert (na + acc for events). Jdu do školy (do + gen for enclosed places)." },
+        { q: "How do you say 'Go straight ahead, then turn right'?", a: "Jděte rovně, pak doprava. (doprava = to the right; doleva = to the left)" },
+      ]},
+    ]
+  },
+
+  { id: "b1-t04", group: "b1-topics", title: "Health, Body & At the Doctor", tapeLabel: "T-04", tag: "Everyday",
+    audio: `${BASE_AUDIO}/Czech Basic Course/Dialog Tapes/Tape 12 Side 1.mp3`,
+    audioLabel: "Czech Basic Tape 12",
+    sections: [
+      { type: "teacher", title: "Health Vocabulary — Describing Symptoms in Czech", html: `
+        <div class="teacher-note">
+          Health vocabulary is tested in every B1 exam. Key structure for saying what hurts:<br><br>
+          <strong>Bolí mě + nominative</strong> = My [X] hurts (literally: "[X] hurts me")<br>
+          • Bolí mě hlava. = My head hurts. (headache)<br>
+          • Bolí mě záda. = My back hurts.<br>
+          • Bolí mě zub. = My tooth hurts.<br><br>
+          <strong>Mám + accusative</strong> = I have [condition]<br>
+          • Mám horečku. = I have a fever.<br>
+          • Mám rýmu. = I have a cold.<br>
+          • Mám kašel. = I have a cough.
+        </div>
+        <div class="fun-scene">   🏥 AT THE DOCTOR (u doktora) 🏥
+
+   CO VÁS TRÁPÍ? = What's bothering you?
+   ───────────────────────────────────────
+   Bolí mě hlava.      = I have a headache.
+   Bolí mě v krku.     = I have a sore throat.
+   Bolí mě záda.       = My back hurts.
+   Mám horečku.        = I have a fever.
+   Mám rýmu / kašel.   = I have a cold/cough.
+   Necítím se dobře.   = I don't feel well.
+   Jsem alergický na...= I'm allergic to...
+   ───────────────────────────────────────
+   DOCTOR SAYS:
+   Vyšetřím vás. = I'll examine you.
+   Napíšu vám recept. = I'll write you a prescription.
+   Zůstaňte doma. = Stay home.
+   Vezměte si tento lék. = Take this medicine.</div>` },
+      { type: "berlitz", title: "Health Situations", items: [
+        { pic: "🤒", cz: "Necítím se dobře. Bolí mě hlava a mám teplotu.", en: "I don't feel well. I have a headache and a temperature.", note: "necítit se = to not feel. teplota = temperature (also used for fever in spoken Czech)." },
+        { pic: "💊", cz: "Jsem alergický na penicilin.", en: "I am allergic to penicillin.", note: "alergický (m) / alergická (f) na + accusative = allergic to." },
+        { pic: "🩺", cz: "Potřebuji lékaře. Kde je nejbližší ordinace?", en: "I need a doctor. Where is the nearest surgery/clinic?", note: "lékař = doctor (formal). nejbližší = nearest (superlative). ordinace = doctor's surgery." },
+        { pic: "💉", cz: "Jak dlouho mám brát tyto tablety?", en: "How long should I take these tablets?", note: "jak dlouho = how long. brát = to take (medication). tyto = these (acc pl)." },
+      ]},
+      { type: "quiz", title: "Health Language Check", items: [
+        { q: "How do you say 'My head hurts'?", a: "Bolí mě hlava. (bolí mě + nominative — the hurting thing is the subject)" },
+        { q: "How do you say 'I have a fever'?", a: "Mám horečku. / Mám teplotu. (accusative after mít)" },
+        { q: "What is 'necítit se dobře'?", a: "To not feel well (literally: to not feel oneself well). Very common phrase when you're sick." },
+      ]},
+    ]
+  },
+
+  // ── EXAM SKILLS ──────────────────────────────────────────────────────────
+
+  { id: "b1-s01", group: "b1-skills", title: "Reading Comprehension Practice", tapeLabel: "S-01", tag: "Exam Skill",
+    audio: `${BASE_AUDIO}/Czech Basic Course/Dialog Tapes/Tape 15 Side 1.mp3`,
+    audioLabel: "Czech Basic Tape 15 — listen while reading",
+    sections: [
+      { type: "teacher", title: "B1 Reading Exam — What to Expect", html: `
+        <div class="teacher-note">
+          The Czech B1 reading exam typically includes:<br>
+          • <strong>Short texts</strong> (100–200 words): ads, signs, notices, short messages<br>
+          • <strong>Medium texts</strong> (200–350 words): emails, newspaper articles, descriptions<br>
+          • <strong>Comprehension questions</strong>: multiple choice or true/false<br><br>
+          <strong>Strategy:</strong><br>
+          1. Read the questions FIRST — know what to look for<br>
+          2. Skim the text for the overall topic<br>
+          3. Find the answer location, read carefully<br>
+          4. Watch for negatives: "není pravda, že..." (it is not true that...)<br><br>
+          <strong>Key reading connectors to know:</strong>
+          <table style="width:100%;font-size:0.81rem;border-collapse:collapse;margin-top:8px">
+            <tr><td style="padding:3px 8px"><strong>proto</strong></td><td style="padding:3px 8px">therefore</td><td style="padding:3px 8px"><strong>ale</strong></td><td style="padding:3px 8px">but</td></tr>
+            <tr style="background:#f9f8f5"><td style="padding:3px 8px"><strong>protože</strong></td><td style="padding:3px 8px">because</td><td style="padding:3px 8px"><strong>i když</strong></td><td style="padding:3px 8px">even though</td></tr>
+            <tr><td style="padding:3px 8px"><strong>navíc</strong></td><td style="padding:3px 8px">moreover</td><td style="padding:3px 8px"><strong>nicméně</strong></td><td style="padding:3px 8px">nevertheless</td></tr>
+            <tr style="background:#f9f8f5"><td style="padding:3px 8px"><strong>tedy</strong></td><td style="padding:3px 8px">so/thus</td><td style="padding:3px 8px"><strong>zatímco</strong></td><td style="padding:3px 8px">while/whereas</td></tr>
+          </table>
+        </div>
+        <div class="fun-scene">   📰 SAMPLE B1 READING TEXT 📰
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   Programátor hledá byt v Praze
+
+   Hledám byt 2+1 nebo 2+kk v Praze 2 nebo 3.
+   Nabídnu až 18 000 Kč měsíčně. Preferuji byt
+   v klidné čtvrti, nejlépe blízko metra nebo
+   tramvaje. Mám malého psa, proto potřebuji byt,
+   kde jsou povolena zvířata. Jsem nekuřák.
+   Kontaktujte mě na: petr@email.cz
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   Q1: Kolik chce platit? → Až 18 000 Kč/měsíc.
+   Q2: Proč potřebuje zvláštní byt? → Má psa.
+   Q3: Kouří? → Ne, je nekuřák.
+
+   KEY VOCAB: 2+kk = 1 bedroom + kitchenette
+   klidná čtvrť = quiet neighbourhood
+   povolena zvířata = pets allowed</div>` },
+      { type: "berlitz", title: "Reading Vocabulary — Connectors & Discourse", items: [
+        { pic: "📖", cz: "Přečtěte si text a odpovězte na otázky.", en: "Read the text and answer the questions.", note: "přečíst si = to read through (perfective). odpovědět na = to answer (na + acc)." },
+        { pic: "✅", cz: "Je to pravda nebo nepravda?", en: "Is it true or false?", note: "pravda = truth/true. nepravda = untruth/false. Very common B1 exam question format." },
+        { pic: "🔍", cz: "Podle textu, co dělá Pavel?", en: "According to the text, what does Pavel do?", note: "podle + genitive = according to. Used in both questions and answers." },
+        { pic: "📝", cz: "Autor textu si myslí, že...", en: "The author of the text thinks that...", note: "autor = author. myslet si = to think/believe. Used for comprehension questions about opinions." },
+      ]},
+      { type: "quiz", title: "Reading Strategy Practice", items: [
+        { q: "In the sample ad: What area of Prague does Petr want to live in?", a: "Prague 2 or Prague 3 (Praha 2 nebo 3)" },
+        { q: "In the sample ad: Why does he need a special flat?", a: "He has a small dog (Mám malého psa) so he needs a flat where pets are allowed (kde jsou povolena zvířata)." },
+        { q: "What reading strategy should you use first in a B1 reading exam?", a: "Read the QUESTIONS first — before reading the text. Know what you're looking for." },
+      ]},
+    ]
+  },
+
+  { id: "b1-s02", group: "b1-skills", title: "Writing Practice — Emails & Short Texts", tapeLabel: "S-02", tag: "Exam Skill",
+    audio: `${BASE_AUDIO}/Czech Basic Course/Dialog Tapes/Tape 20 Side 1.mp3`,
+    audioLabel: "Czech Basic Tape 20",
+    sections: [
+      { type: "teacher", title: "B1 Writing Exam — Templates That Always Work", html: `
+        <div class="teacher-note">
+          The B1 writing exam typically asks you to write:<br>
+          • A formal or informal email (80–120 words)<br>
+          • A short description of a person, place, or experience<br>
+          • A reaction to an advertisement or message<br><br>
+          <strong>Formal email structure:</strong><br>
+          <div class="fun-scene" style="margin:0">   ✉️ FORMAL EMAIL TEMPLATE ✉️
+   ─────────────────────────────────────────
+   Vážený pane / Vážená paní [Name],  ← Dear Sir/Madam
+   (or: Vážený pane doktore = Dear Dr.)
+
+   Píši vám ohledně [téma].            ← I write to you regarding
+   Rád/ráda bych [request].            ← I would like to
+   Prosím, mohli byste [ask]?          ← Could you please...?
+
+   Předem děkuji za odpověď.           ← Thank you in advance
+   S pozdravem,                        ← Kind regards,
+   [Your name]
+   ─────────────────────────────────────────
+   INFORMAL EMAIL:
+   Ahoj [name]!  ...  Měj se!  / Čau!</div><br>
+          <strong>Key phrases:</strong> Rád/Ráda bych... (I would like to — m/f), Mohli byste...? (Could you...?), Předem děkuji (Thank you in advance).
+        </div>` },
+      { type: "berlitz", title: "Writing Phrases to Know Cold", items: [
+        { pic: "✉️", cz: "Píši vám ohledně vašeho inzerátu.", en: "I am writing to you regarding your advertisement.", note: "ohledně + genitive = regarding. inzerát = advertisement. Very useful formal opener." },
+        { pic: "🙏", cz: "Rád/Ráda bych si zarezervoval/a pokoj.", en: "I would like to reserve a room. (m/f)", note: "Rád/ráda bych + past participle = I would like to. Must match your gender!" },
+        { pic: "❓", cz: "Mohli byste mi poslat více informací?", en: "Could you send me more information?", note: "Mohli byste = Could you (pl. formal conditional). poslat = to send (perfective)." },
+        { pic: "🙌", cz: "Předem děkuji za vaši pomoc.", en: "Thank you in advance for your help.", note: "předem = in advance. za + acc: pomoc = help. Standard formal closing." },
+      ]},
+      { type: "quiz", title: "Writing Practice Tasks", items: [
+        { q: "Write a 1-sentence formal opening for an email about renting a flat.", a: "Example: Vážená paní, píši vám ohledně vašeho inzerátu na pronájem bytu." },
+        { q: "How do you say 'I would like to visit Prague next month' (female speaker)?", a: "Ráda bych navštívila Prahu příští měsíc. (ráda = fem. conditional, navštívila = fem. past participle)" },
+        { q: "What is the formal Czech sign-off for an email?", a: "S pozdravem, (Kind regards,) — the standard formal closing." },
+      ]},
+    ]
+  },
+
+  { id: "b1-s03", group: "b1-skills", title: "B1 Exam — Full Mock Strategy", tapeLabel: "S-03", tag: "Exam Prep",
+    audio: `${BASE_AUDIO}/Czech Basic Course/Dialog Tapes/Tape 26 Side 1.mp3`,
+    audioLabel: "Czech Basic Tape 26 — advanced listening",
+    sections: [
+      { type: "teacher", title: "Your B1 Exam Roadmap — From Zero to Pass", html: `
+        <div class="teacher-note">
+          <strong>Czech B1 exam (CCE — Czech Certificate Exam) structure:</strong><br>
+          <table style="width:100%;font-size:0.81rem;border-collapse:collapse;margin:8px 0">
+            <tr style="background:#eaf2f9"><th style="padding:4px 8px;text-align:left">Part</th><th style="padding:4px 8px;text-align:left">Time</th><th style="padding:4px 8px;text-align:left">Content</th></tr>
+            <tr style="border-bottom:1px solid #e0dbd0"><td style="padding:4px 8px">Listening</td><td style="padding:4px 8px">35 min</td><td style="padding:4px 8px">3–4 recordings, comprehension questions</td></tr>
+            <tr style="border-bottom:1px solid #e0dbd0;background:#f9f8f5"><td style="padding:4px 8px">Reading</td><td style="padding:4px 8px">45 min</td><td style="padding:4px 8px">3–4 texts, questions, true/false</td></tr>
+            <tr style="border-bottom:1px solid #e0dbd0"><td style="padding:4px 8px">Writing</td><td style="padding:4px 8px">60 min</td><td style="padding:4px 8px">2 tasks (email + description, ~150 words total)</td></tr>
+            <tr style="background:#f9f8f5"><td style="padding:4px 8px">Speaking</td><td style="padding:4px 8px">15 min</td><td style="padding:4px 8px">Interview + topic presentation + discussion</td></tr>
+          </table>
+          <strong>Recommended study plan (1 hour/day):</strong><br>
+          • Month 1–2: Foundations (alphabet, cases, verb conjugation)<br>
+          • Month 2–3: Topic vocabulary (food, transport, health, work, hobbies)<br>
+          • Month 3–4: Grammar mastery (aspects, adjectives, complex sentences)<br>
+          • Month 4–6: Exam skills (reading strategies, writing templates, mock tests)<br><br>
+          <strong>At 1 hour/day: B1 in 5–6 months is very realistic.</strong>
+        </div>
+        <div class="fun-scene">   🎯 B1 VOCABULARY TARGETS 🎯
+
+   WHAT YOU NEED:
+   ✅ ~1500 active words (you can use them)
+   ✅ ~2500 passive words (you understand them)
+   ✅ All 7 cases — basic patterns for each
+   ✅ Verb aspects (the hardest — start early!)
+   ✅ Past, present, future tense
+   ✅ Conditional (bych/by: I would)
+   ✅ Topic vocabulary: 15 key themes
+
+   15 KEY B1 TOPICS:
+   👨‍👩‍👧 Family  🏠 Home  🍽️ Food  🚇 Transport
+   🏥 Health  💼 Work  🎓 Education  🛍️ Shopping
+   🌤️ Weather  🏖️ Holidays  🎭 Free time  📱 Technology
+   🌍 Czech culture  📰 Media  🗳️ Society
+
+   Daily plan: 15 min audio + 15 min vocab + 30 min grammar/reading</div>` },
+      { type: "quiz", title: "B1 Readiness Self-Check", items: [
+        { q: "Name all 7 Czech cases and their core function:", a: "1.NOM=subject, 2.GEN=possession/negation, 3.DAT=to whom, 4.ACC=direct object, 5.VOC=address, 6.LOC=location (always prep), 7.INS=means/with" },
+        { q: "What is the hardest grammar concept for non-Slavic learners?", a: "Verb aspects (perfective/imperfective) — the distinction between completed and ongoing actions. Start early, practice daily." },
+        { q: "What is a realistic timeline to pass B1 at 1 hour/day?", a: "5–6 months is very realistic. Month 1–2: foundations. Month 3–4: vocabulary & grammar. Month 5–6: exam skills & mock tests." },
+        { q: "What should you do FIRST in a B1 reading exam?", a: "Read the questions first, before reading the text. Know what you're looking for before you start." },
+      ]},
+    ]
+  },
+
+  ] // end units
+}, // end b1 course
+
 ]; // end COURSES
 </script>
 
